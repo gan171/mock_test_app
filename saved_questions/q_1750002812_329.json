@@ -1,0 +1,32 @@
+{
+    "question": "The battle (to rage) for some time.",
+    "options": [
+        "is raging",
+        "raged",
+        "had been raging",
+        "no improvement"
+    ],
+    "topic": "English",
+    "sub_topic": "Grammar",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T20:32:49.899235",
+    "filename": "q_1750002812_329.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 9.165847063064575
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 10.187065362930298
+        }
+    ],
+    "explanation": "The sentence describes a battle that continued for a period of time in the past.  \"Had been raging\" is the correct answer because it uses the past perfect continuous tense. This tense indicates an action that started and continued before another action in the past.  The implied second action (the end of the battle) happened later in the past.  \"Is raging\" is present continuous; \"raged\" is simple past; and neither accurately depicts the duration and completion before another point in the past.\n\nActive Recall Question:\n\nThe project ____ for six months before the funding was approved.\n\na) was running\nb) had been running\nc) has been running\nd) will be running\n\nSolution: b) had been running.  The project's duration precedes the funding approval, necessitating the past perfect continuous.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

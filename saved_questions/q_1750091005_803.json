@@ -1,0 +1,13 @@
+{
+    "question": "How many triangles are present in the given figure?",
+    "options": [
+        "14",
+        "18",
+        "16",
+        "12"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Geometry",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-16T21:53:25.617047"
+}

@@ -1,0 +1,13 @@
+{
+    "question": "Sentences of a paragraph are given below in\njumbled order. Arrange the sentences in the\ncorrect order to form a meaningful and coherent\nparagraph.\n\nA. Many countries throughout the world have\nachieved full digitalisation.\n\nB. Initially, the entire world transitioned to\ndigitalisation.\n\nC. This type of internet is known as a metaverse.\nD. This existing kind of internet technology, which\ngives us access to various aspects, is about to\nchange into a better and newer version.\n\nE. The Metaverse is an intriguing technology that\nhas been described as the \u2018newer version of the\ninternet\u2019.",
+    "options": [
+        "BCEDA",
+        "DCEBA",
+        "ABCDE",
+        "EADCB"
+    ],
+    "correct_answer_index": 1,
+    "topic": "English",
+    "sub_topic": "",
+    "timestamp": "2025-06-27T19:39:30.419951"
+}

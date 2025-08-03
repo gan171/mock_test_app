@@ -1,0 +1,33 @@
+{
+    "question": "expresses the meaning of the idiom/phrase. \nOut of date",
+    "options": [
+        "Not have time; very busy",
+        "Not stick to the schedule",
+        "Fail to find a partner",
+        "Old-fashioned"
+    ],
+    "topic": "English",
+    "sub_topic": "Idiom/Phrase Meaning",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-23T01:11:16.601355",
+    "filename": "q_1750001924_646.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 7,
+        "next_review_date": "2025-06-30",
+        "streak": 1
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 5.727849006652832
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 3.2612829208374023
+        }
+    ],
+    "explanation": "The idiom \"out of date\" means something is no longer current or fashionable; it's old-fashioned.  Therefore, the correct answer is \"Old-fashioned\".\n\n\nActive Recall Question:\n\nWhat is the meaning of the idiom \"to be behind the times\"?\n\nSolution:  It means to be old-fashioned or outdated.\n"
+}

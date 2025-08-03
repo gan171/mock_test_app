@@ -1,0 +1,13 @@
+{
+    "question": "Select the option that will improve the underlined part of the given sentence. In case no improvement is needed, select 'No improvement required'.\n\nThe mathematical calculation of this problem is easy than a previous one.",
+    "options": [
+        "easier than the",
+        "easiest than the",
+        "easy than the",
+        "No improvement required"
+    ],
+    "correct_answer_index": 0,
+    "topic": "Grammar",
+    "sub_topic": "Comparative adjectives",
+    "timestamp": "2025-06-26T21:35:01.077244"
+}

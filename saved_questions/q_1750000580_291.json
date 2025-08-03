@@ -1,0 +1,28 @@
+{
+    "question": "The FIFA World Cup 2026 will be hosted by _______.",
+    "options": [
+        "Canada, USA and Mexico",
+        "Canada, USA and Brazil",
+        "Argentina, Brazil and USA",
+        "USA, Brazil and Chili"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Sports",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-22T00:51:08.325758",
+    "filename": "q_1750000580_291.json",
+    "learning_data": {
+        "streak": 2,
+        "last_reviewed": "2025-06-16",
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 4.350799322128296
+        }
+    ],
+    "explanation": "Could not generate explanation: AI Model not available."
+}

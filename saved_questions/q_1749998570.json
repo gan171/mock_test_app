@@ -1,0 +1,32 @@
+{
+    "question": "Indian Olympic Association (IOA) was formed in the year _______.",
+    "options": [
+        "1926",
+        "1930",
+        "1927",
+        "1929"
+    ],
+    "correct_answer_index": 2,
+    "topic": "General Knowledge",
+    "sub_topic": "History, static",
+    "timestamp": "2025-06-27T11:31:57.125086",
+    "filename": "q_1749998570.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 6.805499076843262
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 3.8338515758514404
+        }
+    ],
+    "explanation": "The correct answer is 1927.  The Indian Olympic Association (IOA) was founded in 1927.\n\n\nActive Recall Question:\n\nThe National Sports Federation of India responsible for administering the sport of Hockey was formed in which year?\n\nSolution: 1928\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

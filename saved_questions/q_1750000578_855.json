@@ -1,0 +1,26 @@
+{
+    "question": "Ethanoic acid is a synonym for which acidic liquid is used in kitchens around the world as a basic seasoning in the preparation and cooking of certain foods?",
+    "options": [
+        "Apple Juice",
+        "Vanillin",
+        "Caustic Soda",
+        "Vinegar"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Chemistry",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-22T01:19:26.482815",
+    "filename": "q_1750000578_855.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 7.272900342941284
+        }
+    ],
+    "explanation": "Ethanoic acid is the chemical name for acetic acid, the main component of vinegar.  Vinegar is a dilute solution of acetic acid, typically around 4-8%.  Therefore, the correct answer is vinegar.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

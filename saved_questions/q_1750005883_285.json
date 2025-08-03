@@ -1,0 +1,13 @@
+{
+    "question": "Vikas covered a certain distance by bike. If he covers 40% of the distance at 40 km/h, 50% of the distance at 25 km/h and the remaining 10% distance at 10 km/h. Find his average speed over the whole distance.",
+    "options": [
+        "25 km/h",
+        "28 km/h",
+        "26 km/h",
+        "30 km/h"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Average Speed",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-15T22:14:43.110675"
+}

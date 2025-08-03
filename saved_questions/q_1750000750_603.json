@@ -1,0 +1,32 @@
+{
+    "question": "________ at Market Price refers to the sum total of factor incomes earned by residents of a country during an accounting year including net indirect taxes.",
+    "options": [
+        "Net Domestic Product (NDP)",
+        "Gross National Product (GNP)",
+        "Net National Product (NNP)",
+        "Gross Domestic Product (GDP)"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Economics",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T11:30:18.937465",
+    "filename": "q_1750000750_603.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 10.702556133270264
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 6.579767227172852
+        }
+    ],
+    "explanation": "The question asks about a macroeconomic measure.  Net National Product (NNP) at market price represents the total income earned by a country's residents in a year, including net indirect taxes.  GDP focuses on domestically produced goods and services, while GNP includes income earned by residents both domestically and abroad.  NDP and NNP are similar but differ in the inclusion of depreciation.  Since the question specifically mentions factor incomes earned by residents (which includes income earned abroad), NNP is the most appropriate answer.\n \nActive Recall Question:\n\nWhich macroeconomic indicator measures the total market value of all final goods and services produced within a country's borders in a specific time period, regardless of who owns the means of production?\n\nSolution: Gross Domestic Product (GDP)\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

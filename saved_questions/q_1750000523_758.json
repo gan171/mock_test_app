@@ -1,0 +1,36 @@
+{
+    "question": "In which period is the first inscriptional example of the practice of Sati found?",
+    "options": [
+        "Maukhari",
+        "Vardhana",
+        "Satavahana",
+        "Gupta"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-25T23:19:03.502314",
+    "filename": "q_1750000523_758.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 4.595372200012207
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 4.1566057205200195
+        }
+    ],
+    "explanation": "The correct answer is the Gupta period.  This is a question of General Knowledge, specifically Indian history.  The earliest epigraphic (inscriptional) evidence of sati (the practice of a widow immolating herself on her husband's funeral pyre) is found in inscriptions dating back to the Gupta period (c. 320\u2013550 CE). While the practice likely existed earlier, the Gupta period provides the first documented evidence in inscriptions.  The other options (Maukhari, Vardhana, Satavahana) are also dynasties from ancient India, but their inscriptions don't contain the earliest known examples of sati.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-29",
+        "last_reviewed": "2025-06-25"
+    }
+}

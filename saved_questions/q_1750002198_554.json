@@ -1,0 +1,35 @@
+{
+    "question": "Q5. She said, \"If only I could relive my past!\"",
+    "options": [
+        "She said that she could relive her past.",
+        "She wished that she could relive her past.",
+        "She wished if she could relive my past.",
+        "She wished that if she could relive her past."
+    ],
+    "topic": "English",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T20:31:38.746317",
+    "filename": "q_1750002198_554.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-20",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 20.414987802505493
+        }
+    ],
+    "explanation": "The sentence \"She said, 'If only I could relive my past!'\" expresses a wish or regret about the past.  The phrase \"If only\" indicates a hypothetical situation contrary to fact.  Option 2 accurately reflects this wish by using \"She wished that...\".  Options 1, 3, and 4 are grammatically incorrect or fail to convey the sense of regret. Option 1 changes the meaning entirely, while options 3 and 4 have flawed sentence structure.\n\nActive Recall Question:\n\nChoose the correct reported speech form of:  He exclaimed, \"Hurrah! I have won the race!\"\n\na) He exclaimed that he had won the race.\nb) He exclaimed that he has won the race.\nc) He exclaimed hurrah that he had won the race.\nd) He exclaimed with joy that he has won the race.\n\n\nSolution: a) He exclaimed that he had won the race.  The original sentence uses the past perfect tense (\"have won\") which should be changed to past perfect (\"had won\") in reported speech.  Options b, c and d are grammatically incorrect or awkward.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-01",
+        "last_reviewed": "2025-06-27"
+    }
+}

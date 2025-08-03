@@ -1,0 +1,13 @@
+{
+    "question": "Find the part of the given sentence that has an error in it. If there is no error, choose \u2018No error\u2019.\nThe official agencies often struggle to contain the spreading of fake news.",
+    "options": [
+        "the spreading of fake news.",
+        "often struggle to contain",
+        "No error",
+        "The official agencies"
+    ],
+    "correct_answer_index": 0,
+    "topic": "English",
+    "sub_topic": "Sentence Correction",
+    "timestamp": "2025-06-26T21:42:48.881102"
+}

@@ -1,0 +1,31 @@
+{
+    "question": "A Constitution Bench of the Supreme Court is constituted when at least ____ judges sit together.",
+    "options": [
+        "five",
+        "seven",
+        "nine",
+        "three"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Polity",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-25T23:18:35.049087",
+    "filename": "q_1750000774_966.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 3.2991697788238525
+        }
+    ],
+    "explanation": "A Constitution Bench of the Supreme Court of India requires at least five judges to sit together to hear cases of constitutional importance or those involving significant constitutional questions.  This is a provision designed to ensure a thorough and authoritative consideration of matters that affect the fundamental framework of the Indian Constitution.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-29",
+        "last_reviewed": "2025-06-25"
+    }
+}

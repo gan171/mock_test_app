@@ -1,0 +1,37 @@
+{
+    "question": "With which of the following states is the Bhatiali folk music, which is mostly sung by the fishermen, associated?",
+    "options": [
+        "Kerala",
+        "Andhra Pradesh",
+        "West Bengal",
+        "Odisha"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Culture",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T11:32:09.913596",
+    "filename": "q_1750000640_804.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 5.415113925933838
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 4.903843641281128
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.539232492446899
+        }
+    ],
+    "explanation": "Bhatiali is a folk music genre primarily associated with the fishermen of West Bengal, India.  It's characterized by its melancholic tunes and themes related to river life and the hardships faced by fishing communities.  Therefore, the correct answer is West Bengal.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

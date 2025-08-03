@@ -1,0 +1,13 @@
+{
+    "question": "By interchanging the given two numbers (not digits), which of the following equations will be correct?\n3 and 4\nI: 856 x 3 - 456 \u00f7 4 + 55 = 3327\nII: 1565 - 496 \u00f7 3 + 85 x 4 = 1696",
+    "options": [
+        "Only I",
+        "Only II",
+        "Neither I nor II",
+        "Both I and II"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-16T21:53:19.043960"
+}

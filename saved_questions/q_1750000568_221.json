@@ -1,0 +1,32 @@
+{
+    "question": "Identify the sealed glass vacuum tube containing an electron beam that is focused on a phosphor-coated glass screen when light is emitted.",
+    "options": [
+        "Cathode ray tube",
+        "Flat array tube",
+        "Light Emitting Diode tube",
+        "Liquid Crystal Display tube"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Physics",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-27T11:33:09.276855",
+    "filename": "q_1750000568_221.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 11.045438528060913
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.261468172073364
+        }
+    ],
+    "explanation": "A cathode ray tube (CRT) is a vacuum tube that uses a beam of electrons (cathode rays) to create an image on a phosphor-coated screen.  When the electrons hit the phosphor, it glows, producing the image. The other options describe different display technologies.\n\nActive Recall Question:\n\nWhich type of display technology uses liquid crystals to modulate light passing through them?\nSolution: Liquid Crystal Display (LCD)\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

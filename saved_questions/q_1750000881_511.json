@@ -1,0 +1,47 @@
+{
+    "question": "Why is the six membered cyclic structure of glucose called a pyranose structure?",
+    "options": [
+        "Furan is a five membered cyclic compound, with one oxygen and four carbon atoms.",
+        "Pyran is a non-cyclic organic compound, with one oxygen atom and five carbon atoms in the ring.",
+        "Furan is a five membered non-cyclic compound, with one oxygen and four carbon atoms.",
+        "Pyran is a cyclic organic compound, with one oxygen atom and five carbon atoms in the ring."
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T11:10:36.033335",
+    "filename": "q_1750000881_511.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 22.245002269744873
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 9.256020784378052
+        },
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 13.310774326324463
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 3.5849711894989014
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 3.936676025390625
+        }
+    ],
+    "explanation": "The six-membered cyclic structure of glucose is called a pyranose because its ring structure resembles that of pyran.  Pyran is a six-membered ring containing five carbon atoms and one oxygen atom.  Option D correctly describes pyran's structure. The other options incorrectly describe pyran or furan.\n\n\nActive Recall Question:\n\nWhich of the following is a correct description of a ketone functional group?\n\na)  -CHO\nb)  -COOH\nc)  -CO-\nd)  -OH\n\nSolution: c) -CO-  A ketone has a carbonyl group (=O) bonded to two carbon atoms.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-06",
+        "last_reviewed": "2025-06-28"
+    }
+}

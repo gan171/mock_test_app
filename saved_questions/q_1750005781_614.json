@@ -1,0 +1,31 @@
+{
+    "question": "What will be the value of sin10\u00b0 - (4/3)sin\u00b310\u00b0?",
+    "options": [
+        "1/(3\u221a3)",
+        "1/6",
+        "1/(2\u221a3)",
+        "\u221a3/6"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-23T00:25:08.249557",
+    "filename": "q_1750005781_614.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 65.85979914665222
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 3.844463348388672
+        }
+    ],
+    "explanation": "This is a trigonometry problem. We can use the triple angle formula for sine:\n\nsin(3\u03b8) = 3sin\u03b8 - 4sin\u00b3\u03b8\n\nRearranging this formula, we get:\n\nsin\u03b8 - (4/3)sin\u00b3\u03b8 = (1/3)sin(3\u03b8)\n\nSubstituting \u03b8 = 10\u00b0, we have:\n\nsin10\u00b0 - (4/3)sin\u00b310\u00b0 = (1/3)sin(3*10\u00b0) = (1/3)sin30\u00b0\n\nSince sin30\u00b0 = 1/2, the expression simplifies to:\n\n(1/3) * (1/2) = 1/6\n\nTherefore, the value of sin10\u00b0 - (4/3)sin\u00b310\u00b0 is 1/6.\n\n\nActive Recall Question:\n\nFill in the blank to make the sentence grammatically correct:  The committee ______ agreed on the proposal.\n\n(a) has\n(b) have\n(c) is\n(d) are\n\n\nSolution: (a) has\n\nExplanation:  The word \"committee\" is a collective noun, referring to a group of people.  While it represents multiple individuals, it's treated as a singular unit grammatically when referring to the committee acting as one body.  Therefore, the singular verb \"has\" is correct.\n",
+    "learning_data": {
+        "streak": 0,
+        "next_review_date": "2025-06-24"
+    }
+}

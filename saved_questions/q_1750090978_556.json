@@ -1,0 +1,13 @@
+{
+    "question": "Select the set in which the numbers are related in the same way as are the numbers of the following set.\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 - Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed).\n(25, 9, 56)\n(13, 14, 183)",
+    "options": [
+        "(42, 12, 228)",
+        "(11, 16, 135)",
+        "(19, 23, 511)",
+        "(27, 15, 198)"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-16T21:52:58.095944"
+}

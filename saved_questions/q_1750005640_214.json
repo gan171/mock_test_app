@@ -1,0 +1,35 @@
+{
+    "question": "At a zoo, the entry fee is \u20b9100, and each visitor can purchase animal feed at a fixed price per pack. Riya bought 8 packs of animal feed and paid a total of \u20b91,700 for her visit. How much would she have to pay if she bought 12 packs of animal feed?",
+    "options": [
+        "Rs.2000",
+        "Rs.2400",
+        "Rs.2800",
+        "Rs.2500"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Word Problems",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-22T23:51:56.543893",
+    "filename": "q_1750005640_214.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 5.622570276260376
+        }
+    ],
+    "explanation": "First, subtract the entry fee from Riya's total payment: \u20b91700 - \u20b9100 = \u20b91600.  This \u20b91600 represents the cost of the 8 packs of animal feed.  To find the price of one pack, divide the total cost of the feed by the number of packs: \u20b91600 / 8 packs = \u20b9200/pack.\n\nIf Riya bought 12 packs, the cost of the feed would be 12 packs * \u20b9200/pack = \u20b92400.  Adding the entry fee back in, her total payment would be \u20b92400 + \u20b9100 = \u20b92500.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "question": "Select the correct statement.",
+    "options": [
+        "Mitochondria and nucleus are found in bacteria.",
+        "Ribosomes, mitochondria and lysosomes are found in animal cells.",
+        "Chloroplast, ribosomes and nucleus are present in fungal cell.",
+        "Mitochondria and nucleus is absent in plant cell."
+    ],
+    "correct_answer_index": 1,
+    "topic": "General Knowledge",
+    "sub_topic": "Biology",
+    "timestamp": "2025-06-25T23:16:35.871339",
+    "filename": "q_1749998725.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 7.930396795272827
+        }
+    ],
+    "explanation": "The correct answer is **'Ribosomes, mitochondria, and lysosomes are found in animal cells.'**\n\nThis is a question about cell biology.  Let's examine why the other options are incorrect and why the correct option is true:\n\n* **Option 1 (Incorrect):** Bacteria are prokaryotic cells. Prokaryotic cells lack membrane-bound organelles like mitochondria and a nucleus.  Their genetic material is in a nucleoid region, not a true nucleus.\n\n* **Option 2 (Correct):** Animal cells are eukaryotic cells. Eukaryotic cells possess membrane-bound organelles including ribosomes (protein synthesis), mitochondria (cellular respiration), and lysosomes (waste breakdown).\n\n* **Option 3 (Incorrect):** Fungal cells are eukaryotic but do not contain chloroplasts. Chloroplasts are responsible for photosynthesis and are found in plant cells and some protists.  Fungi obtain nutrients through absorption, not photosynthesis.\n\n* **Option 4 (Incorrect):** Plant cells are eukaryotic and possess both mitochondria and a nucleus.\n\n\n**Active Recall Question (SSC CGL type):**\n\n**Question:** Which of the following organelles is responsible for cellular respiration in both plant and animal cells?\n\n**Solution:** Mitochondria.  Both plant and animal cells are eukaryotic and utilize mitochondria for energy production (cellular respiration).\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-03",
+        "last_reviewed": "2025-06-25"
+    }
+}

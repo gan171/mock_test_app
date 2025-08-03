@@ -1,0 +1,22 @@
+{
+    "question": "Out of the total toffees, \\frac{1}{10} are wasted. 35% of the rest are given to S and \\frac{1}{5} of the total are given to N. If the toffees with N are 10 more than the wasted toffees, then how many toffees were given to S?",
+    "options": [
+        "126",
+        "150",
+        "110",
+        "135"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Word Problems",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-23T00:16:12.982691",
+    "filename": "q_1750005839_309.json",
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 181.23716568946838
+        }
+    ],
+    "explanation": "Let the total number of toffees be 'x'.\n\nWasted toffees = (1/10)x\n\nRemaining toffees = x - (1/10)x = (9/10)x\n\nToffees given to S = 35% of (9/10)x = (35/100) * (9/10)x = (63/200)x\n\nToffees given to N = (1/5)x\n\nGiven that toffees with N are 10 more than wasted toffees:\n\n(1/5)x = (1/10)x + 10\n\nSolving for x:\n\n(1/5)x - (1/10)x = 10\n\n(2/10)x - (1/10)x = 10\n\n(1/10)x = 10\n\nx = 100\n\nNow, substitute x = 100 in the equation for toffees given to S:\n\nToffees given to S = (63/200) * 100 = 63/2 = 31.5\n\nThere seems to be an error in either the question or the provided answer.  Following the steps, the number of toffees given to S should be 31.5, which is not one of the options.  The provided solution (150) is incorrect based on the problem's conditions.  There's likely a mistake in the question or the key.\n\n\nActive Recall Question:\n\nA man spends 1/3 of his salary on rent and 2/5 on food. If he is left with Rs 600, what is his total salary?\n\nSolution:\n\nLet the total salary be x.\nSpent on rent = (1/3)x\nSpent on food = (2/5)x\nRemaining = x - (1/3)x - (2/5)x = 600\nFind a common denominator for the fractions (15):\nx - (5/15)x - (6/15)x = 600\n(15/15)x - (11/15)x = 600\n(4/15)x = 600\nx = (600 * 15) / 4 = 2250\nHis total salary is Rs 2250.\n"
+}

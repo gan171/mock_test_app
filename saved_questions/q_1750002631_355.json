@@ -1,0 +1,27 @@
+{
+    "question": "In the following question, out of the four alternatives, select the alternative which best expresses the meaning of the idiom/Phrase. Will-o-the wisp",
+    "options": [
+        "Something that is impossible to get or achieve.",
+        "To keep off an unwanted and undesirable person.",
+        "To spend recklessly.",
+        "Accept or leave the offer."
+    ],
+    "topic": "English",
+    "sub_topic": "Idioms",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-24T21:20:40.431974",
+    "filename": "q_1750002631_355.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 8.481940031051636
+        }
+    ],
+    "explanation": "The idiom \"will-o'-the-wisp\" refers to something that seems attainable but perpetually eludes capture.  It originates from folklore, describing a deceptive light often seen in marshes, leading travelers astray.  Therefore, the best meaning is \"Something that is impossible to get or achieve,\" as it perfectly captures the elusive and unattainable nature of the idiom's source.\n\nActive recall question:\n\nWhat is the meaning of the idiom \"a wild goose chase\"?\n\nSolution: A wild goose chase means a fruitless search or pursuit.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-24",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

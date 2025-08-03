@@ -1,0 +1,37 @@
+{
+    "question": "Which of the following is the correct spelling?",
+    "options": [
+        "bereving",
+        "bereaving",
+        "bareaving",
+        "bareving"
+    ],
+    "topic": "English",
+    "sub_topic": "Spelling",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T23:35:28.638470",
+    "filename": "q_1750002374_689.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 1,
+        "next_review_date": "2025-06-29",
+        "streak": 0,
+        "last_reviewed": "2025-06-28"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-20",
+            "correct": true
+        },
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 4.820605516433716
+        }
+    ],
+    "explanation": "The correct spelling is \"bereaving\".  This is the present participle (verb + -ing) of the verb \"bereave,\" meaning to deprive someone of a loved one through death.  The other options misspell the word.\n\n**Active Recall Question (SSC CGL type):**\n\n**Question:** Choose the correctly spelled word:  (a) accomodate (b) accommodate (c) acomodate (d) acommodate\n\n**Answer:** (b) accommodate\n\n**Explanation:** \"Accommodate\" is the correct spelling.  The double \"c\" and \"m\" are common spelling pitfalls in this word.\n"
+}

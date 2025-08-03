@@ -1,0 +1,31 @@
+{
+    "question": "The Sanskrit lexicon 'Amarakosha' was authored by _____.",
+    "options": [
+        "Panini",
+        "Kalidasa",
+        "Amarasimha",
+        "Aryabhata"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Literature",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-22T00:50:23.015965",
+    "filename": "q_1750000764_314.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 4.241315841674805
+        }
+    ],
+    "explanation": "The *Amarakosha* is a Sanskrit lexicon (dictionary) compiled by Amarasimha.  While Panini is known for his work on Sanskrit grammar, Kalidasa for his poetry, and Aryabhata for his contributions to mathematics and astronomy, Amarasimha is specifically credited with creating this important thesaurus of Sanskrit words.  The *Amarakosha* is structured thematically, grouping words by their meanings rather than alphabetically as in modern dictionaries.  It's a significant resource for understanding classical Sanskrit vocabulary and etymology.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    }
+}

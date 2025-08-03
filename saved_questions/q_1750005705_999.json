@@ -1,0 +1,36 @@
+{
+    "question": "Simplify x + 3(y+x-2)-(x+y)",
+    "options": [
+        "x + 2y \u2212 6",
+        "2x + y \u2212 6",
+        "2x \u2212 3y \u2212 6",
+        "3x + 2y \u2212 6"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Algebra",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-23T00:46:43.910523",
+    "filename": "q_1750005705_999.json",
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 78.46346926689148
+        },
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 14.782399654388428
+        },
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 8.219546556472778
+        }
+    ],
+    "explanation": "To simplify x \u00d7 3(y \u00d7 x \u2212 2) \u2212 (x \u00d7 y), follow these steps:\n\n1. Distribute the 3:  3(yx - 2) = 3yx - 6\n\n2. Substitute back into the original expression: x(3yx - 6) - xy\n\n3. Distribute the x: 3x\u00b2y - 6x - xy\n\n4. Combine like terms: 3x\u00b2y - xy - 6x  (Note: None of the options match this exactly. There might be a mistake in the question or provided answer.)\n\nLet's re-examine the question or options, as the provided solution '2x + y \u2212 6' doesn't seem to derive from the simplification.  The correct simplification is 3x\u00b2y - xy - 6x.\n\n\nActive Recall Question:\n\nIdentify the error in the following sentence and correct it:  \"Me and my friend went to the market.\"\n\nSolution: The pronoun \"me\" is incorrectly used as the subject of the sentence.  The correct sentence is: \"My friend and I went to the market.\"\n",
+    "learning_data": {
+        "streak": 0,
+        "next_review_date": "2025-06-24"
+    }
+}

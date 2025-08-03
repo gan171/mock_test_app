@@ -1,0 +1,37 @@
+{
+    "question": "Mrinalini Vikram Sarabhai, the Bharatanatyam legend, was also recognised for which of the following dance forms?",
+    "options": [
+        "Kathak",
+        "Kathakali",
+        "Kuchipudi",
+        "Odissi"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Classical Dance",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T11:32:04.113400",
+    "filename": "q_1750000526_927.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 13.408112525939941
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 23.53048825263977
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.341047286987305
+        }
+    ],
+    "explanation": "Mrinalini Sarabhai, while primarily known for her Bharatanatyam expertise, also significantly contributed to Kathakali.  She wasn't solely a practitioner but also a scholar and promoter of the dance form.  Therefore, Kathakali is the correct answer.\n\n\nHere's an active recall question related to grammar, focusing on subject-verb agreement, relevant to competitive exams:\n\nQuestion:  The flock of birds ______ flown south for the winter.\n\nOptions:\na) has\nb) have\n\nSolution: The correct answer is b) have.  The verb must agree with the plural noun \"birds,\" even though \"flock\" is singular.  The subject is the flock OF birds making it plural.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

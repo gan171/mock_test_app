@@ -1,0 +1,40 @@
+{
+    "question": "Can we see (1)____ the earth is a globe? Yes, we can, when we watch a ship that sails out to sea, if we watch closely, we see that the ship begins to (2)_____. The bottom of the ship disappears first, and then the ship seems to sink lower and lower, (3)_____ we can only see the top of the ship, and then we see nothing at all. What is hiding the ship from us? It is the earth. Stick a pin most of the way into an orange, and (4)_____ turn the orange away from you. You will see the pin disappear, (5)_____ a ship does on the earth. Select the most appropriate option to fill in blank no. 1.",
+    "options": [
+        "that",
+        "clearly",
+        "If",
+        "When"
+    ],
+    "topic": "English",
+    "sub_topic": "Fill in the blanks",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-24T10:16:37.228025",
+    "filename": "q_1750002037_127.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 7.648947715759277
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 8.783246755599976
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 10.335900068283081
+        }
+    ],
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    },
+    "explanation": "The sentence requires a conjunction to introduce a noun clause that acts as the object of the verb \"see\".  \"That\" is a conjunction used to introduce such clauses. The other options are incorrect: \"clearly\" is an adverb, \"if\" introduces a conditional clause, and \"when\" introduces an adverbial clause of time.  The sentence correctly reads: \"Can we see that the earth is a globe?\"\n\nActive Recall Question:\n\nFill in the blank with the appropriate conjunction:  The news ______ he had won the lottery made him very happy.\n\nOptions: that, which, who, whom\n\nSolution: that.  \"That\" introduces a noun clause which is the subject of the verb \"made\".\n"
+}

@@ -1,0 +1,27 @@
+{
+    "question": "Who among the following was the head of the Diwan-i-Insha department under the Delhi sultanate?",
+    "options": [
+        "Dabir-i-Khas",
+        "Barid-i-Mumalik",
+        "Amir-i-Dad",
+        "Wakil-i-Dar"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T11:37:45.573580",
+    "filename": "q_1750000494_298.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 13.082966327667236
+        }
+    ],
+    "explanation": "The Diwan-i-Insha was the department responsible for royal correspondence and drafting official documents under the Delhi Sultanate.  The head of this department was the Dabir-i-Khas.  The other options represent different officials with different responsibilities within the Sultanate's administrative structure.\n\n\nActive Recall Question:\n\nQuestion:  Which department in the Mughal administration was responsible for maintaining the records of land revenue?\n\nSolution: The department responsible for maintaining land revenue records in the Mughal administration was the Diwan.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "question": "Which statement about Syama Sastri is correct?",
+    "options": [
+        "His signature name was Guruguha.",
+        "His famous composition is Pancharatna Kritis.",
+        "A crater on planet mercury is named after him.",
+        "He is one among the trinity of Carnatic Music."
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Music",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-27T11:34:02.781742",
+    "filename": "q_1750870147_229.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 11.353530168533325
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 6.466852903366089
+        }
+    ],
+    "explanation": "Syama Sastri is a prominent figure in Carnatic music.  The correct statement is that he is considered one of the Trinity of Carnatic music, alongside Tyagaraja and Muthuswami Dikshitar.  The other options are incorrect.  His signature name was not Guruguha, Pancharatna Kritis are attributed to Tyagaraja, and while there may be celestial bodies named after many people, there's no widely accepted information regarding a crater on Mercury named after him.\n\n\nActive Recall Question:\n\nQuestion:  Which famous composer is known for his kriti, \"Brochevarevarura\"?\n\nAnswer: Tyagaraja\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-07-04"
+    }
+}

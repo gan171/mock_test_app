@@ -1,0 +1,25 @@
+{
+    "question": "A car starts from point A towards point B, travelling at the speed of 20 km/h.  1 \u00bd hours later, another car starts from point A and travelling at the speed of 30 km/h and reaches 2 \u00bd hours before the first car. Find the distance between A and B.",
+    "options": [
+        "300 km",
+        "240 km",
+        "260 km",
+        "280 km"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Time and Distance",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-15T22:17:49.939374",
+    "filename": "q_1750006069_549.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        }
+    ],
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-24",
+        "status": "learning"
+    }
+}

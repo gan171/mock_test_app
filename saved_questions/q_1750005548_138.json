@@ -1,0 +1,13 @@
+{
+    "question": "If the 5-digit number 750PQ is divisible by 3, 7 and 11, then what is the value of P + 2Q?",
+    "options": [
+        "17",
+        "15",
+        "18",
+        "16"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Number Theory",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-15T22:09:08.452964"
+}

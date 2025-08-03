@@ -1,0 +1,31 @@
+{
+    "question": "The Governor of an Indian state before entering upon his office takes an oath or affirmation before ______.",
+    "options": [
+        "the Chief Justice of the High Court exercising jurisdiction in relation to the State",
+        "the President of India",
+        "the Chief Minister of the concerned state",
+        "the Prime Minister of India"
+    ],
+    "correct_answer_index": 0,
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Polity",
+    "timestamp": "2025-06-25T23:19:53.417772",
+    "filename": "q_1749998660.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 6.49895167350769
+        }
+    ],
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-29",
+        "last_reviewed": "2025-06-25"
+    },
+    "explanation": "The correct answer is \"the Chief Justice of the High Court exercising jurisdiction in relation to the State\".  This is because the Governor of an Indian state, before assuming office, takes an oath or affirmation before the Chief Justice of the High Court of that particular state.  This is mandated by the Indian Constitution.\n\n\nActive Recall Question:\n\nA person appointed to a high constitutional position takes an oath before the President.  Which position is this most likely to be?\n\nSolution:  The President of India appoints various high officials, including judges of the Supreme Court and High Courts.  These officials take their oath before the President.\n"
+}

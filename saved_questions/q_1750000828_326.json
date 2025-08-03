@@ -1,0 +1,27 @@
+{
+    "question": "Which country's national game is Chinlone (Caneball)?",
+    "options": [
+        "Afghanistan",
+        "Myanmar",
+        "China",
+        "Bhutan"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Culture",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:43:25.751350",
+    "filename": "q_1750000828_326.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 6.569538116455078
+        }
+    ],
+    "explanation": "Chinlone, also known as caneball, is the national sport of Myanmar (formerly Burma).  Therefore, the correct answer is Myanmar.\nActive Recall Question:  Which country's national sport is Kabaddi?  Answer: India\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

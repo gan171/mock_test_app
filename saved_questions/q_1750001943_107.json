@@ -1,0 +1,32 @@
+{
+    "question": "In the following question, out of the four alternatives, select the word similar in meaning to the word given.\nConsequent",
+    "options": [
+        "Inception",
+        "Ensuing",
+        "Dawn",
+        "Creation"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T20:33:30.777853",
+    "filename": "q_1750001943_107.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 18.23456382751465
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 22.830658197402954
+        }
+    ],
+    "explanation": "\"Consequent\" means following as a result or effect.  \"Ensuing\" means happening or coming after something else, making it the closest synonym.  The other options are incorrect: inception means beginning, dawn means sunrise, and creation means the act of making something.\n\nActive Recall Question:\n\nChoose the word closest in meaning to \"preceding\":\n\na) subsequent\nb) succeeding\nc) antecedent\nd) consequent\n\nAnswer: c) antecedent.  Antecedent means coming before in time or order, the opposite of consequent.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-04",
+        "last_reviewed": "2025-06-27"
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "question": "The growth rate of India's population has been declining since _______.",
+    "options": [
+        "1991",
+        "1981",
+        "1951",
+        "1971"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:08:55.041466",
+    "filename": "q_1750000638_733.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 11.691577672958374
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 3.877899408340454
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 3.5394840240478516
+        }
+    ],
+    "explanation": "The correct answer is 1981.  India's population growth rate began a consistent decline from the 1981 census onwards.  While the rate fluctuated slightly in the years following, the overall trend since then has been a decrease.\nActive Recall Question:  In which decade did India's family planning program significantly impact the nation's population growth rate?  Solution: The 1970s (although the effects were more fully realised in census data from the 1980s).\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-06",
+        "last_reviewed": "2025-06-28"
+    }
+}

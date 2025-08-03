@@ -1,0 +1,32 @@
+{
+    "question": "Electrochemical cell is a device which converts chemical energy into electrical energy in a/an ______.",
+    "options": [
+        "direct redox reaction",
+        "indirect redox reaction",
+        "oxidation reaction",
+        "reduction reaction"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Chemistry",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T11:31:46.436008",
+    "filename": "q_1750000810_558.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 11.194274187088013
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.743221759796143
+        }
+    ],
+    "explanation": "An electrochemical cell works through a redox reaction, but not a direct one.  A direct redox reaction would involve the reactants mixing directly and transferring electrons. In an electrochemical cell, the oxidation and reduction half-reactions are physically separated, occurring at different electrodes (anode and cathode). Electrons flow through an external circuit, connecting these half-reactions. This separation and electron flow make it an indirect redox reaction.\n\nActive Recall Question:\n\nQuestion:  A battery is an example of what type of cell?\n\nAnswer:  A galvanic cell (or voltaic cell), which is a type of electrochemical cell that converts chemical energy into electrical energy through an indirect redox reaction.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

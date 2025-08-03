@@ -1,0 +1,31 @@
+{
+    "question": "What is the duty of the Chief Minister, as mentioned under Article 167 of the Indian Constitution?",
+    "options": [
+        "Communication of all decisions of the Council of Ministers to the Governor.",
+        "Appointment and removal of Council of the Ministers.",
+        "Appointment of the Speaker of the Legislative Assembly.",
+        "Appointment of Advocate General of the state in consultation with Attorney general."
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Polity",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-25T23:19:45.214062",
+    "filename": "q_1750000515_713.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 4.805837392807007
+        }
+    ],
+    "explanation": "Article 167 of the Indian Constitution outlines the Chief Minister's duty to keep the Governor informed of all decisions of the Council of Ministers.  The other options describe powers or responsibilities that are not explicitly stated as duties under this specific article.  Therefore, option 0 is correct.\n\n\nHere's an active recall question:\n\nQuestion:  Which article of the Indian Constitution deals with the appointment of the state's Advocate General?\n\nSolution: Article 165 of the Indian Constitution deals with the appointment of the Advocate General for the state.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-29",
+        "last_reviewed": "2025-06-25"
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "question": "Sakewa is a religious festival celebrated by the Kirat Khambu Rai community of _______.",
+    "options": [
+        "Goa",
+        "Himachal Pradesh",
+        "Sikkim",
+        "Arunachal Pradesh"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Culture",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-22T01:17:06.713066",
+    "filename": "q_1750000629_216.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 4.570160627365112
+        }
+    ],
+    "explanation": "Sakewa is a significant religious festival primarily celebrated by the Kirat Khambu Rai community residing in Sikkim.  The festival involves prayers, rituals, and traditional dances. Therefore, the correct answer is Sikkim.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

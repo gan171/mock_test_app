@@ -1,0 +1,33 @@
+{
+    "question": "Gogol offered me to go to the market in his car.",
+    "options": [
+        "\"Let me take you to the market,\" Gogol offered.",
+        "\"Can I take to the market,\" Gogol asked me.",
+        "\"Let's go to the market in my car,\" Gogol told me.",
+        "\"Can you come with me to the market,\" Gogol asked me."
+    ],
+    "topic": "English",
+    "sub_topic": "Sentence Transformation",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-26T22:49:31.710586",
+    "filename": "q_1750002254_402.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 1,
+        "next_review_date": "2025-07-04",
+        "streak": 2,
+        "last_reviewed": "2025-06-26"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 13.815038919448853
+        }
+    ],
+    "explanation": "The sentence \"Gogol offered me to go to the market in his car\" is grammatically incorrect.  The correct way to express Gogol's offer is to use a structure that reflects the offer being made by him. Option 0, \"Let me take you to the market,\" Gogol offered, accurately reflects this.  It shows Gogol's willingness to take the person to the market. The other options either incorrectly use a question format or misrepresent the nature of Gogol's action as an offer.\n\n\nActive Recall Question:\n\nChoose the correctly punctuated sentence:\n\na)  He said,\"I will come tomorrow\".\nb)  He said, \"I will come tomorrow.\"\nc) He said \"I will come tomorrow\".\nd) He said; \"I will come tomorrow.\"\n\nSolution: b) He said, \"I will come tomorrow.\"  This correctly uses a comma to separate the introductory clause from the direct quote and uses correct quotation marks.\n"
+}

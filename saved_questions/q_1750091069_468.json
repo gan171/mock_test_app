@@ -1,0 +1,13 @@
+{
+    "question": "A # B means 'A is the sister of B'.\nA @ B means 'A is the son of B'.\nA & B means 'A is the father of B'.\nA % B means 'A is the mother of B'.\nIf W & Q # T & Y @ M % K, then how is W related to K?",
+    "options": [
+        "Mother's father",
+        "Brother",
+        "Father's father",
+        "Father"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-16T21:54:29.274420"
+}

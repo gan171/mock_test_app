@@ -1,0 +1,30 @@
+{
+    "question": "The term of trade refers to _______.",
+    "options": [
+        "the excess of import expenditures over export earnings",
+        "the trade agreements",
+        "the terms and conditions on which a country is offered loan",
+        "the ratio between export prices and import prices"
+    ],
+    "correct_answer_index": 3,
+    "topic": "General Knowledge",
+    "sub_topic": "Economics",
+    "timestamp": "2025-06-22T00:50:05.897544",
+    "filename": "q_1749998609.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 3.9881019592285156
+        }
+    ],
+    "explanation": "The correct answer is indeed **the ratio between export prices and import prices**.\n\nTerms of trade (TOT) is an economic indicator that measures the relative price of exports compared to imports.  A country's TOT improves (rises) when the price of its exports rises relative to the price of its imports, meaning it can obtain more imports for the same quantity of exports. Conversely, the TOT deteriorates (falls) when export prices fall relative to import prices.  This directly impacts a country's balance of trade and overall economic well-being.  The other options are incorrect as they describe unrelated economic concepts.\n\n\n**Active Recall Question (SSC CGL style):**\n\n**Question:**  A country's terms of trade improved significantly in 2023. Which of the following best explains this?\n\n(a) Its import prices increased dramatically while export prices remained stable.\n(b) Its export prices increased significantly while import prices remained stable or decreased.\n(c) Both import and export prices decreased significantly, but import prices fell more sharply.\n(d) Both import and export prices increased significantly, but export prices increased more sharply.\n\n**Solution:** The correct answer is (b).  An improvement in terms of trade means that the relative price of exports has risen compared to imports.  Option (b) directly reflects this scenario.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

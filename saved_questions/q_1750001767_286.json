@@ -1,0 +1,30 @@
+{
+    "question": "In the following question, out of the four alternatives, select the word similar in meaning to the word given.\nPillage",
+    "options": [
+        "Bequeath",
+        "Consign",
+        "Entrust",
+        "Desecrate"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-22T01:05:17.422808",
+    "filename": "q_1750001767_286.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 5.282373666763306
+        }
+    ],
+    "explanation": "The word \"pillage\" means to rob a place of its valuable possessions by force, especially during wartime.  \"Desecrate\" means to damage or defile something sacred. Both words imply a destructive and disrespectful act, although one focuses on material goods and the other on sacred things.  Therefore, \"desecrate\" is the closest synonym.  The other options are incorrect because they imply giving something away (bequeath, consign, entrust).\n\n\nActive Recall Question:\n\nChoose the word that is most similar in meaning to \"reprehensible\":\n\nOptions:\na) Laudable\nb) Blameworthy\nc) Commendable\nd) Praiseworthy\n\nSolution: b) Blameworthy.  Reprehensible and blameworthy both mean deserving of blame or censure.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

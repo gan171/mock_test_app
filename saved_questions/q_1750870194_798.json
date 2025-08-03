@@ -1,0 +1,27 @@
+{
+    "question": "Who among the following confirmed Maxwell's theories with the discovery of radio waves and also became the first person to transmit and receive controlled radio waves in 1886?",
+    "options": [
+        "Heinrich Hertz",
+        "William Hopkins",
+        "Guglielmo Marconi",
+        "Michael Faraday"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Physics",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T11:09:29.703481",
+    "filename": "q_1750870194_798.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 6.796053647994995
+        }
+    ],
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-05"
+    },
+    "explanation": "Heinrich Hertz confirmed James Clerk Maxwell's electromagnetic theory by experimentally generating and detecting radio waves.  Maxwell's theory predicted the existence of these waves, but Hertz was the first to prove it through his experiments in 1886.  While Marconi later developed practical radio technology, Hertz's work was foundational.\n\n\nActive Recall Question:\n\nWhich scientist is credited with the discovery of electromagnetic induction?  \n\nSolution: Michael Faraday\n"
+}

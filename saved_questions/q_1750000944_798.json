@@ -1,0 +1,37 @@
+{
+    "question": "Which of the following is NOT related to the 'Trinity of Carnatic Music'?",
+    "options": [
+        "Syama Shastri",
+        "Tyagaraja",
+        "Purandara Das",
+        "Muthuswami Dikshitar"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Classical Music",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-26T22:45:46.909851",
+    "filename": "q_1750000944_798.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 6.71677565574646
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 6.454014539718628
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 8.668540954589844
+        }
+    ],
+    "explanation": "The Trinity of Carnatic Music refers to three composers: Tyagaraja, Muthuswami Dikshitar, and Syama Sastri.  Purandara Dasa, while a highly influential figure in the development of Carnatic music, is not considered part of this Trinity. He is known as the \"father of Carnatic music\" for his significant contributions to its structure and pedagogy, but the Trinity designation specifically refers to those three later composers.\n \n\nHere's an active recall question:\n\nQuestion:  Identify the grammatical error in the following sentence: \"The committee are meeting tomorrow to discuss the budget.\"\n\nSolution: The error lies in the subject-verb agreement.  \"Committee\" is a singular noun, even though it represents a group.  Therefore, the correct verb is \"is,\" not \"are.\" The corrected sentence is: \"The committee is meeting tomorrow to discuss the budget.\"\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-03",
+        "last_reviewed": "2025-06-26"
+    }
+}

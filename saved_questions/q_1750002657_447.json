@@ -1,0 +1,15 @@
+{
+    "question": "Improve the bracketed part of the sentence.\nWe do not (agree on) certain things.",
+    "options": [
+        "agree to",
+        "agree about",
+        "agree of",
+        "No improvement"
+    ],
+    "topic": "English",
+    "sub_topic": "Grammar",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-18T20:38:33.534164",
+    "filename": "q_1750002657_447.json",
+    "explanation": "Could not generate explanation: AI Model not available."
+}

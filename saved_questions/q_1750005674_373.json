@@ -1,0 +1,13 @@
+{
+    "question": "The population of country A decreased by p% and the population of country B decreased by q% from the year 2020 to 2021. Here, 'p' is greater than 'q'. Let, 'x' be the ratio of the population of country A to the population of country B in the given year. What is the percentage decrease in 'x' from 2020 to 2021?",
+    "options": [
+        "100(p-q)/(100-q)",
+        "100(p-q)/(100+p)",
+        "100(p-q)/(100-p)",
+        "100(p-q)/(100+q)"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Percentage",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-15T22:11:14.914089"
+}

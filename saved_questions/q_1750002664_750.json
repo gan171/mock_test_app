@@ -1,0 +1,37 @@
+{
+    "question": "Waggish",
+    "options": [
+        "Jocular",
+        "Whimsical",
+        "Flippant",
+        "Solemn"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-27T20:30:03.166928",
+    "filename": "q_1750002664_750.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 8.517405033111572
+        },
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 4.534961700439453
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.3612353801727295
+        }
+    ],
+    "explanation": "The provided answer is incorrect.  \"Waggish\" means playfully mischievous or humorous.  Therefore, the correct synonyms are \"jocular\", \"whimsical\", and \"flippant\". \"Solemn\" is an antonym, meaning serious and dignified.\n\n\nActive Recall Question:\n\nChoose the word that is most nearly opposite in meaning to \"frivolous\":\n\na)  Serious\nb)  Silly\nc)  Lighthearted\nd)  Playful\n\nSolution: a) Serious\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-30",
+        "last_reviewed": "2025-06-27"
+    }
+}

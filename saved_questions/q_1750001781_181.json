@@ -1,0 +1,32 @@
+{
+    "question": "In the following question, out of the four alternatives, select the alternative which is the best substitute of the words/sentence. \nOptimistic in an apparently difficult situation",
+    "options": [
+        "Sanguine",
+        "Pallid",
+        "Pessimistic",
+        "Sallow"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-22T00:42:34.413053",
+    "filename": "q_1750001781_181.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 3,
+        "next_review_date": "2025-06-30",
+        "streak": 2
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 4.975076198577881
+        }
+    ],
+    "explanation": "The question asks for a synonym of \"optimistic in an apparently difficult situation\".  Let's examine the options:\n\n* **Sanguine:** This word means cheerfully optimistic, especially in a difficult situation.  This is the perfect fit.\n\n* **Pallid:** Means pale, lacking color; it doesn't relate to optimism.\n\n* **Pessimistic:** The opposite of optimistic.\n\n* **Sallow:** Means having a yellowish or sickly pale complexion; again, unrelated to optimism.\n\nTherefore, \"sanguine\" is the best substitute because it directly captures the meaning of being optimistic despite facing difficulty.\n\n\n**Active Recall Question (SSC CGL type):**\n\nChoose the word that best replaces the underlined phrase:  The soldier, despite facing imminent danger, remained __<u>calm and hopeful</u>__.\n\na)  Pessimistic\nb)  Sanguine\nc)  Apprehensive\nd)  Despondent\n\n**Solution:**  The answer is (b) Sanguine.  The phrase \"calm and hopeful\" in a difficult situation mirrors the definition of sanguine.\n"
+}

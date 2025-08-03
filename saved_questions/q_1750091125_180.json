@@ -1,0 +1,28 @@
+{
+    "question": "The pattern followed in the given sets is:\nLogic: (First term \u00f7 2) + Second term = Third term\nNow we apply the pattern on the given sets:\n(24, 9, 21)\n(34, 16, 33)",
+    "options": [
+        "(34, 8, 28)",
+        "(53, 6, 34)",
+        "(43, 17, 41)",
+        "(42, 9, 30)"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-26T23:25:58.862399",
+    "filename": "q_1750091125_180.json",
+    "learning_data": {
+        "streak": 1,
+        "last_reviewed": "2025-06-26",
+        "next_review_date": "2025-06-29",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 33.62157940864563
+        }
+    ],
+    "explanation": "The pattern is (First term \u00f7 2) + Second term = Third term. Let's check each option:\n\nOption 1: (34 \u00f7 2) + 8 = 24 \u2260 28\nOption 2: (53 \u00f7 2) + 6 = 32.5 \u2260 34\nOption 3: (42 \u00f7 2) + 9 = 30. This follows the pattern.\nOption 4: (43 \u00f7 2) + 17 = 38.5 \u2260 41\n\n\nTherefore, only option 3 follows the given pattern.\n\nActive Recall Question:\n\nFind the missing number in the series: (16, 5, 13), (22, 7, 18), (x, 9, 25)\n\n\nSolution: Following the same pattern, (x/2) + 9 = 25. Solving for x gives x = 32.\n"
+}

@@ -1,0 +1,35 @@
+{
+    "question": "In the following question, out of the four alternatives, select the word similar in meaning to the word given.\nPosterior",
+    "options": [
+        "Anterior",
+        "Antecedent",
+        "Dorsal",
+        "Former"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T20:30:59.181223",
+    "filename": "q_1750002505_339.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-20",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 3.3879740238189697
+        }
+    ],
+    "explanation": "Posterior means situated behind or at the rear.  Dorsal means relating to the upper side or back of an animal, human, or organ.  Therefore, 'dorsal' is the closest synonym.  The other options are incorrect: Anterior means situated in the front, antecedent refers to something that precedes something else, and former refers to something that existed previously.\n\nActive Recall Question:\n\nQuestion: Choose the word most similar in meaning to \"Inferior\".\n\nOptions: a) Superior  b) Subordinate  c) Elevated d) Paramount\n\nAnswer: b) Subordinate.  Inferior means lower in rank or status, just as subordinate does.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-01",
+        "last_reviewed": "2025-06-27"
+    }
+}

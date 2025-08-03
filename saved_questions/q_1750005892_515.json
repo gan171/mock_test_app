@@ -1,0 +1,21 @@
+{
+    "question": "\u0394XYZ ~ \u0394GST and XY : GS = 2 : 3, XV is the median to the side YZ, and GD is the median to the side ST. The value of (YV/SD)\u00b2 is _____.",
+    "options": [
+        "4/9",
+        "3/5",
+        "1/4",
+        "2/3"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Geometry",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-15T22:14:52.142394",
+    "filename": "q_1750005892_515.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        }
+    ],
+    "explanation": "Since triangles XYZ and GST are similar (\u0394XYZ ~ \u0394GST), the ratio of their corresponding sides is constant.  We are given that XY : GS = 2 : 3.  This means that the ratio of any corresponding side in \u0394XYZ to its corresponding side in \u0394GST is 2/3.\n\nMedians divide sides in half.  Therefore, YV = YZ/2 and SD = ST/2.  Because YZ and ST are corresponding sides, YZ : ST = 2 : 3.\n\nSubstituting, we get:\n\nYV/SD = (YZ/2) / (ST/2) = YZ/ST = 2/3\n\nTherefore, (YV/SD)\u00b2 = (2/3)\u00b2 = 4/9\n"
+}

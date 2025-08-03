@@ -1,0 +1,56 @@
+{
+    "question": "A. Therefore, always endeavour to speak positively so that it creates a good impression on someone.\nB. People's words can have a big effect on others' lives.\nC. It might just be the difference between life and death.\nD. Think about what you say before it comes out of your mouth.",
+    "options": [
+        "BDAC",
+        "CADB",
+        "DBCA",
+        "BDCA"
+    ],
+    "topic": "English",
+    "sub_topic": "Sentence Ordering",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-27T20:29:27.816607",
+    "filename": "q_1750002009_968.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 18.89812970161438
+        },
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 5.3081865310668945
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 5.198161602020264
+        },
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 26.386895179748535
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 14.082687139511108
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 29.943626642227173
+        }
+    ],
+    "explanation": "The correct order is BDCA because it presents a logical flow of reasoning.\n\nB introduces the main idea: words impact lives.\nD provides a practical suggestion: think before speaking.\nC illustrates the severity of the impact (life or death).\nA concludes by advising positive speech for a good impression.  The order BDCA builds a coherent argument.\n  \nActive Recall Question:\n\nRearrange the following sentences to form a coherent paragraph:\n\n1.  The project was completed ahead of schedule.\n2.  This was due to the team's efficient work ethic.\n3.  Consequently, the company saved considerable resources.\n4.  Their dedication ensured timely delivery.\n\nSolution: 2413\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-01",
+        "last_reviewed": "2025-06-27"
+    }
+}

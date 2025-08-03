@@ -1,0 +1,32 @@
+{
+    "question": "Match the columns.\nColumn-A (Disorder)\ni. Gaucher disease\nii. Hunter syndrome\niii. Tay-Sachs disease\niv. Phenylketonuria\nColumn-B (Enzyme)\na. Phenylalanine hydroxylase\nb. Hexosaminidase A\nc. Iduronate-2-sulfatase\nd. Glucocerebrosidase",
+    "options": [
+        "i - a, ii - b, iii - c, iv - d",
+        "i - b, ii - c, iii - a, iv - d",
+        "i - d, ii - c, iii - b, iv - a",
+        "i - b, ii - a, iii - d, iv - c"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T11:33:54.347145",
+    "filename": "q_1750000510_657.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 13.91264820098877
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 19.661932229995728
+        }
+    ],
+    "explanation": "This question tests knowledge of genetic disorders and the enzymes involved.  The correct answer matches each disorder in Column A with its deficient enzyme in Column B.\n\ni. Gaucher disease is caused by a deficiency in the enzyme glucocerebrosidase (d).\nii. Hunter syndrome is caused by a deficiency in the enzyme iduronate-2-sulfatase (c).\niii. Tay-Sachs disease is caused by a deficiency in the enzyme hexosaminidase A (b).\niv. Phenylketonuria (PKU) is caused by a deficiency in the enzyme phenylalanine hydroxylase (a).\n\nTherefore, the correct matching is i-d, ii-c, iii-b, iv-a.\n\n\nActive Recall Question:\n\nWhich lysosomal storage disorder is caused by a deficiency in \u03b1-galactosidase A?\n\nSolution: Fabry disease\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

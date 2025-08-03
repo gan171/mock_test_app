@@ -1,0 +1,32 @@
+{
+    "question": "In the following question, some part of the sentence may have errors. Find out which part of the sentence has an error and select the appropriate option. If a sentence is free from error, select 'No Error'.\nEconomically, we (1)/ understand the world (2)/ round us in terms of scarcity. (3)/No Error (4)",
+    "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+    ],
+    "topic": "English",
+    "sub_topic": "Error Detection",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T20:39:04.523403",
+    "filename": "q_1750002212_838.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 12.652545690536499
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 8.205010175704956
+        }
+    ],
+    "explanation": "The error lies in part 3.  The preposition \"round\" should be \"around\".  The correct phrase is \"around us\".  The sentence should read: \"Economically, we understand the world around us in terms of scarcity.\"\n\nActive Recall Question:\n\nWhich option corrects the prepositional error in this sentence:  \"The dog ran  the house.\"\n\nOptions: \na) The dog ran into the house.\nb) The dog ran at the house.\nc) The dog ran by the house.\nd) The dog ran on the house.\n\nSolution: a) The dog ran into the house.  \"Into\" correctly indicates the dog's movement inside the house.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 2,
+        "next_review_date": "2025-07-01"
+    }
+}

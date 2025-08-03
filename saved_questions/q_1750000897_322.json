@@ -1,0 +1,37 @@
+{
+    "question": "Mahavir Jayanti celebrates the birthday of Lord Mahavira who is the ______ Tirthankara of Jainism.",
+    "options": [
+        "23rd",
+        "24th",
+        "25th",
+        "26th"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T11:30:45.803508",
+    "filename": "q_1750000897_322.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 6.316237926483154
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 5.018298864364624
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.660930871963501
+        }
+    ],
+    "explanation": "The correct answer is 24th.  Lord Mahavira is the 24th Tirthankara in Jainism.  Tirthankaras are revered spiritual teachers in Jainism who have attained liberation (moksha).\nActive recall question:  Identify the founder of the Digambara sect of Jainism.\nSolution: Bhadrabahu.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

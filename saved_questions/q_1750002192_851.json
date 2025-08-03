@@ -1,0 +1,21 @@
+{
+    "question": "Q4. You said, \"Priya kept watching television till her mother exploded at her.\"",
+    "options": [
+        "You said that Priya had kept watching television till her mother exploded at her",
+        "You said that Priya kept watching television till her mother had exploded at her.",
+        "You said that Priya kept watching television till her mother exploded at her.",
+        "You said that Priya had kept watching television till her mother had exploded at her."
+    ],
+    "topic": "English",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-18T19:25:35.383285",
+    "filename": "q_1750002192_851.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        }
+    ],
+    "explanation": "The correct answer is **\"You said that Priya had kept watching television till her mother exploded at her.\"**  This is because of the tense consistency and the concept of reported speech.\n\nThe original sentence uses a past continuous tense (\"kept watching\") and a simple past tense (\"exploded\").  When converting direct speech (\"Priya kept watching...\") into reported speech (\"You said that...\"), we need to shift the tenses back one step.\n\n* **\"kept watching\" (past continuous)** becomes **\"had kept watching\" (past perfect continuous)**. This shows that the watching was *ongoing* *before* the mother's explosion.\n\n* **\"exploded\" (simple past)** becomes **\"exploded\" (simple past)**. This is because the explosion is already described as a single event in the past.  We don't need to change it to past perfect (\"had exploded\") because it's not an event that happened *before* another past event in this context.  The mother's explosion is the concluding event of the sequence.\n\nTherefore, the past perfect continuous (\"had kept watching\") accurately reflects the duration of Priya's television watching *before* the interruption caused by her mother's outburst.\n\n\n**Active Recall Question:**\n\n**Question:**  Convert the following direct speech into indirect speech:  \"He said, 'I will finish my work tomorrow.'\"\n\n**Solution:** He said that he would finish his work the next day. (This shows the shift from future simple (\"will finish\") in direct speech to conditional perfect (\"would finish\") in indirect speech.)\n"
+}

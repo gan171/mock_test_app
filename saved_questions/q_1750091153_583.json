@@ -1,0 +1,13 @@
+{
+    "question": "The pattern followed in the given series is:\nThe trapezium moves 90 degree in anti-clockwise direction and after every two steps changed their places.\nThe circles move 90 degree in clockwise direction and change its places alternatively.\nNext step:\nThe trapezium will be at the bottom left corner with its base towards the side of the square. The circle will be at the center with the shaded part in the upper right half.\nNow we consider the given options:",
+    "options": [
+        "The pattern is correct.",
+        "The trapezium is positioned incorrectly.",
+        "The shaded part in the circle is incorrect.",
+        "The shaded part in the circle is incorrect."
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-16T21:55:53.085565"
+}

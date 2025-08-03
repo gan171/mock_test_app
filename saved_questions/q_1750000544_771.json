@@ -1,0 +1,32 @@
+{
+    "question": "The 'Joenpa Legso' is a welcome dance of _________.",
+    "options": [
+        "Afghanistan",
+        "Bhutan",
+        "Sri Lanka",
+        "Bangladesh"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Culture",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-25T23:18:02.657982",
+    "filename": "q_1750000544_771.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 6.530817270278931
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 4.099929571151733
+        }
+    ],
+    "explanation": "The Joenpa Legso is a welcome dance performed in Bhutan.  It's a traditional Bhutanese dance often used to greet guests and dignitaries.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-03",
+        "last_reviewed": "2025-06-25"
+    }
+}

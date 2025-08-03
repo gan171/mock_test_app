@@ -1,0 +1,37 @@
+{
+    "question": "P: When all the credit worthy people were given loans to a logical limit, they ceased to be a part of the market.\nQ: Even this would have been understandable if it could work as an eye opener.\nR: Owing to the materialistic culture elsewhere, it was possible to keep selling newer products to the consumers despite having existing ones which served equally well.\nS: They were lured through advertising and marketing techniques of 'dustbinisation' of the customer; and then finally, once they became ready customers, they were given loans and credits to help them by more and more.",
+    "options": [
+        "PRQS",
+        "RSPQ",
+        "QSPR",
+        "RPQS"
+    ],
+    "topic": "English",
+    "sub_topic": "Sentence Ordering",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T19:41:35.045640",
+    "filename": "q_1750002682_519.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 76.03025722503662
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 39.83258938789368
+        },
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 40.85497689247131
+        }
+    ],
+    "explanation": "The correct answer is RSPQ because this order presents a logical flow of ideas.\n\nR introduces the context: a materialistic culture enabling continuous product sales despite existing sufficient goods.  S explains the manipulative sales tactics used (advertising and loans) to create demand. P describes the consequence: credit-worthy individuals, saturated with debt, leaving the market.  Q offers a concluding, slightly cynical observation about the system's failure despite its potential for positive impact.  The sequence RSPQ creates a coherent narrative.\n \n\nActive Recall Question:\n\nRearrange the following sentences to form a coherent paragraph.\n\nA.  The government implemented strict regulations to curb excessive spending.\nB. This led to a significant decrease in consumer debt.\nC. Initially, consumer spending was rampant, fueled by easy credit.\nD.  However, this also resulted in a slowdown of economic growth.\n\nSolution: The correct order is CABD.\n",
+    "learning_data": {
+        "streak": 0,
+        "next_review_date": "2025-06-29",
+        "last_reviewed": "2025-06-28"
+    }
+}

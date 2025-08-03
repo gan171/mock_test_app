@@ -1,0 +1,26 @@
+{
+    "question": "Who among the following was described by Rabindranath Tagore as Nritya Samragni, meaning the empress of dance?",
+    "options": [
+        "Geetanjali Lal",
+        "Sitara Devi",
+        "Rohini Bhare",
+        "Kumudini Lakhia"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Arts and Culture",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-22T01:02:32.409879",
+    "filename": "q_1750000842_996.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 5.927933931350708
+        }
+    ],
+    "explanation": "The correct answer is Sitara Devi.  Rabindranath Tagore, a renowned poet and writer, bestowed the title \"Nritya Samragni\" (Empress of Dance) upon Sitara Devi in recognition of her exceptional talent and mastery in Indian classical dance.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

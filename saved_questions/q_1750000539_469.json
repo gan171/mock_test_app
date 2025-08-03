@@ -1,0 +1,31 @@
+{
+    "question": "In which state is the Gorumara National Park located?",
+    "options": [
+        "Assam",
+        "West Bengal",
+        "Uttarakhand",
+        "Bihar"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-23T01:28:01.058986",
+    "filename": "q_1750000539_469.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 4.236125707626343
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 4.363925457000732
+        }
+    ],
+    "explanation": "Gorumara National Park is located in the state of West Bengal, India.  It's known for its diverse flora and fauna, including the Indian rhinoceros.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "question": "In which year did the Indian football team go on its first known official international tour?",
+    "options": [
+        "1924",
+        "1950",
+        "1914",
+        "1947"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-22T00:46:01.422149",
+    "filename": "q_1750000886_203.json",
+    "learning_data": {
+        "streak": 2,
+        "last_reviewed": "2025-06-16",
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 6.679901361465454
+        }
+    ],
+    "explanation": "Could not generate explanation: AI Model not available."
+}

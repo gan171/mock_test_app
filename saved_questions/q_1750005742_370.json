@@ -1,0 +1,26 @@
+{
+    "question": "By mistake, instead of dividing Rs. 702 among Ram, Ramesh, and Naresh in the ratio 1/3 : 1/4 : 1/6, it was divided in the ratio of 3 : 4 : 6. Who gained the most and by how much?",
+    "options": [
+        "Ram Rs. 158",
+        "Ramesh Rs. 158",
+        "Naresh Rs. 168",
+        "Ram Rs. 168"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Ratio and Proportion",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-23T00:13:07.662043",
+    "filename": "q_1750005742_370.json",
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 128.2093060016632
+        }
+    ],
+    "explanation": "To solve this, first find a common denominator for the ratios 1/3, 1/4, and 1/6.  The least common denominator is 12.  This converts the ratios to 4/12 : 3/12 : 2/12, which simplifies to 4:3:2.\n\nNext,  divide Rs. 702 in the ratio 4:3:2:\n\n* Ram's share (correct) = (4/9) * 702 = 312\n* Ramesh's share (correct) = (3/9) * 702 = 234\n* Naresh's share (correct) = (2/9) * 702 = 156\n\n\nNow, divide Rs. 702 in the ratio 3:4:6:\n\n* Ram's share (incorrect) = (3/13) * 702 = 162\n* Ramesh's share (incorrect) = (4/13) * 702 = 216\n* Naresh's share (incorrect) = (6/13) * 702 = 324\n\n\nFinally, find the difference between the correct and incorrect shares for each person:\n\n* Ram: 162 - 156 = 6\n* Ramesh: 216 - 234 = -18\n* Naresh: 324 - 156 = 168\n\nNaresh gained the most (Rs. 168).  Therefore, the correct answer is option 2.\n\n\nHere's an active recall question:\n\nA sum of money is divided among A, B, and C in the ratio 2:3:5. If C gets Rs. 150 more than A, what is the total sum of money?\n\nSolution:\n\nLet the shares of A, B, and C be 2x, 3x, and 5x respectively.\nC gets Rs. 150 more than A, so 5x - 2x = 150.\n3x = 150\nx = 50\nTotal sum = 2x + 3x + 5x = 10x = 10 * 50 = Rs. 500\n",
+    "learning_data": {
+        "streak": 0,
+        "next_review_date": "2025-06-24"
+    }
+}

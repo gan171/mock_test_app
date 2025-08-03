@@ -1,0 +1,27 @@
+{
+    "question": "Which of the following statement(s) is/are INCORRECT vis-\u00e0-vis features of the Indian Constitution?\n1) Though India has a federal system, the Constitution does not mention the word 'federation'.\n2) Article 5 of the Constitution says that the Parliament by law can create a new state.\n3) On the subjects in the Union list, each State Legislature can enact laws for the State.\n4) Both the Parliament and State Legislature can pass laws on subjects in concurrent list.",
+    "options": [
+        "Only 1",
+        "1 and 3",
+        "2 and 3",
+        "1 and 4"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-26T22:39:19.197422",
+    "filename": "q_1750000718_582.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 15.942229986190796
+        }
+    ],
+    "explanation": "The question tests knowledge of the Indian Constitution's federal features. Let's analyze each statement:\n\n1. Correct. India's system is federal, but the word \"federation\" isn't explicitly used in the Constitution.  It's implied through the distribution of powers.\n\n2. Incorrect. Article 3, not Article 5, deals with the power of Parliament to form new states or alter boundaries. Article 5 deals with citizenship.\n\n3. Incorrect.  State Legislatures cannot make laws on subjects in the Union List.  Only the Parliament can legislate on these.\n\n4. Correct. Both Parliament and State Legislatures can make laws on subjects in the Concurrent List.  However, if there's a conflict, Parliament's law prevails.\n\n\nTherefore, statements 2 and 3 are incorrect.\n\n\nActive Recall Question:\n\nWhich article of the Indian Constitution deals with the power of Parliament to admit new states into the Union?  \n\nSolution: Article 2.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

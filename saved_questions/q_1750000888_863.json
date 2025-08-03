@@ -1,0 +1,30 @@
+{
+    "question": "Which is the waterbody that separates Andaman Islands and Nicobar Islands?",
+    "options": [
+        "Nine Degree Channel",
+        "Ten Degree Channel",
+        "Eleven Degree Channel",
+        "Eight Degree Channel"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-22T00:46:18.044928",
+    "filename": "q_1750000888_863.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 4.885286808013916
+        }
+    ],
+    "explanation": "The correct answer is **Ten Degree Channel**.  This is a geographical fact.  The Ten Degree Channel is a body of water separating the Andaman Islands and the Nicobar Islands in the Bay of Bengal.  The name derives from its approximate location at 10 degrees north latitude. The other options are not the primary water body separating these island groups.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30"
+    }
+}

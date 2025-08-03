@@ -1,0 +1,13 @@
+{
+    "question": "If X + (1/X) = 2 cos \u03b8, then X\u00b3 + (1/X\u00b3) = ?",
+    "options": [
+        "2 cos 2\u03b8",
+        "cos 3\u03b8",
+        "2 cos 3\u03b8",
+        "cos 2\u03b8"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-15T22:16:24.969973"
+}

@@ -1,0 +1,13 @@
+{
+    "question": "Three of the following number-pairs are alike in some manner and hence form a group. Which number-pair does not belong to that group? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)\n1. 21 - 420\n2. 22 - 462\n3. 18 - 306\n4. 15 - 240",
+    "options": [
+        "21 - 420",
+        "22 - 462",
+        "18 - 306",
+        "15 - 240"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-16T21:57:29.995596"
+}

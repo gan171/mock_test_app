@@ -1,0 +1,26 @@
+{
+    "question": "Non-Tax revenue is part of _________.",
+    "options": [
+        "Revenue Expenditure",
+        "Revenue Receipts",
+        "Capital Expenditure",
+        "Capital Receipts"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Economics",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-22T01:01:33.803851",
+    "filename": "q_1750000994_625.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 12.92470932006836
+        }
+    ],
+    "explanation": "Non-tax revenue is indeed part of Revenue Receipts. Revenue receipts are government incomes that don't lead to a liability or reduction in assets.  Non-tax revenue includes things like fees, fines, and grants.  They are different from Capital Receipts which involve liabilities or asset reduction (like loans or disinvestment). Revenue expenditure is what the government spends, and capital expenditure is on assets.\n\n\nActive Recall Question:\n\nChoose the correct option: Which of the following is NOT a component of revenue receipts?\n\na)  Tax revenue\nb)  Interest receipts\nc)  Borrowings \nd)  Grants-in-aid\n\nSolution: c) Borrowings. Borrowings are capital receipts, not revenue receipts, as they create a liability for the government.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

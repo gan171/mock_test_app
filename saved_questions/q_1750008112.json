@@ -1,0 +1,22 @@
+{
+    "question": "(0.20, 5, 25)\n(0.083, 12, 144)",
+    "options": [
+        "(0.240, 4, 16)",
+        "(0.143, 6, 36)",
+        "(0.056, 18, 289)",
+        "(0.063, 16, 256)"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-26T23:24:42.319700",
+    "filename": "q_1750008112.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 12.228975057601929
+        }
+    ],
+    "explanation": "The pattern is that the third number is the square of the second number, and the first number is the second number divided by the square root of the third number.\n\n\nLet's check the correct option:\n\nOption 3: (0.063, 16, 256)\n\n* 16\u00b2 = 256 (This satisfies the first part of the pattern)\n* 16/\u221a256 = 16/16 = 1  This does not satisfy the second part of the pattern.  There seems to be a mistake in the question or the given answer. There is no consistent mathematical relationship between the three numbers in each set that explains why option 3 is the correct answer.  The given answer key is likely incorrect.\n"
+}

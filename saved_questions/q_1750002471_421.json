@@ -1,0 +1,41 @@
+{
+    "question": "To Indict",
+    "options": [
+        "To Arraign",
+        "To Censure",
+        "To Exonerate",
+        "To Impeach"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T23:31:27.800281",
+    "filename": "q_1750002471_421.json",
+    "learning_data": {
+        "streak": 0,
+        "last_reviewed": "2025-06-28",
+        "next_review_date": "2025-06-29",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 11.744412183761597
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 2.6248905658721924
+        }
+    ],
+    "explanation": "Could not generate explanation: AI Model not available."
+}

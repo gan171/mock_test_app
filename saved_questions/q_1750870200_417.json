@@ -1,0 +1,27 @@
+{
+    "question": "Match the pair correctly:\n\nNational Waterways\n(a) NW-1\n(b) Nw-2\n(c) NW-3\n(d) NW-5\n\nStretch\n1. Kakinada-Puducherry\n2. Kottapuram-Kallam\n3. Allahabad - Haldia\n4. Sadiya- Dhubri\n5. Talchar-Dhamra",
+    "options": [
+        "a-2, b-5, c-3, d-1",
+        "a-4, b-3, c-5, d-1",
+        "a-1, b-2, c-4, d-5",
+        "a-3, b-4, c-2, d-5"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T11:39:38.732189",
+    "filename": "q_1750870200_417.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 18.41855216026306
+        }
+    ],
+    "explanation": "This question tests knowledge of India's National Waterways.  The correct answer, option 3, matches the National Waterways with their respective stretches:\n\nNW-1: Allahabad - Haldia (3)\nNW-2: Sadiya - Dhubri (4)\nNW-3: Kottapuram - Kollam (2)\nNW-5: Talcher - Dhamra (5)\n\n\nActive Recall Question:\n\nWhich National Waterway connects Brahmaputra river and connects to Bangladesh?\n\n\nSolution: NW-2 (Sadiya-Dhubri) connects to the Brahmaputra river which further connects to Bangladesh.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

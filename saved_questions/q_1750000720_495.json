@@ -1,0 +1,37 @@
+{
+    "question": "According to Census of India 2011, what was the sex ratio recorded in the Union Territory of Puducherry?",
+    "options": [
+        "1095 females/1000 males",
+        "1037 females/1000 males",
+        "890 females/1000 males",
+        "980 females/1000 males"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "General Knowledge",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T11:31:25.018203",
+    "filename": "q_1750000720_495.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 5.739242315292358
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 6.866515398025513
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 3.030177354812622
+        }
+    ],
+    "explanation": "This is a General Knowledge question based on the 2011 Census of India.  The correct answer, 1037 females per 1000 males, reflects the sex ratio recorded in Puducherry according to that census.  The sex ratio is a demographic indicator showing the number of females for every 1000 males in a population.\n\n\nActive Recall Question:\n\nWhat was the overall sex ratio of India as per the 2011 Census?\n\nSolution: The overall sex ratio of India as per the 2011 Census was 940 females per 1000 males.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

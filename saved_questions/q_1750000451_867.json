@@ -1,0 +1,27 @@
+{
+    "question": "The term of trade refers to ________.",
+    "options": [
+        "the excess of import expenditures over export earnings",
+        "the trade agreements",
+        "the terms and conditions on which a country is offered loan",
+        "the ratio between export prices and import prices"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Economics",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-26T22:23:02.162968",
+    "filename": "q_1750000451_867.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 4.322079181671143
+        }
+    ],
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-07-03"
+    },
+    "explanation": "The term of trade reflects a country's export prices relative to its import prices.  A higher term of trade indicates that a country can import more goods and services for a given quantity of exports, while a lower term of trade signifies the opposite.  Options 1, 2, and 3 are incorrect as they describe unrelated economic concepts.\n\n\nActive Recall Question:\n\nWhat is the meaning of a \"favorable\" balance of trade, and how does it relate to the terms of trade?\n\nSolution: A favorable balance of trade implies that a country's exports exceed its imports.  A favorable balance of trade often (but not always) correlates with a better term of trade (higher export prices relative to import prices), though other factors can influence both independently.\n"
+}

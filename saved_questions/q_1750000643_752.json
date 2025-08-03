@@ -1,0 +1,26 @@
+{
+    "question": "What is the balance of trade of a country?",
+    "options": [
+        "Number of imports",
+        "Number of exports",
+        "Ratio of international trade",
+        "Difference between imports and exports"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Economics",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-22T01:22:14.763975",
+    "filename": "q_1750000643_752.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 4.375104188919067
+        }
+    ],
+    "explanation": "The balance of trade represents the difference between a country's total exports and total imports.  A positive balance (more exports than imports) is a trade surplus, while a negative balance (more imports than exports) is a trade deficit. The other options are incorrect; they do not fully capture the concept of the balance of trade.\n\nActive Recall Question:\n\nQuestion:  Choose the sentence that correctly uses the word 'principal'.\n\nOptions: \na) The principal reason for his absence was illness.\nb)  The principal of the school is very strict.\nc) Both a and b.\nd) Neither a nor b.\n\nSolution: c) Both a and b are correct.  'Principal' can function as an adjective meaning \"main\" or \"chief,\" or as a noun meaning \"head of a school\".\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

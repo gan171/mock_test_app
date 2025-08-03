@@ -1,0 +1,28 @@
+{
+    "question": "In which year was tennis included in the Olympic games?",
+    "options": [
+        "1927",
+        "1935",
+        "1896",
+        "1948"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-24T10:34:24.799647",
+    "filename": "q_1750000652_610.json",
+    "learning_data": {
+        "streak": 2,
+        "last_reviewed": "2025-06-16",
+        "next_review_date": "2025-07-02",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 5.513559818267822
+        }
+    ],
+    "explanation": "Tennis was first included in the Olympic Games in 1896 at the Athens Games.  The other options are incorrect.\n\n\nActive Recall Question:\n\nIn what year were women first allowed to compete in tennis at the Olympic Games?\n\nSolution: 1900\n"
+}

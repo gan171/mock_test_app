@@ -1,0 +1,13 @@
+{
+    "question": "P: While the Soviet Government bought grain and other foreign consumer goods to be sold in domestic markets at heavily subsidized rates, Russia rejected socialism.\nQ: The oil industry was the prime target of a sweeping privatization drive launched after the break-up of the Soviet Union.\nR: The Russian government has failed to do for its people even a fraction of what the Soviet Union, with twice the population, did with the revenue generated from oil.\nS: However, not all Russian have been rolling in oil wealth.",
+    "options": [
+        "QSRP",
+        "PRQS",
+        "RQSP",
+        "RSPQ"
+    ],
+    "topic": "English",
+    "sub_topic": "Sentence Ordering",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-15T21:19:48.680199"
+}

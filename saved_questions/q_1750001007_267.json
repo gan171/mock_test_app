@@ -1,0 +1,37 @@
+{
+    "question": "The famous poet and playwright Rajashekhar was the court poet in the court of which of the following Pratihara kings?",
+    "options": [
+        "Rambhadra",
+        "Rajpal",
+        "Devpal",
+        "Mahinder Pal"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-27T11:31:36.022303",
+    "filename": "q_1750001007_267.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 6.082897186279297
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 3.5672550201416016
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 3.760866165161133
+        }
+    ],
+    "explanation": "Rajashekhar, a renowned poet and playwright, served as the court poet under the Pratihara king Mahendrapala I.  This is a historical fact pertaining to ancient Indian history.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-01",
+        "last_reviewed": "2025-06-27"
+    }
+}

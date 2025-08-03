@@ -1,0 +1,32 @@
+{
+    "question": "Select the word which means the same as the group of words given below.\nA person without manners or polish",
+    "options": [
+        "Rustic",
+        "Naive",
+        "Ingenuous",
+        "Barbarian"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-24T10:27:32.157508",
+    "filename": "q_1750002003_254.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 1,
+        "next_review_date": "2025-07-02",
+        "streak": 2
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 16.266660690307617
+        }
+    ],
+    "explanation": "The question asks for a synonym of \"a person without manners or polish.\" Let's examine the options:\n\n* **Rustic:**  Suggests someone simple and unsophisticated, often associated with rural life.  It doesn't necessarily imply a lack of manners.\n* **Naive:** Implies a lack of experience and worldly wisdom, not necessarily rudeness.\n* **Ingenuous:** Means innocent and unsuspecting.  Again, not directly related to manners.\n* **Barbarian:** This word describes someone considered uncivilized and lacking in refinement or culture. This directly relates to a lack of manners and polish.\n\nTherefore, \"Barbarian\" is the best fit because it specifically points to a lack of social graces and refinement, aligning with the definition provided.\n\n\n**Active Recall Question (SSC CGL style):**\n\n**Question:** Choose the word that is MOST nearly opposite in meaning to \"Urbane.\"\n\na) Rustic\nb) Refined\nc) Sophisticated\nd) Civilized\n\n**Answer:** a) Rustic\n\n**Explanation:**  \"Urbane\" means sophisticated and refined in manner.  \"Rustic\" is its closest antonym, implying a lack of sophistication and refinement, similar to the concept of \"barbarian.\"\n"
+}

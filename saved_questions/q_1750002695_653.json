@@ -1,0 +1,46 @@
+{
+    "question": "P: He was a funny looking man with a high, bald, done shaped head, a face very small in comparison and a long wavy beard.\nQ: He didn't work at his trade-a stonecutter, more than what was necessary to keep his wife and three boys alive.\nR: His unusual features were standing a joke among his friends.\nS: He was a poor man-an idler.",
+    "options": [
+        "PRQS",
+        "QPSR",
+        "RQPS",
+        "SRPQ"
+    ],
+    "topic": "English",
+    "sub_topic": "Sentence Ordering",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-27T20:46:15.817969",
+    "filename": "q_1750002695_653.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 42.83133292198181
+        },
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 33.965930700302124
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 12.188565254211426
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 41.9847993850708
+        }
+    ],
+    "explanation": "The correct order is PRQS because it presents the information logically.  P introduces the man's appearance. R explains how his appearance was perceived by others.  Q describes his work habits and financial status. S summarizes him as poor and idle, tying together the preceding statements.  The other options present the information in a disjointed and illogical sequence.\n",
+    "learning_data": {
+        "streak": 0,
+        "next_review_date": "2025-06-28",
+        "last_reviewed": "2025-06-27"
+    }
+}

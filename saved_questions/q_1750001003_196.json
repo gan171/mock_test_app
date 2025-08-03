@@ -1,0 +1,32 @@
+{
+    "question": "Which species of mangrove tree found in the Sunderbans of India and Bangladesh is scientifically known as 'Heritiera formes'?",
+    "options": [
+        "Kachnar",
+        "Sundri",
+        "Kusum",
+        "Arjun"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Botany",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T11:31:40.722332",
+    "filename": "q_1750001003_196.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 9.175004005432129
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 3.6688852310180664
+        }
+    ],
+    "explanation": "The correct answer is Sundri.  Heritiera formes is the scientific name for the Sundri tree, a species of mangrove prevalent in the Sundarbans region of India and Bangladesh.  The other options are incorrect; they are different tree species not specifically associated with the Heritiera genus or the Sundarbans.\n\n\nActive Recall Question:\n\nWhat is the common name of the mangrove tree scientifically known as Rhizophora mucronata?\n\nSolution:  The common name of Rhizophora mucronata is  \"Red Mangrove\".\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

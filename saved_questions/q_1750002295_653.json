@@ -1,0 +1,31 @@
+{
+    "question": "Direction: Select the most appropriate meaning of the given idiom.\nBang for the buck",
+    "options": [
+        "A sorrowful heart",
+        "More value for money",
+        "Dash against something",
+        "Less value for money"
+    ],
+    "topic": "English",
+    "sub_topic": "Idioms",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-26T22:48:26.312970",
+    "filename": "q_1750002295_653.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 3.214393377304077
+        }
+    ],
+    "explanation": "The idiom \"bang for the buck\" means getting a lot of value or benefit for the amount of money spent.  Therefore, \"More value for money\" is the correct interpretation.  Options A, C, and D are incorrect as they don't reflect the idiom's meaning.\n\n\nActive Recall Question:\n\nChoose the word that best replaces the underlined phrase in the sentence:  The new software provides excellent value for the price.\n\na)  bang for the buck\nb)  a bitter pill to swallow\nc)  a red herring\nd)  a drop in the ocean\n\n\nSolution: a) bang for the buck.  The phrase \"value for the price\" is synonymous with \"bang for the buck\".\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-04",
+        "last_reviewed": "2025-06-26"
+    }
+}

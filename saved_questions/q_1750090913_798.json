@@ -1,0 +1,13 @@
+{
+    "question": " (0.20, 5, 25)\n(0.083, 12, 144)\n1. (0.240, 4, 16)\n2. (0.143, 6, 36)\n3. (0.056, 18, 289)\n4. (0.063, 16, 256)\nThe pattern followed here is:\nLogic: (Second number \u00f7 Third number) = First number.",
+    "options": [
+        "(0.240, 4, 16)",
+        "(0.143, 6, 36)",
+        "(0.056, 18, 289)",
+        "(0.063, 16, 256)"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-16T21:51:53.676638"
+}

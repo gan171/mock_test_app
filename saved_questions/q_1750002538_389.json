@@ -1,0 +1,27 @@
+{
+    "question": "In the following question, out of the four alternatives, select the word opposite in meaning to the word given.\nFecund",
+    "options": [
+        "Prolific",
+        "Sterile",
+        "Necessitate",
+        "Turmoil"
+    ],
+    "topic": "English",
+    "sub_topic": "Antonyms",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-24T11:05:25.703929",
+    "filename": "q_1750002538_389.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 10.719863653182983
+        }
+    ],
+    "explanation": "The word \"fecund\" means fruitful and fertile.  The opposite of fecund is sterile, meaning unable to produce offspring or fruit.  Prolific also means highly productive, so it's not the antonym. Necessitate and turmoil are unrelated in meaning.\n\n\nActive Recall Question:\n\nWhat is the antonym of the word \"Barren\"?\n\nSolution: Fertile\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-24",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "question": "Filled with fear or dread of words.",
+    "options": [
+        "Prudent",
+        "Tremulous",
+        "Corpulent",
+        "Hysterical"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T23:31:23.073580",
+    "filename": "q_1750002044_978.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-20",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.979843854904175
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 3.197436571121216
+        }
+    ],
+    "explanation": "The question asks for a word that means \"filled with fear or dread of words\".  While none of the options perfectly fit this specific definition, \"hysterical\" is the closest.  Hysteria can manifest as uncontrolled fear and anxiety, which could be triggered by something as simple as words.  \n\nPrudent means cautious and wise. Tremulous means shaking or trembling, often from fear. Corpulent means fat.  None of these directly relate to a fear of words.\n\nTherefore, although not a perfect synonym, hysterical is the best option available given the context.\n\n\nActive Recall Question:\n\nQuestion: Choose the word that best describes someone who is excessively cautious and hesitant.\nOptions: a) Timid   b) Apprehensive  c)  Pusillanimous  d)  Sagacious\n\nSolution:  The answer is c) Pusillanimous.  Pusillanimous means lacking courage and resolution; timid.  While timid and apprehensive are related, pusillanimous most closely captures the idea of excessive caution and hesitancy. Sagacious means wise, which is the opposite of the given description.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-28"
+    }
+}

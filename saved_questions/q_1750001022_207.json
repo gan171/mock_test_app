@@ -1,0 +1,32 @@
+{
+    "question": "Revenue Deficit as a percentage of Fiscal Deficit is calculated by the formula ______.",
+    "options": [
+        "(Revenue Deficit / Fiscal Deficit) X 100",
+        "(Fiscal Deficit / Revenue Deficit) X 100",
+        "(Revenue Deficit / Total Expenditure) X 100",
+        "(Revenue Expenditure / Revenue Receipts) X 100"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-24T10:34:08.104415",
+    "filename": "q_1750001022_207.json",
+    "learning_data": {
+        "streak": 2,
+        "last_reviewed": "2025-06-16",
+        "next_review_date": "2025-07-02",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 4.495095252990723
+        }
+    ],
+    "explanation": "The correct formula to calculate Revenue Deficit as a percentage of Fiscal Deficit is (Revenue Deficit / Fiscal Deficit) x 100.  This is because it expresses the revenue deficit as a proportion of the overall fiscal deficit.  The fiscal deficit is the broader measure encompassing both revenue and capital deficits, making the revenue deficit a subset.  Therefore, dividing the revenue deficit by the fiscal deficit and multiplying by 100 gives the percentage contribution of the revenue deficit to the total fiscal deficit.\n"
+}

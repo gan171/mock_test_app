@@ -1,0 +1,13 @@
+{
+    "question": "The value of \\frac{428 \\times 428 \\times 428 - 348 \\times 348 \\times 348}{428 \\times 428 - 428 \\times 348 + 348 \\times 348}",
+    "options": [
+        "776",
+        "62080",
+        "80",
+        "40"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Algebra",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-15T22:09:23.188635"
+}

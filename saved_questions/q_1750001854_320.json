@@ -1,0 +1,32 @@
+{
+    "question": "A writing or a speech in praise of someone",
+    "options": [
+        "tribute",
+        "eulogy",
+        "accolade",
+        "oration"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T20:33:35.873435",
+    "filename": "q_1750001854_320.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 16.627894639968872
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 3.4408693313598633
+        }
+    ],
+    "explanation": "A eulogy is a speech or writing in praise of someone, typically someone who has recently died.  While a tribute, accolade, and oration can all involve praise, a eulogy specifically refers to a commemorative speech given at a funeral or memorial service.\nActive Recall Question: Choose the word that best fits the description:  \"A formal expression of praise or admiration.\"\nOptions:  [ panegyric,  epitaph,  rebuke,  libel ]\nCorrect Answer: panegyric.  A panegyric is a formal public speech of praise.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-04",
+        "last_reviewed": "2025-06-27"
+    }
+}

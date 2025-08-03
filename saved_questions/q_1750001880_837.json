@@ -1,0 +1,31 @@
+{
+    "question": "In the following question, out of the four alternatives, select the alternative which is the best substitute of the words/sentence.\nNot being what it purports to be",
+    "options": [
+        "Legitimate",
+        "Palpable",
+        "Evident",
+        "Spurious"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-26T22:46:32.080519",
+    "filename": "q_1750001880_837.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 5.348798036575317
+        }
+    ],
+    "explanation": "The phrase \"not being what it purports to be\" means something is false or fake; it's not genuine.  \"Spurious\" is the best synonym because it directly means lacking authenticity or validity; not genuine.\n\nThe other options are incorrect:  Legitimate means lawful or genuine, palpable means easily perceived, and evident means clearly seen or understood.  These are opposites of the given phrase.\n\n\nActive recall question:\n\nChoose the word that best replaces the underlined phrase: The arguments presented were completely  <u>without foundation</u>.\n\nOptions:\na)  Legitimate\nb)  Spurious\nc)  Authentic\nd)  Veritable\n\nSolution: b) Spurious.  \"Without foundation\" means lacking a base or truth, just like \"spurious.\"\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-04",
+        "last_reviewed": "2025-06-26"
+    }
+}

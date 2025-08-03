@@ -1,0 +1,32 @@
+{
+    "question": "Which folk dance of Goa is performed to the beats of Ghumat and Dhol during festive occasions like Shigmo?",
+    "options": [
+        "Dekhni",
+        "Dhalo",
+        "Fugdi",
+        "Goff"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Culture",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T11:31:30.403116",
+    "filename": "q_1750000787_835.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 15.45970606803894
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.686755418777466
+        }
+    ],
+    "explanation": "Fugdi is a Goan folk dance performed during the Shigmo festival.  The dancers move in a circle to the rhythm of the Ghumat (a type of cymbal) and the Dhol (a double-sided barrel drum).  Therefore, the correct answer is Fugdi.\n\n\nActive Recall Question:\n\nWhich folk dance from Gujarat is known for its vibrant costumes and energetic movements, often performed during Navratri?\n\nSolution: Garba\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 2,
+        "next_review_date": "2025-07-05"
+    }
+}

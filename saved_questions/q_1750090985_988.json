@@ -1,0 +1,13 @@
+{
+    "question": "Find the next number in the series. Operations on 13 such as adding/subtracting/multiplying to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.\n(81, 121, 169)\n(9, 25, 49)",
+    "options": [
+        "100, 144, 196",
+        "64, 121, 169",
+        "49, 81, 121",
+        "121, 144, 169"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-16T21:53:05.384050"
+}

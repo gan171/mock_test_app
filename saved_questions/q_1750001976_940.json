@@ -1,0 +1,46 @@
+{
+    "question": "A. This device converts electrical energy into mechanical motion, which is useful in many appliances.\nB. An electric motor works on the principle of electromagnetism discovered by Faraday in the 19th century.\nC. Electric motors are widely used in household items like fans, washing machines, and refrigerators.\nD. The basic components include a rotor, stator, and brushes, which help in the functioning of the motor.",
+    "options": [
+        "BACD",
+        "ABCD",
+        "BCAD",
+        "CABD"
+    ],
+    "topic": "English",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-26T22:49:13.392581",
+    "filename": "q_1750001976_940.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 1,
+        "next_review_date": "2025-07-02",
+        "streak": 3,
+        "last_reviewed": "2025-06-26"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 15.320777893066406
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 28.896421432495117
+        }
+    ],
+    "explanation": "The correct order logically flows from a general definition to specific details.  B provides the fundamental scientific principle behind electric motors. A then defines what an electric motor *does*. C gives real-world examples of their use, and D details the internal components.  Therefore, BACD is the most coherent and informative sequence.\n"
+}

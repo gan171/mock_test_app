@@ -1,0 +1,27 @@
+{
+    "question": "As per the Census of 2011, which of the following states/UT has literacy rate of more than 90%?",
+    "options": [
+        "Goa",
+        "Mizoram",
+        "Tripura",
+        "Rajasthan"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Census Data",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:43:47.030839",
+    "filename": "q_1750870392_261.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 7.259737253189087
+        }
+    ],
+    "explanation": "The 2011 Census of India reported Mizoram as having a literacy rate exceeding 90%.  The other options, Goa, Tripura, and Rajasthan, had lower literacy rates according to that census.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-05"
+    }
+}

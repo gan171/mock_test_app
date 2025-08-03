@@ -1,0 +1,31 @@
+{
+    "question": "Directions: Select the option that expresses the given sentence in indirect speech.\n\"Everything is going to be alright,\" said the doctor.",
+    "options": [
+        "The doctor said that everything are going to be alright.",
+        "The doctor said that everything will be alright.",
+        "The doctor said that everything was going to be alright.",
+        "The doctor said that everything is going to be alright."
+    ],
+    "topic": "English",
+    "sub_topic": "Indirect Speech",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-26T22:48:20.010275",
+    "filename": "q_1750002302_558.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 14.893810749053955
+        }
+    ],
+    "explanation": "The correct answer is option 3, not option 2.  When converting direct speech to indirect speech, you typically shift the tense of the verb back one step.  Since the original sentence uses \"is going to be,\"  a future continuous tense, it changes to \"was going to be\" in indirect speech. Option 3 reflects this correct tense change.\n\nActive Recall Question:\n\nRewrite the following sentence in indirect speech:  \"I have finished my work,\" she announced.\n\nSolution: She announced that she had finished her work.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-04",
+        "last_reviewed": "2025-06-26"
+    }
+}

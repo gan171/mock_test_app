@@ -1,0 +1,26 @@
+{
+    "question": "Who among the following is the second Grand Master of India after Viswanathan Anand?",
+    "options": [
+        "P. Harikrishna",
+        "Dibyendu Barua",
+        "Abhijeet Kunte",
+        "Shashikaran Krishnan"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Sports",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-24T10:39:15.261236",
+    "filename": "q_1750000998_146.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 6.340155363082886
+        }
+    ],
+    "explanation": "The correct answer is Dibyendu Barua.  Viswanathan Anand was the first Indian Grandmaster in chess.  Dibyendu Barua became the second.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

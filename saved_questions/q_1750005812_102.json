@@ -1,0 +1,13 @@
+{
+    "question": "Simplify the following: \\frac{cos X - \\sqrt{3} sin X}{2}",
+    "options": [
+        "Cos(\\frac{\u03c0}{3} - X)",
+        "Sin(\\frac{\u03c0}{3} + X)",
+        "Cos(\\frac{\u03c0}{3} + X)",
+        "Sin(\\frac{\u03c0}{3} - X)"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-15T22:13:32.401480"
+}

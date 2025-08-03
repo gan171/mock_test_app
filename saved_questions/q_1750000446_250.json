@@ -1,0 +1,32 @@
+{
+    "question": "Indian Olympic Association (IOA) was formed in the year _____.",
+    "options": [
+        "1926",
+        "1930",
+        "1927",
+        "1929"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T11:30:22.755666",
+    "filename": "q_1750000446_250.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 4.253863334655762
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 2.5764148235321045
+        }
+    ],
+    "explanation": "The Indian Olympic Association (IOA) was formed in 1927.  This is a general knowledge question relating to the history of sports organizations in India.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

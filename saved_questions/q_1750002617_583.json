@@ -1,0 +1,13 @@
+{
+    "question": "In the following question, a sentence has been given in Active/Passive voice. Out of four alternatives suggested, select the one which best expresses the same sentence in Passive/Active voice.\nJohn was arrested on a charge of murder, but for lack of evidence, he was released.",
+    "options": [
+        "The police arrested John on a charge of murder, but for lack of evidence released him.",
+        "John was arrested on a charge of murder but was released for lack of evidence.",
+        "The police arrested John on a charge of murder, but for lack of evidence he was released.",
+        "John had been arrested on a charge of murder, but for lack of evidence he had been released."
+    ],
+    "topic": "English",
+    "sub_topic": "Voice Change",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-15T21:20:17.795432"
+}

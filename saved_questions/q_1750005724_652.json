@@ -1,0 +1,13 @@
+{
+    "question": "If sin (A + B) = cos (A + B), what is the value of tan A?",
+    "options": [
+        "1-tan B\n1+tan B",
+        "1+tan B\n1-tan B",
+        "1+sec B\n1-sec B",
+        "1-Cosec B\n1+cosec B"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-15T22:12:04.852182"
+}

@@ -1,0 +1,42 @@
+{
+    "question": "Select the INCORRECTLY spelt word.",
+    "options": [
+        "Millennium",
+        "Consciencious",
+        "Inconvenience",
+        "Unanimous"
+    ],
+    "topic": "English",
+    "sub_topic": "Spelling",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-29T00:27:50.571162",
+    "filename": "q_1750001738_714.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 13.533758640289307
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 6.1226890087127686
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 9.886543989181519
+        },
+        {
+            "date": "2025-06-29",
+            "correct": true,
+            "time_taken": 4.45856785774231
+        }
+    ],
+    "explanation": "The incorrectly spelt word is 'Consciencious'.  The correct spelling is 'Conscientious'.  The error lies in the missing 't'.\n\nActive Recall Question:\n\nChoose the correctly spelt word:\n\na)  Embarrasment\nb) Embarrassment\nc) Embarasment\nd) Embarassment\n\nSolution: b) Embarrassment\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-29",
+        "streak": 1,
+        "next_review_date": "2025-07-02"
+    }
+}

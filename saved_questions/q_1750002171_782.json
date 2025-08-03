@@ -1,0 +1,26 @@
+{
+    "question": "In the following question, out of the four alternatives, select the alternative which best expresses the meaning of the idiom/Phrase. Live from hand to mouth",
+    "options": [
+        "Filthy rich people",
+        "To be dependent on others",
+        "To have enough money to live on and nothing extra",
+        "Living in miserable conditions."
+    ],
+    "topic": "English",
+    "sub_topic": "Idioms",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-24T10:18:26.664435",
+    "filename": "q_1750002171_782.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 12.911370277404785
+        }
+    ],
+    "explanation": "The idiom \"live from hand to mouth\" means to have just enough money to survive, with no savings or extra money for anything beyond basic necessities.  It doesn't imply wealth, dependence on others, or necessarily miserable conditions, although those could be consequences.  Option 2 accurately reflects the core meaning: having barely enough to live on.\n\n\nActive Recall Question:\n\nWhat does the idiom \"burn the midnight oil\" mean?\n\nSolution: To work or study late into the night.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

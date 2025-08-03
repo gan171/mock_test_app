@@ -1,0 +1,51 @@
+{
+    "question": "Which Act was enacted by the British which regulated the manufacture, sale, possession and transport of firearms?",
+    "options": [
+        "The Firearms Act, 1871",
+        "The Arm Rules, 1839",
+        "Indian Arms Act, 1878",
+        "The Arms Act,1857"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T11:30:31.262424",
+    "filename": "q_1750000819_183.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 10.238413333892822
+        },
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 6.342363595962524
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 25.506519556045532
+        },
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 8.240550756454468
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 7.471791505813599
+        }
+    ],
+    "explanation": "The correct answer is the **Indian Arms Act, 1878**.  This Act, passed by the British Raj in India, comprehensively regulated the manufacture, sale, possession, and transport of firearms within British India.  The other options are either incorrect or less comprehensive in their scope regarding firearm regulation during that period.\n\n**Active Recall Question:**\n\nWhich act aimed at controlling the import and export of arms and ammunition, besides regulating their possession in British India?\n\n**Solution:** The Indian Arms Act, 1878.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-30",
+        "last_reviewed": "2025-06-27"
+    }
+}

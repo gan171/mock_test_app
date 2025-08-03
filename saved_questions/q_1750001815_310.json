@@ -1,0 +1,13 @@
+{
+    "question": "The question below consists of a set of labelled sentences. Out of the four options given, select the most logical order of the sentences to form a coherent paragraph.\nP- It would be better to speak of the uniformities of nature.\nQ- Law of nature are not commands but statements of facts.\nR- This would do away with the elementary fallacy that a law implies a law given.\nS- The use of the word law in this context is rather unfortunate.",
+    "options": [
+        "QSRP",
+        "SQRP",
+        "QSPR",
+        "SQPR"
+    ],
+    "topic": "English",
+    "sub_topic": "Sentence Ordering",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-15T21:06:55.313141"
+}

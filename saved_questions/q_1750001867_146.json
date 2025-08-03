@@ -1,0 +1,30 @@
+{
+    "question": "[2.] DILIGENT",
+    "options": [
+        "desirous",
+        "hardworking",
+        "ridiculous",
+        "assiduous"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-22T00:43:31.927502",
+    "filename": "q_1750001867_146.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 11.672436952590942
+        }
+    ],
+    "explanation": "The question asks for a synonym of \"diligent\".  Diligent means showing care and conscientiousness in one's work or duties.\n\nOf the options provided, \"assiduous\" is the closest synonym.  Assiduous means showing great care and perseverance.  \"Hardworking\" is also similar but \"assiduous\" more precisely captures the nuance of careful and persistent effort implied by \"diligent\". \"Desirous\" means wanting something, and \"ridiculous\" means absurd, neither of which are close in meaning to diligent.\n\n\nActive Recall Question:\n\nWhich word from the following options is a synonym of \"lethargic\"?\n\nOptions:  Energetic, indolent, diligent, fervent\n\nSolution:  Indolent.  Indolent means habitually lazy or idle;  it's the opposite of diligent and a synonym of lethargic.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

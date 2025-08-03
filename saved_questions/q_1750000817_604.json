@@ -1,0 +1,27 @@
+{
+    "question": "Brihadiswara Temple of Tanjore was built by which of the following Chola emperors?",
+    "options": [
+        "Rajendra I",
+        "Raja Raja Chola",
+        "Chamunda Raya",
+        "Vijayalaya"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-26T22:35:28.517142",
+    "filename": "q_1750000817_604.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 6.968550682067871
+        }
+    ],
+    "explanation": "The Brihadisvara Temple at Thanjavur (Tanjore) was commissioned by Raja Raja Chola I, one of the most powerful and celebrated Chola emperors.  He reigned from 985 to 1014 CE.  The temple is a masterpiece of Dravidian architecture and a UNESCO World Heritage Site.  Therefore, the correct answer is Raja Raja Chola.\n\n\nActive Recall Question:\n\nThe Kailasanathar Temple at Kanchipuram was built during the reign of which dynasty?\n\nSolution: Pallava dynasty\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "question": "Select the correct statement from the given options.",
+    "options": [
+        "There is very little temperature difference between day and night in the coastal areas of Kerala.",
+        "There is very little temperature difference between day and night in Rajasthan.",
+        "There is extreme cold in southern India during winter season.",
+        "There is plenty of rain observed in central India throughout the year."
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-22T00:46:37.584032",
+    "filename": "q_1750000542_728.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 5.265099048614502
+        }
+    ],
+    "explanation": "The correct answer is the first statement: \"There is very little temperature difference between day and night in the coastal areas of Kerala.\"\n\nThis is a Geography/General Knowledge question. Coastal areas, particularly those near the equator like Kerala, experience a moderating effect from the sea.  The large body of water absorbs and releases heat slowly, preventing extreme temperature fluctuations between day and night.  Rajasthan, being inland and in a desert region, experiences significant temperature variations. Southern India doesn't experience extreme cold, and central India doesn't receive rain throughout the year. Therefore, only the statement about Kerala's coastal areas accurately describes the temperature patterns.\n\n\n**Active Recall Question (SSC CGL style):**\n\n**Question:** Which geographical feature is primarily responsible for the relatively stable temperatures experienced in coastal regions compared to inland areas?\n\n**Solution:**  The moderating influence of large bodies of water (oceans, seas) is the primary reason. Water's high specific heat capacity means it absorbs and releases heat more slowly than land, leading to smaller temperature swings in coastal regions.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30"
+    }
+}

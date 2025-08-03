@@ -1,0 +1,27 @@
+{
+    "question": "Intervention by the monetary authority of a country in the money market to keep money supply stable against exogenous or sometimes external shocks is called _______.",
+    "options": [
+        "sterilisation",
+        "conservation",
+        "capitalisation",
+        "neutralisation"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Economics",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T11:08:00.735877",
+    "filename": "q_1750870360_117.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 9.004644870758057
+        }
+    ],
+    "explanation": "The correct answer is sterilisation.  In monetary policy, sterilisation refers to actions undertaken by a central bank to counteract the effects of foreign exchange market interventions on the domestic money supply.  When a central bank buys or sells foreign currency, it affects the domestic money supply. Sterilisation involves offsetting these effects to maintain monetary stability.\nActive Recall Question: A central bank's open market operations, aimed at offsetting changes in the money supply caused by international capital flows, is best described as what?\nSolution: Sterilisation\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

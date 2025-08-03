@@ -1,0 +1,13 @@
+{
+    "question": "A sum of Rs. 6,000 is to be paid back in two equal annual installments; each installment is to be paid at the end of every year. How much is each installment if the interest is compounded annually at 2% p.a.? (Rounded off up to two decimal places)",
+    "options": [
+        "Rs. 2,092.29",
+        "Rs. 3,090.30",
+        "Rs. 2,291.29",
+        "Rs. 3,589.30"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Compound Interest",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-15T22:11:30.677281"
+}

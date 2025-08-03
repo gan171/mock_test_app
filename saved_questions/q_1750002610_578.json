@@ -1,0 +1,22 @@
+{
+    "question": "In the following passage, some of the words have been left out. Read the passage carefully and select the correct answer for the given blank out of the four alternatives.\nMorality is _______ with ethics and symbolises the doctrine of actions right or wrong. Politics is the _______ of expediency and need not always be _______. If something is wrong and _______ expedient, it cannot be _______.\nPolitics is the _______ of expediency",
+    "options": [
+        "source",
+        "collection",
+        "requirement",
+        "notion"
+    ],
+    "topic": "English",
+    "sub_topic": "Fill in the blanks",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-24T21:21:02.857717",
+    "filename": "q_1750002610_578.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 20.759251356124878
+        }
+    ],
+    "explanation": "The sentence structure indicates that \"politics\" is being defined in relation to \"expediency\".  \"Notion\" fits best because it means a belief or idea.  The other options don't convey the same sense of a general principle or understanding. \"Source\", \"collection\", and \"requirement\" are not fitting descriptions of how expediency relates to politics.\n\nActive Recall Question:\n\nFill in the blank:  The judge's ______ of justice was deeply ingrained, influencing every decision he made.\n\nOptions:  a) source b) collection c) notion d) requirement\n\nSolution: c) notion.  The sentence requires a word that describes a general belief or idea about justice, aligning with the meaning of \"notion\".\n"
+}

@@ -1,0 +1,31 @@
+{
+    "question": "During Alauddin Khilji's reign, the cloth market was known as _______.",
+    "options": [
+        "Sarai-i-Adl",
+        "Mandi",
+        "Munhiyans",
+        "Shahna-i-Mandi"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-25T23:15:39.479305",
+    "filename": "q_1750001012_499.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 4.8724424839019775
+        }
+    ],
+    "explanation": "The correct answer is **Sarai-i-Adl**.  This was the name of the cloth market established during the reign of Alauddin Khilji in Delhi.  Alauddin Khilji implemented several economic reforms, and the establishment of regulated markets like Sarai-i-Adl was a key part of his attempt to control prices and ensure fair trade practices.  The name itself suggests a market place with a degree of state supervision and regulation (\"Sarai\" meaning a resting place/market, and \"Adl\" meaning justice).\n\n\n**Active Recall Question (SSC CGL style):**\n\n**Question:**  Which Sultan is known for his extensive market control measures, including the establishment of regulated markets for essential commodities like grains and cloth?\n\n**Answer:** Alauddin Khilji\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-03",
+        "last_reviewed": "2025-06-25"
+    }
+}

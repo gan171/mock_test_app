@@ -1,0 +1,30 @@
+{
+    "question": "Which famous book was written by 'Haripala'?",
+    "options": [
+        "Gita Govinda",
+        "Sangeet Ratnakara",
+        "Sangeeta Sudhakara",
+        "Sangeet Darpan"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Literature",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-22T00:50:41.350883",
+    "filename": "q_1750000696_387.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 3.8746867179870605
+        }
+    ],
+    "explanation": "The correct answer is **Sangeet Ratnakara**, not Sangeeta Sudhakara.  There seems to be an error in the provided correct answer.  Haripala is known for authoring the *Sangeet Ratnakara*, a foundational text on Indian classical music.  It's a comprehensive treatise covering various aspects of music theory, performance practice, and instruments.\n\n\n**Active Recall Question (SSC CGL style):**\n\n**Question:** Which famous Sanskrit treatise on dramaturgy was authored by Bharata Muni?\n\n**Solution:** Natya Shastra\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30"
+    }
+}

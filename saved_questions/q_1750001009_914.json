@@ -1,0 +1,37 @@
+{
+    "question": "Raut Naach is famous in which of the following states?",
+    "options": [
+        "Punjab",
+        "Gujarat",
+        "Assam",
+        "Chhattisgarh"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Culture",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-27T11:32:46.103423",
+    "filename": "q_1750001009_914.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 7.501079797744751
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 6.072952032089233
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 2.836089849472046
+        }
+    ],
+    "explanation": "Raut Naach is a folk dance form primarily associated with the Chhattisgarh state in India.  Therefore, the correct answer is Chhattisgarh.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

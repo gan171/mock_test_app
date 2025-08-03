@@ -1,0 +1,48 @@
+{
+    "question": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\nA) So then why are not Silicon Valley entrepreneurs clamouring to decode the ancient wisdom?\nB) The failure rate in finding a new drug is as high as 95%.\nC) Because these once - thriving cultures are now reduced to an endangered tribe.\nD) According to industry data, it takes $2.6 billion and, on average, fourteen years to develop a new drug.",
+    "options": [
+        "BADC",
+        "DCBA",
+        "DBAC",
+        "ACDB"
+    ],
+    "topic": "English",
+    "sub_topic": "Sentence Ordering",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T19:40:09.555518",
+    "filename": "q_1750002806_843.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 1,
+        "next_review_date": "2025-07-05",
+        "streak": 1,
+        "last_reviewed": "2025-06-28"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 19.19451594352722
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 12.97986102104187
+        },
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 18.591180086135864
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 15.01798415184021
+        }
+    ],
+    "explanation": "The correct order is DBAC because it creates a logical flow of reasoning. Let's break down why:\n\n* **D:** This sentence sets the stage by stating the high cost and time involved in drug development.  This is the essential context needed for the rest of the paragraph.\n\n* **B:** This sentence follows logically by highlighting the incredibly high failure rate in drug development, expanding on the difficulty presented in sentence D.\n\n* **A:** This sentence introduces a contrasting idea: if drug development is so challenging, why aren't Silicon Valley's innovative entrepreneurs applying their skills to this problem using ancient wisdom? This creates a compelling question.\n\n* **C:** This sentence finally answers the question posed in sentence A, explaining the lack of interest likely stems from the dwindling resources and knowledge associated with the traditional cultures that might hold these answers.\n\nTherefore, DBAC presents a clear, logical progression of information\u2014context, problem, question, and answer.  The other options fail to create this coherent narrative.\n\n\n**Active Recall Question (SSC CGL style):**\n\n**Question:**  Choose the option that correctly arranges the following sentences to form a coherent paragraph.\n\nI.  The cheetah, however, is an exception, as its spots provide excellent camouflage.\nII.  Most animals blend into their surroundings, adapting their coloration for protection.\nIII.  Their coloring often allows them to remain unseen by predators or prey.\nIV. This adaptation ensures survival in their respective environments.\n\nOptions:\na) II, III, I, IV\nb) II, I, III, IV\nc) I, II, III, IV\nd) IV, III, II, I\n\n**Solution:**  a) II, III, I, IV\n\nThis is because II introduces the general concept, III expands on it, I presents an exception, and IV provides a conclusion tying everything together.  Similar to the original question, logical flow is crucial.\n"
+}

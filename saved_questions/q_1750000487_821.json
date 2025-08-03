@@ -1,0 +1,31 @@
+{
+    "question": "Nor Westers are dreaded evening thunderstorms seen in _______.",
+    "options": [
+        "Bengal and Assam",
+        "Punjab and Haryana",
+        "Rajasthan and Madhya Pradesh",
+        "Telangana and Maharashtra"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-22T00:25:56.400865",
+    "filename": "q_1750000487_821.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": null
+        }
+    ],
+    "explanation": "Nor'westers are severe thunderstorms that occur in the Bengal and Assam regions of India and Bangladesh.  They are called \"nor'westers\" because they blow from the northwest.  These storms are characterized by strong winds, heavy rainfall, and sometimes hail. They are a common occurrence during the pre-monsoon season (March-May).\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    }
+}

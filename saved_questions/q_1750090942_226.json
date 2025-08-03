@@ -1,0 +1,13 @@
+{
+    "question": "(8, 12, 6)\n(9, 18, 8)\n1. (4, 12, 6)\n2. (12, 24, 8)\n3. (7, 24, 4)\n4. (9, 10, 11)\nThe pattern followed here is:\nLogic: (First number \u00d7 Third number) \u00f7 4 = Second number.",
+    "options": [
+        "(4, 12, 6)",
+        "(12, 24, 8)",
+        "(7, 24, 4)",
+        "(9, 10, 11)"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-16T21:52:22.964782"
+}

@@ -1,0 +1,31 @@
+{
+    "question": "Who was the first Indian to qualify for Covenanted service?",
+    "options": [
+        "Subhash Chandra Bose",
+        "Gopal Krishna Gokhale",
+        "Satyendra Nath Tagore",
+        "Surendra Nath Banerjee"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-25T23:18:24.385747",
+    "filename": "q_1750000591_942.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 7.945900201797485
+        }
+    ],
+    "explanation": "The correct answer is **Satyendra Nath Tagore**.  He was the first Indian to qualify for the Indian Civil Service (ICS), which was previously known as the Covenanted Civil Service.  This was a prestigious British Indian administrative service.  The other options listed were all prominent Indian figures involved in the Indian independence movement, but not the first to achieve this particular milestone.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-03",
+        "last_reviewed": "2025-06-25"
+    }
+}

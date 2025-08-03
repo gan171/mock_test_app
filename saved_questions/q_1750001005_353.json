@@ -1,0 +1,30 @@
+{
+    "question": "In which year did an English scientist named Michael Faraday discover benzene in illuminating gas?",
+    "options": [
+        "1820",
+        "1827",
+        "1822",
+        "1825"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-22T00:26:19.299982",
+    "filename": "q_1750001005_353.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": null
+        }
+    ],
+    "explanation": "The correct answer is 1825.  Michael Faraday, a prominent English scientist, discovered benzene while working with illuminating gas (a gas used for lighting) in this year.  This discovery was a significant contribution to organic chemistry.  He isolated it from the oily residue left after the gas had been produced and purified.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

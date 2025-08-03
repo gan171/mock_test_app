@@ -1,0 +1,32 @@
+{
+    "question": "Khelo India Winter Games 2023 was held at ______.",
+    "options": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Leh",
+        "Jammu and Kashmir"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Current Events",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-22T00:49:44.980547",
+    "filename": "q_1750000937_547.json",
+    "learning_data": {
+        "streak": 2,
+        "last_reviewed": "2025-06-16",
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 3.1205103397369385
+        }
+    ],
+    "explanation": "The Khelo India Winter Games 2023 were held in Jammu and Kashmir.  Specifically, the games took place in Gulmarg.  This is a significant sporting event promoting winter sports in India.\n"
+}

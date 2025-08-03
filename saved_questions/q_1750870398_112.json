@@ -1,0 +1,27 @@
+{
+    "question": "In which year was the Immunization Programme introduced in India as 'Expanded Programme of Immunization' (EPI) by the Ministry of Health and Family Welfare?",
+    "options": [
+        "1974",
+        "1980",
+        "1982",
+        "1978"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian History",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T11:42:55.038356",
+    "filename": "q_1750870398_112.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 6.350293397903442
+        }
+    ],
+    "explanation": "The correct answer is 1982.  The Expanded Programme on Immunization (EPI) was launched in India in 1985, not 1978.  There seems to be an error in the provided correct answer.  The question and provided answer are factually incorrect.\n\nActive Recall Question:\n\nThe National Programme for Prevention and Control of Nutritional Deficiencies was launched in which year?\n\nSolution: 2010\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

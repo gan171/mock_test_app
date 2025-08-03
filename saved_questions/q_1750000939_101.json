@@ -1,0 +1,31 @@
+{
+    "question": "As of March, 2024, who is the Executive Chairman of the National Legal Services Authority of India?",
+    "options": [
+        "Justice Ranjan Gogoi",
+        "Justice Sharad Bobde",
+        "Justice Sanjiv Khanna",
+        "Justice UU Lalit"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Current Affairs",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-22T00:48:20.071693",
+    "filename": "q_1750000939_101.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 7.726337194442749
+        }
+    ],
+    "explanation": "As of March 2024, Justice Sanjiv Khanna is the Executive Chairman of the National Legal Services Authority (NALSA) of India.  NALSA is a statutory body established under the Legal Services Authorities Act, 1987, to provide free legal aid to the weaker sections of society.  The Executive Chairman is typically a retired judge of the Supreme Court of India.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    }
+}

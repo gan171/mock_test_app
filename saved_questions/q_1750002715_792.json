@@ -1,0 +1,13 @@
+{
+    "question": "In the following question, some part of the sentence may have errors. Find out which part of the sentence has an error and select the appropriate option. If a sentence is free from error, select 'No error'.\nOn Sundays (1)/ I prefer reading (2)/ than going out visiting my friends. (3)/ No Error (4)",
+    "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+    ],
+    "topic": "English",
+    "sub_topic": "Error Detection",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-15T21:21:55.445326"
+}

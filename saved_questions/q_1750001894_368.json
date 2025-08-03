@@ -1,0 +1,32 @@
+{
+    "question": "In the following question, out of the four alternatives, select the word opposite in meaning to the word given.\nRebuff",
+    "options": [
+        "Rebuke",
+        "Snub",
+        "Nix",
+        "Praise"
+    ],
+    "topic": "English",
+    "sub_topic": "Antonyms",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-27T20:32:17.978528",
+    "filename": "q_1750001894_368.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 13.030434846878052
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 12.609986782073975
+        }
+    ],
+    "explanation": "The word \"rebuff\" means to reject or refuse someone or something.  The opposite of rejecting or refusing is praising or accepting. Therefore, \"praise\" is the antonym of \"rebuff\".  The other options are synonyms of rebuff.\n\nActive Recall Question:\n\nWhat is the antonym of the word \"accept\"?\n\nSolution: Reject\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

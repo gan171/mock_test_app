@@ -1,0 +1,42 @@
+{
+    "question": "Which part of the human brain is primarily responsible for voluntary actions and higher cognitive functions?",
+    "options": [
+        "Cerebrum",
+        "Cerebellum",
+        "Medulla oblongata",
+        "Hypothalamus"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Human Biology",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-27T11:30:58.114407",
+    "filename": "q_1750000769_548.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 8.391979217529297
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 5.712901830673218
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 3.8138279914855957
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 7.876928091049194
+        }
+    ],
+    "explanation": "The cerebrum is the largest part of the human brain and is responsible for higher-level cognitive functions like thinking, learning, memory, and voluntary movements.  The cerebellum coordinates movement and balance, the medulla oblongata controls autonomic functions like breathing and heart rate, and the hypothalamus regulates body temperature and other homeostatic processes.\n\nActive Recall Question:  A sentence has a grammatical error. Identify the error. \"The cat sat on the mat, lazily grooming itself with it's tongue\".\n\nSolution: The error is in \"it's\". It should be \"its\" because it shows possession, not contraction of \"it is\".\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

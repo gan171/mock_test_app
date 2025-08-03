@@ -1,0 +1,32 @@
+{
+    "question": "According to Koeppen's Scheme, which type of climate is denoted by the letter 'E' in India?",
+    "options": [
+        "Tropical savannah",
+        "Hot desert",
+        "Monsoon with dry summer",
+        "Polar type"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-27T11:32:42.623786",
+    "filename": "q_1750000807_528.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 4.859687328338623
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 5.088893890380859
+        }
+    ],
+    "explanation": "Koeppen's climate classification system uses letters to categorize different climate types.  'E' in Koeppen's scheme represents ice cap climates or polar climates.  Therefore, the correct answer is \"Polar type\".  India does not have a polar climate;  the question likely tests your knowledge of the Koeppen system, not the actual climate of India.\n\n\nActive Recall Question:\n\nWhich climate type, according to Koeppen's classification, is characterized by warm summers and mild winters with rainfall throughout the year, often found in coastal regions?\n\n\nSolution:  Cfb (Temperate oceanic climate)\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 2,
+        "next_review_date": "2025-07-05"
+    }
+}

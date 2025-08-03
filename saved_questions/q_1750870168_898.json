@@ -1,0 +1,27 @@
+{
+    "question": "What is 'Padam' in Carnatic Music?",
+    "options": [
+        "A lullaby",
+        "A love poem",
+        "A poem about courage",
+        "A patriotic poem"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Music",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:37:10.980518",
+    "filename": "q_1750870168_898.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 5.548264026641846
+        }
+    ],
+    "explanation": "Padam is a genre of Carnatic music, a classical music tradition from South India.  It's characterized by its lyrical and expressive nature, often conveying themes of love and devotion.  Therefore, the correct answer is \"A love poem\".\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

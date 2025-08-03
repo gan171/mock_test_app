@@ -1,0 +1,13 @@
+{
+    "question": "Which of the following sets follows the pattern (Second number \u00f7 Third number) = First number?\n(0.20, 5, 25)\n(0.083, 12, 144)",
+    "options": [
+        "(0.240, 4, 16)",
+        "(0.143, 6, 36)",
+        "(0.056, 18, 289)",
+        "(0.063, 16, 256)"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-15T23:18:08.967437"
+}

@@ -1,0 +1,37 @@
+{
+    "question": "Coagulation of blood inside the body does not take place due to which of the following:",
+    "options": [
+        "Heparin",
+        "Keratin",
+        "Lipase",
+        "Haemoglobin"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": null,
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T11:07:37.059585",
+    "filename": "q_1750000839_873.json",
+    "learning_data": {
+        "streak": 3,
+        "last_reviewed": "2025-06-28",
+        "next_review_date": "2025-07-10",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 4.213487863540649
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 3.7321512699127197
+        }
+    ],
+    "explanation": "Heparin is a natural anticoagulant produced by the body.  It prevents blood from clotting within the blood vessels, ensuring blood flows freely.  The other options are not anticoagulants; keratin is a structural protein, lipase is an enzyme that breaks down fats, and hemoglobin carries oxygen in red blood cells.\n"
+}

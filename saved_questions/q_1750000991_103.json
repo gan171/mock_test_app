@@ -1,0 +1,27 @@
+{
+    "question": "In which Biosphere Reserve is the largest endangered marine mammal Dugong i.e., Dugong dugon and sea turtles also found?",
+    "options": [
+        "Khangchendzonga Biosphere Reserve",
+        "Seshachalam Biosphere Reserve",
+        "Pachmarhi Biosphere Reserve",
+        "Gulf of Mannar Biosphere Reserve"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-24T11:03:47.753245",
+    "filename": "q_1750000991_103.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 7.672666311264038
+        }
+    ],
+    "explanation": "The Gulf of Mannar Biosphere Reserve is located in the Gulf of Mannar, off the coast of Tamil Nadu, India.  It's a significant marine ecosystem known for its high biodiversity, including the endangered dugong (Dugong dugon) and various species of sea turtles.  The other options listed are terrestrial or freshwater biosphere reserves and do not support these marine species.\n\n\nActive Recall Question:\n\nWhich Biosphere Reserve in India is known for its protection of the Great Indian Bustard?\n\nSolution:  The Desert National Park Biosphere Reserve in Rajasthan.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-24",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "question": "[13.] have a chip on one's shoulder",
+    "options": [
+        "nurse a grudge",
+        "feel physically tall",
+        "suffer an ailmen",
+        "carry a burden"
+    ],
+    "topic": "English",
+    "sub_topic": "Idioms",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-27T20:40:11.982208",
+    "filename": "q_1750002889_969.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 1,
+        "next_review_date": "2025-06-30",
+        "streak": 1,
+        "last_reviewed": "2025-06-27"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 3.8818705081939697
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 3.6994824409484863
+        }
+    ],
+    "explanation": "The idiom \"have a chip on one's shoulder\" means to have a long-standing resentment or grievance that one readily displays.  \"Nurse a grudge\" perfectly captures this meaning, indicating the act of harboring and nurturing a feeling of anger or resentment over a past wrong.\n"
+}

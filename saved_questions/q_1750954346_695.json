@@ -1,0 +1,26 @@
+{
+    "question": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph.\nA. Many countries throughout the world have achieved full digitalisation.\nB. Initially, the entire world transitioned to digitalisation.\nC. This type of internet is known as a metaverse.\nD. This existing kind of internet technology, which gives us access to various aspects, is about to change into a better and newer version.\nE. The Metaverse is an intriguing technology that has been described as the \u2018newer version of the internet\u2019.",
+    "options": [
+        "BCEDA",
+        "ABCDE",
+        "EADCB"
+    ],
+    "correct_answer_index": 0,
+    "topic": "English",
+    "sub_topic": "Paragraph Coherence",
+    "timestamp": "2025-06-27T20:44:02.739250",
+    "filename": "q_1750954346_695.json",
+    "performance_history": [
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 23.09622097015381
+        }
+    ],
+    "explanation": "The correct order is BCEDA because it creates a logical flow of information.\n\nB introduces the initial global shift to digitalization.  C then explains what a metaverse is. E defines the metaverse as a newer internet version. A mentions countries already achieving full digitalization,  showing the progression. D concludes by describing the shift from the current internet to this improved version.  The other options do not create a coherent narrative.\n\n\nActive recall question:\n\nRearrange the following sentences to form a coherent paragraph:\n\nA.  However, its impact is significant and far-reaching. \nB. The change may seem subtle at first.\nC.  This shift affects various aspects of our lives, from communication to commerce.\nD. A gradual but transformative shift is occurring in global communications technology.\n\nSolution: DBCA\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

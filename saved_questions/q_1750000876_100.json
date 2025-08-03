@@ -1,0 +1,32 @@
+{
+    "question": "Doongri festival of Himachal Pradesh is primarily celebrated by which religious community?",
+    "options": [
+        "Buddhist",
+        "Sikh",
+        "Muslim",
+        "Hindu"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Culture",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T11:09:00.407946",
+    "filename": "q_1750000876_100.json",
+    "performance_history": [
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 5.648600339889526
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 2.7601382732391357
+        }
+    ],
+    "explanation": "Sorry, an error occurred while generating the explanation.",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 2,
+        "next_review_date": "2025-07-06"
+    }
+}

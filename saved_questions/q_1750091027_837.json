@@ -1,0 +1,14 @@
+{
+    "question": "(6, 22, 14)\n(8, 30, 19)\n1. (12, 46, 27)\n2. (4, 18, 11)\n3. (7, 26, 17)\n4. (9, 34, 22)",
+    "options": [
+        "(12, 46, 27)",
+        "(4, 18, 11)",
+        "(7, 26, 17)",
+        "(9, 34, 22)"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-26T23:32:58.981438",
+    "filename": "q_1750091027_837.json"
+}

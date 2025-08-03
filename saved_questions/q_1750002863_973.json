@@ -1,0 +1,13 @@
+{
+    "question": "Improve the bracketed part of the sentence.\n(Being a pleasant evening), we went out for a long drive on a highway.",
+    "options": [
+        "As a pleasant evening",
+        "It being a pleasant evening",
+        "With a pleasant evening",
+        "No improvement"
+    ],
+    "topic": "English",
+    "sub_topic": "Grammar",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-15T21:24:23.021395"
+}

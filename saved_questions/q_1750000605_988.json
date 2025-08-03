@@ -1,0 +1,37 @@
+{
+    "question": "Which of the following is NOT associated with the Industrial Policy Resolution, 1956?",
+    "options": [
+        "A system of licenses for the private sector was introduced.",
+        "It classified industries into three categories.",
+        "It formed the basis of the Third Five Year Plan.",
+        "Regional equality was promoted."
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian History",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T11:10:24.131622",
+    "filename": "q_1750000605_988.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 10.868791103363037
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 5.7280943393707275
+        }
+    ],
+    "explanation": "The Industrial Policy Resolution of 1956 primarily focused on establishing a framework for industrial development in India, classifying industries into three categories (Schedule A, B, and C) based on the extent of state control, and promoting a mixed economy.  While it influenced subsequent five-year plans, it didn't specifically *form the basis* of the Third Five-Year Plan. The Third Five-Year Plan had its own distinct goals and strategies, although it built upon the foundations laid by the 1956 resolution.  The resolution's impact was more foundational and overarching, influencing multiple subsequent plans, rather than being the singular basis for any one of them.\n",
+    "learning_data": {
+        "streak": 3,
+        "next_review_date": "2025-07-10",
+        "status": "learning",
+        "last_reviewed": "2025-06-28"
+    }
+}

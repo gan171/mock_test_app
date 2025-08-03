@@ -1,0 +1,37 @@
+{
+    "question": "Anto - Incapacitate",
+    "options": [
+        "Cripple",
+        "Facilitate",
+        "Maim",
+        "Immobilize"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T20:41:44.505459",
+    "filename": "q_1750002361_308.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 11.146680116653442
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 8.312157154083252
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 37.315940856933594
+        }
+    ],
+    "explanation": "The provided correct answer is incorrect.  The word \"incapacitate\" means to render someone unable to act or function.  \"Cripple\" and \"maim\" are synonyms,  meaning to severely injure or disable. \"Immobilize\" also means to make immobile or incapable of movement.  \"Facilitate,\" on the other hand, means to make something easier or simpler. It's the opposite of incapacitate.  Therefore, the correct synonym from the options is \"Cripple\" or \"Immobilize\" or \"Maim\".\n\n\nHere's an active recall question:\n\nQuestion: Choose the word that is most nearly opposite in meaning to the word \"empower\".\n\nOptions:\na) enable\nb) weaken\nc) strengthen\nd) authorize\n\nAnswer: b) weaken.  Empower means to give someone power or authority, while weaken means to make someone less powerful.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-04",
+        "last_reviewed": "2025-06-27"
+    }
+}

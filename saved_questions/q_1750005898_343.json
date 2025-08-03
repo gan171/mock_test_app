@@ -1,0 +1,26 @@
+{
+    "question": "\u0394XYZ ~ \u0394GST and XY : GS = 2 : 3, XV is the median to the side YZ, and GD is the median to the side ST. The value of \\(\\frac{YV}{SD}\\)^{2} is _______",
+    "options": [
+        "\\(\\frac{4}{9}\\)",
+        "\\(\\frac{1}{9}\\)",
+        "\\(\\frac{1}{4}\\)",
+        "\\(\\frac{2}{3}\\)"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Geometry",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-23T00:07:56.536464",
+    "filename": "q_1750005898_343.json",
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 44.09030032157898
+        }
+    ],
+    "explanation": "Since triangles XYZ and GST are similar (\u0394XYZ ~ \u0394GST), their corresponding sides are proportional.  We are given that XY : GS = 2 : 3. This means that the ratio of corresponding sides is 2/3.\n\nSince XV and GD are medians to sides YZ and ST respectively, the ratio of the medians will be the same as the ratio of the corresponding sides.  Therefore, XV : GD = 2 : 3.\n\nBecause the ratio of corresponding sides is 2:3, the ratio of their squares will be (2/3)\u00b2 = 4/9.  Therefore, (XV/GD)\u00b2 = 4/9.  \n\nNow, since XV is the median to YZ, YV = YZ/2. Similarly, SD = ST/2.  Given that YZ/ST = 2/3 (from the similarity of the triangles), then  YV/SD = (YZ/2) / (ST/2) = YZ/ST = 2/3.  Thus, (YV/SD)\u00b2 = (2/3)\u00b2 = 4/9.\n\n\nActive Recall Question:\n\nIn a triangle ABC, D and E are points on sides AB and AC respectively such that DE is parallel to BC. If AD:DB = 2:3, what is the ratio of the area of triangle ADE to the area of triangle ABC?\n\nSolution:  Since DE || BC, triangles ADE and ABC are similar. The ratio of their areas is the square of the ratio of their corresponding sides.  The ratio of corresponding sides is AD/AB = 2/(2+3) = 2/5.  Therefore, the ratio of the areas is (2/5)\u00b2 = 4/25.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

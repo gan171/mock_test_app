@@ -1,0 +1,42 @@
+{
+    "question": "Select the most appropriate synonym of the given word.\nHumdrum",
+    "options": [
+        "Exciting",
+        "Lively",
+        "Boring",
+        "Noisy"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T19:40:33.273379",
+    "filename": "q_1750002322_705.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 1,
+        "next_review_date": "2025-06-29",
+        "streak": 0,
+        "last_reviewed": "2025-06-28"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 9.813245296478271
+        },
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 7.734235525131226
+        }
+    ],
+    "explanation": "\"Humdrum\" means lacking excitement and interest; dull and monotonous.  Therefore, \"boring\" is the most accurate synonym among the choices.  \"Exciting\" and \"lively\" are antonyms, while \"noisy\" is irrelevant to the meaning of humdrum.\n"
+}

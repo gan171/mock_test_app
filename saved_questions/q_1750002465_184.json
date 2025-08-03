@@ -1,0 +1,36 @@
+{
+    "question": "Select the option that expresses the given sentence in passive voice.\nI remember my mother taking me to the museum.",
+    "options": [
+        "I remember having been taken to the museum by my mother.",
+        "I remembered by my mother to be taken to the museum.",
+        "I remember to be taken to the museum by my mother.",
+        "I remember being taken to the museum by my mother."
+    ],
+    "topic": "English",
+    "sub_topic": "Passive Voice",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T19:39:12.409437",
+    "filename": "q_1750002465_184.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 18.436821699142456
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 6.455483913421631
+        }
+    ],
+    "explanation": "The original sentence \"I remember my mother taking me to the museum\" is in active voice.  The subject (\"I\") performs the action of remembering.  The verb phrase is \"remember my mother taking\".  This is a complex example because \"taking\" is a gerund (a verb acting as a noun).  To change it to passive voice, we need to focus on the action within the gerund phrase: \"my mother taking me\".\n\nIn the passive voice, the object of the action becomes the subject.  \"Me\" becomes \"I\". The verb \"taking\" changes to \"being taken\".  The subject of the original gerund phrase (\"my mother\") becomes the agent (\"by my mother\"). The structure of the main sentence remains mostly the same: \"I remember...\"\n\nOption 3, \"I remember being taken to the museum by my mother,\" correctly reflects this transformation. The other options are grammatically incorrect or don't accurately represent the original meaning.\n\nActive Recall Question:\n\nQuestion: Change the following sentence into passive voice:  \"They elected him president\".\n\nSolution: He was elected president by them. (or simply He was elected president).\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-01",
+        "last_reviewed": "2025-06-28"
+    }
+}

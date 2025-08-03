@@ -1,0 +1,27 @@
+{
+    "question": "Fill in the blank with the most appropriate option. \nI trust him completely. His conduct is ______ suspicion.",
+    "options": [
+        "over",
+        "under",
+        "below",
+        "above"
+    ],
+    "correct_answer_index": 3,
+    "topic": "English",
+    "sub_topic": "Vocabulary and Fill in the Blanks",
+    "timestamp": "2025-06-27T20:38:13.723237",
+    "filename": "q_1750954365_269.json",
+    "performance_history": [
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 12.993160009384155
+        }
+    ],
+    "explanation": "The sentence implies that the person's conduct is beyond any doubt or questioning.  \"Above suspicion\" is an idiom meaning free from suspicion; blameless.  The other options don't fit this meaning.\n\n\nActive Recall Question:\n\nChoose the correct idiom to complete the sentence:  The judge's impartiality was __________.\n\nOptions: a) under scrutiny b) above reproach c) below standard d) over the top\n\nSolution: b) above reproach (meaning free from blame or criticism)\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "question": "",
+    "question_image_path": "data/question_images\\q_1750869816.png",
+    "options_are_visual": true,
+    "options": [
+        {
+            "image_path": "data/question_images\\opt_1750869816_0.png"
+        },
+        {
+            "image_path": "data/question_images\\opt_1750869816_1.png"
+        },
+        {
+            "image_path": "data/question_images\\opt_1750869816_2.png"
+        },
+        {
+            "image_path": "data/question_images\\opt_1750869816_3.png"
+        }
+    ],
+    "correct_answer_index": 2,
+    "topic": "Reasoning",
+    "sub_topic": "",
+    "timestamp": "2025-06-25T22:13:36.653336"
+}

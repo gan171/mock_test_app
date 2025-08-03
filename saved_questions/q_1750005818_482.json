@@ -1,0 +1,26 @@
+{
+    "question": "Simplify the following:\n\\frac{cos X - \\sqrt{3} sin X}{2}",
+    "options": [
+        "Cos(\\frac{\u03c0}{3} - X)",
+        "Sin(\\frac{\u03c0}{3} + X)",
+        "Cos(\\frac{\u03c0}{3} + X)",
+        "Sin(\\frac{\u03c0}{3} - X)"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-23T00:02:35.189279",
+    "filename": "q_1750005818_482.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 122.4486882686615
+        }
+    ],
+    "explanation": "This question tests your understanding of trigonometric identities.  We can rewrite the expression using the cosine addition formula:\n\ncos(A + B) = cos A cos B - sin A sin B\n\nLet's compare this to the given expression:\n\n(cos X - \u221a3 sin X) / 2\n\nWe can rewrite this as:\n\n(1/2)cos X - (\u221a3/2)sin X\n\nNotice that 1/2 = cos(\u03c0/3) and \u221a3/2 = sin(\u03c0/3).  Substituting these values, we get:\n\ncos(\u03c0/3)cos X - sin(\u03c0/3)sin X\n\nThis directly matches the cosine addition formula with A = \u03c0/3 and B = X. Therefore:\n\n(cos X - \u221a3 sin X) / 2 = cos(\u03c0/3 + X)\n\nThus, the correct answer is Cos(\u03c0/3 + X).\n\n\nHere's an active recall question:\n\nQuestion:  Simplify sin 75\u00b0 using trigonometric identities.\n\nSolution:  We can express 75\u00b0 as 45\u00b0 + 30\u00b0. Using the sine addition formula, sin(A + B) = sin A cos B + cos A sin B, we get:\n\nsin 75\u00b0 = sin(45\u00b0 + 30\u00b0) = sin 45\u00b0 cos 30\u00b0 + cos 45\u00b0 sin 30\u00b0 = (\u221a2/2)(\u221a3/2) + (\u221a2/2)(1/2) = (\u221a6 + \u221a2)/4\n",
+    "learning_data": {
+        "streak": 0,
+        "next_review_date": "2025-06-24"
+    }
+}

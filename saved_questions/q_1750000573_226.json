@@ -1,0 +1,31 @@
+{
+    "question": "'Mati-Akhora' is associated with which of the following classical dances of India?",
+    "options": [
+        "Odissi",
+        "Kathakali",
+        "Sattriya",
+        "Kathak"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Classical Dance",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-24T10:35:37.619896",
+    "filename": "q_1750000573_226.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 4.416980981826782
+        }
+    ],
+    "explanation": "'Mati-Akhora' is a specific type of cymbal used in Sattriya dance.  Sattriya is a classical dance form from Assam, India, and its performances often incorporate the rhythmic accompaniment of these cymbals.  The other options represent different classical dance forms from other regions of India, each with its own unique musical instrumentation.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-02",
+        "status": "learning"
+    }
+}

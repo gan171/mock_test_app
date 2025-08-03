@@ -1,0 +1,28 @@
+{
+    "question": "In a certain coded language, 'valley mountain' is written as '-+', 'desert planet valley' is written as '=/-' and 'mountain desert planet' is written as '+=/'. Then what is the code for 'planet'?",
+    "options": [
+        "+",
+        "-",
+        "=",
+        "/"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-26T23:22:07.170866",
+    "filename": "q_1750090992_141.json",
+    "learning_data": {
+        "streak": 0,
+        "last_reviewed": "2025-06-26",
+        "next_review_date": "2025-06-27",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 74.00445461273193
+        }
+    ],
+    "explanation": "Let's analyze the given coded language:\n\nvalley mountain = -+\ndesert planet valley = =/-\nmountain desert planet = +=/\n\nComparing the first two codes:  'valley mountain' (-+) and 'desert planet valley' (=/-), we see that 'valley' is present in both.  The symbol '-' is present in both, thus representing 'valley'.\n\nNow, let's look at 'desert planet valley' (=/-) and 'mountain desert planet' (+=/).  Both share 'desert planet'.  The symbols '/' and '=' are common to both.  Since '-' represents 'valley', the '=' must represent 'desert'.  This leaves '/' to represent 'planet'.\n\nTherefore, the code for 'planet' is '/'.\n"
+}

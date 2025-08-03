@@ -1,0 +1,42 @@
+{
+    "question": "Antonym - urbane",
+    "options": [
+        "loud",
+        "native",
+        "crude",
+        "rural"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T19:39:16.270679",
+    "filename": "q_1750002909_585.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 16.56986403465271
+        },
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 43.80849575996399
+        },
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 4.755084753036499
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 2.9115114212036133
+        }
+    ],
+    "explanation": "The question asks for an antonym of \"urbane.\"  Urbane means sophisticated and refined in social behavior.  \"Crude\" is the opposite; it implies a lack of refinement and social grace.  The other options are irrelevant.\n\n\nActive Recall Question:\n\nChoose the word that is most nearly opposite in meaning to \"polished\":\n\nOptions:\na) refined\nb) unpolished\nc) elegant\nd) sophisticated\n\nSolution: b) unpolished\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-05"
+    }
+}

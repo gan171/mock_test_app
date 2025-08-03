@@ -1,0 +1,27 @@
+{
+    "question": "Writ of Mandamus is a Fundamental Right classifiable under:",
+    "options": [
+        "cultural and educational rights",
+        "the right to equality",
+        "constitutional remedies",
+        "the right to freedom of religion"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T11:10:59.556307",
+    "filename": "q_1750000595_339.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 7.026529312133789
+        }
+    ],
+    "explanation": "A writ of mandamus is a court order compelling a public official or government agency to perform a duty.  It's not a fundamental right itself, but rather a remedy available to enforce fundamental rights or other legal rights.  Therefore, it falls under \"constitutional remedies,\" which are mechanisms provided by the constitution to protect and enforce citizens' rights.\n\n\nActive Recall Question:\n\nA writ of prohibition prevents a lower court from exceeding its jurisdiction.  Under which category of constitutional remedies would this writ fall?\n\nSolution: Constitutional remedies.  Like mandamus, prohibition is a tool to ensure the proper functioning of the judicial system and protect citizens' rights.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-05"
+    }
+}

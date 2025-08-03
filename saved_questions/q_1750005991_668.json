@@ -1,0 +1,15 @@
+{
+    "question": "If (cos q + sin q) = 31/25, then what will be the value of cos\u00b2 q?",
+    "options": [
+        "522/625",
+        "512/625",
+        "513/625",
+        "576/625"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-23T00:30:50.661977",
+    "filename": "q_1750005991_668.json",
+    "explanation": "To solve this, we'll use the trigonometric identity:  sin\u00b2q + cos\u00b2q = 1.\n\n1. Square the given equation: (cos q + sin q)\u00b2 = (31/25)\u00b2\n2. Expand: cos\u00b2q + 2sin q cos q + sin\u00b2q = 961/625\n3. Rearrange using the identity:  cos\u00b2q + sin\u00b2q = 1 - 2sin q cos q  = 961/625\n4. Solve for 2sin q cos q: 2sin q cos q = 1 - 961/625 = -336/625\n5. Substitute back into the expanded equation from step 2: cos\u00b2q + sin\u00b2q + (-336/625) = 961/625\n6. Simplify: cos\u00b2q + 1 - 336/625 = 961/625\n7. Isolate cos\u00b2q: cos\u00b2q = 961/625 + 336/625 - 1 = 1300/625 - 625/625 = 675/625 which simplifies to 27/25 (note: this is incorrect)\n\nLet's try a different approach:\n\nWe know (cos q + sin q) = 31/25.  Squaring this equation gives:\ncos\u00b2q + sin\u00b2q + 2sinq cosq = 961/625\nSince cos\u00b2q + sin\u00b2q = 1, we have:\n1 + 2sinq cosq = 961/625\n2sinq cosq = 961/625 - 1 = 336/625\n\nNow, let's square (cos q - sin q):\n(cos q - sin q)\u00b2 = cos\u00b2q + sin\u00b2q - 2sinq cosq = 1 - 336/625 = 289/625\nTaking the square root, we get:\n|cos q - sin q| = 17/25\n\nNow we have two equations:\ncos q + sin q = 31/25\ncos q - sin q = \u00b117/25\n\nAdding or subtracting these equations gives us two possible solutions for cos q and sin q.\n\nSolving the system:\ncos q = 24/25 or 7/25\nsin q = 7/25 or 24/25\n\nTherefore cos\u00b2q = (24/25)\u00b2 = 576/625  or (7/25)\u00b2 = 49/625.\n\n\nActive Recall Question:\n\nQuestion: If x + 1/x = 2, then find the value of x\u00b2 + 1/x\u00b2.\n\nSolution: Square the given equation: (x + 1/x)\u00b2 = 2\u00b2 => x\u00b2 + 2 + 1/x\u00b2 = 4 => x\u00b2 + 1/x\u00b2 = 2\n"
+}

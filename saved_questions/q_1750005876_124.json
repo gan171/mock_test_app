@@ -1,0 +1,13 @@
+{
+    "question": "study the given table and answer the question that follows.\nThe daily wages of 50 employees of a company is shown in the table.\n\n| Daily wages Interval | Frequency (No. of Employee) |\n|---|---| \n| 80-90 | 9 |\n| 90-100 | 3 |\n| 100-110 | 31 |\n| 110-120 | 5 |\n| 120-130 | 2 |\n\nSelect the correct statement from the following options.",
+    "options": [
+        "The average wage of the employees be between 80-90.",
+        "The average wage of the employees be between 110-120.",
+        "The average wage of the employees be between 100-110.",
+        "The average wage of the employees be between 90-100."
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Statistics",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-15T22:14:36.141224"
+}

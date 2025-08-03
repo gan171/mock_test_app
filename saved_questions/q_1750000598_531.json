@@ -1,0 +1,27 @@
+{
+    "question": "Which of the following Articles of the Constitution of India CANNOT be amended with simple majority?",
+    "options": [
+        "2",
+        "3",
+        "169",
+        "21"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T11:39:16.680172",
+    "filename": "q_1750000598_531.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 7.126728773117065
+        }
+    ],
+    "explanation": "Article 21 of the Indian Constitution deals with the right to life and personal liberty.  It's a fundamental right, and amendments affecting fundamental rights require a special majority (as per Article 368) which includes not just a majority of those present and voting in Parliament but also at least two-thirds of the members present and voting in each House. A simple majority is insufficient.  Therefore, Article 21 cannot be amended with a simple majority.  Articles 2, 3, and 169 can be amended with a special majority.\n\n\nActive Recall Question:\n\nWhich Article of the Indian Constitution deals with the admission or establishment of new states and alteration of areas, boundaries or names of existing states?  What type of majority is needed to amend this Article?\n\nSolution: Article 3.  A special majority is required.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

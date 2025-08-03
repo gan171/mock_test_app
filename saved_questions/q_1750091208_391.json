@@ -1,0 +1,13 @@
+{
+    "question": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word)\nKnife : Cut :: Ladle : ?",
+    "options": [
+        "Chop",
+        "Serve",
+        "Slice",
+        "Spread"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-16T21:56:48.251739"
+}

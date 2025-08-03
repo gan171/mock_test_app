@@ -1,0 +1,13 @@
+{
+    "question": "What will be the value of sin10\u00b0 - \\frac{4}{3}sin\u00b310\u00b0?",
+    "options": [
+        "\\frac{1}{3\\sqrt{3}}",
+        "1/6",
+        "\\frac{1}{2\\sqrt{3}}",
+        "\\frac{\\sqrt{1}}{6}"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-15T22:13:07.529363"
+}

@@ -1,0 +1,37 @@
+{
+    "question": "Improve the bracketed part of the sentence.\nI left my job because I did not (agree to) the company's appraisal policies.",
+    "options": [
+        "agree about",
+        "agree with",
+        "agree on",
+        "No improvement"
+    ],
+    "topic": "English",
+    "sub_topic": "Grammar",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T19:39:25.742208",
+    "filename": "q_1750002548_382.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 33.3351788520813
+        },
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 17.13161540031433
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 7.718332529067993
+        }
+    ],
+    "explanation": "The correct answer is 'agree with'.  The verb \"agree\" needs a preposition to clarify its meaning. \"Agree with\" is used to express agreement with a person, statement, or opinion.  The sentence expresses disagreement with the company's policies (an opinion).  \"Agree to\" implies acceptance of a plan or proposal. \"Agree on\" suggests reaching a mutual decision. \"Agree about\" implies agreement on a subject matter, but is less fitting here.\n\n\nActive Recall Question:\n\nChoose the correct preposition:  The committee could not ______ a consensus on the new budget.\n\na) agree to\nb) agree with\nc) agree on\nd) agree about\n\nSolution: c) agree on.  \"Agree on\" indicates reaching a shared decision about something.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-28"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "question": "If cot x \u2212 tan x = 3/2, then what will be the value of cot x + tan x?",
+    "options": [
+        "3",
+        "2",
+        "5/2",
+        "7/2"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-15T22:12:48.625412"
+}

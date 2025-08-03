@@ -1,0 +1,36 @@
+{
+    "question": "In whose ashram did the Beatles compose rock music in 1968 influenced by classical music?",
+    "options": [
+        "Maharshi Aurobindo Ashram",
+        "Pandit Ravishankar Ashram",
+        "Maharshi Mahesh Yogi Ashram",
+        "Osho Rajnish Ashram"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-24T10:34:13.980353",
+    "filename": "q_1750000837_897.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 5.274105548858643
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 4.449553966522217
+        }
+    ],
+    "explanation": "The Beatles famously spent time at the Maharshi Mahesh Yogi's ashram in Rishikesh, India, in 1968.  This retreat significantly influenced their musical direction, leading to the creation of many songs incorporating elements of Indian classical music and transcendental meditation, which the Maharishi taught.  The experience is considered a pivotal moment in their creative evolution, resulting in many of the tracks featured on the *White Album*.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-01",
+        "status": "learning"
+    }
+}

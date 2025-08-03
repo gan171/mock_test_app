@@ -1,0 +1,42 @@
+{
+    "question": "The question below consists of a set of labelled sentences. Out of the four options given, select the most logical order of the sentences to form a coherent paragraph.\nP - When the game of life is finally over there is no second chance to correct our errors.\nQ - Time is the greater equalizer of all mankind.\nR - Time offers opportunity but demands a sense of regard.\nS - It has taken away the best and the worst of us without regard of either.",
+    "options": [
+        "QSRP",
+        "RSQP",
+        "PQRS",
+        "RSPQ"
+    ],
+    "topic": "English",
+    "sub_topic": "Sentence Ordering",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-27T20:47:39.761992",
+    "filename": "q_1750001808_530.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 52.45498013496399
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 111.65952777862549
+        },
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 130.14955234527588
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 80.08894729614258
+        }
+    ],
+    "explanation": "The correct order is QSRP because it creates a logical flow of ideas.  Q introduces the concept of time as an equalizer. S expands on this by showing how time affects everyone regardless of their status. R then introduces the idea of time offering opportunities, but requiring respect. Finally, P concludes with the consequences of not using time wisely.  The other options don't create a coherent and logical progression of thought.\n\nActive Recall Question:\n\nRearrange the following sentences to form a coherent paragraph:\n\nA - It is a source of immense satisfaction and pride.\nB - Serving one's country is a noble ideal.\nC - This feeling is further amplified by the recognition and gratitude received from fellow citizens.\nD -  It strengthens the bonds of national unity and solidarity.\n\nCorrect Order: BADC\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

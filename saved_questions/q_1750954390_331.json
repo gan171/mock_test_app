@@ -1,0 +1,13 @@
+{
+    "question": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error.\n\nBut they're flexible, they can learn how to use those in a way that fits the particular situation.",
+    "options": [
+        "they can learn how to",
+        "But they're flexible,",
+        "fits the particular situation",
+        "use those in a way that"
+    ],
+    "correct_answer_index": 0,
+    "topic": "English",
+    "sub_topic": "Sentence Correction",
+    "timestamp": "2025-06-26T21:43:10.811974"
+}

@@ -1,0 +1,42 @@
+{
+    "question": "tan (\u03b8 - 4\u03c0) is equal to:",
+    "options": [
+        "tan\u03b8",
+        "-cot\u03b8",
+        "cot\u03b8",
+        "-tan\u03b8"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-26T23:36:35.476882",
+    "filename": "q_1750005935_438.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 71.72846984863281
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 3.6768062114715576
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 64.48846006393433
+        }
+    ],
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29",
+        "status": "learning",
+        "last_reviewed": "2025-06-26"
+    },
+    "explanation": "The tangent function has a period of \u03c0.  This means tan(x + n\u03c0) = tan(x) for any integer n.\n\nWe can rewrite \u03b8 - 4\u03c0 as \u03b8 + (-4)\u03c0. Since -4 is an integer,  tan(\u03b8 - 4\u03c0) = tan(\u03b8).\n\n\nActive Recall Question:\n\nChoose the correct option.  If sin \u03b8 = 3/5, and \u03b8 is acute, what is the value of tan \u03b8?\n\nSolution:\nSince sin \u03b8 = 3/5, we can consider a right-angled triangle with opposite side 3 and hypotenuse 5. Using Pythagoras theorem, the adjacent side is \u221a(5\u00b2 - 3\u00b2) = 4.  Therefore, tan \u03b8 = opposite/adjacent = 3/4.\n"
+}

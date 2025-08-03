@@ -1,0 +1,37 @@
+{
+    "question": "In the following question, out of the four alternatives, select the word opposite in meaning to the word given. Vexatious",
+    "options": [
+        "Calamitous",
+        "Treacherer",
+        "Soothing",
+        "Pliable"
+    ],
+    "topic": "English",
+    "sub_topic": "Antonyms",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T20:32:31.379384",
+    "filename": "q_1750002110_303.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 15.21058177947998
+        },
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 8.908797264099121
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 8.637428998947144
+        }
+    ],
+    "explanation": "Vexatious means causing or tending to cause annoyance, frustration, or worry.  The opposite of vexatious is soothing, which means relieving pain or distress; calming.  Calamitous means disastrous, treacherous means deceitful, and pliable means easily bent or influenced; none of these are antonyms of vexatious.\n\n\nActive Recall Question:\n\nWhat is the antonym of the word \"turbulent\"?\n\nSolution: Serene (or a similar word implying calmness and tranquility)\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-30",
+        "last_reviewed": "2025-06-27"
+    }
+}

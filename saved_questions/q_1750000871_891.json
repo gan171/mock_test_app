@@ -1,0 +1,27 @@
+{
+    "question": "Which type of electromagnetic radiation was discovered by Johann Wilhelm Ritter in 1801?",
+    "options": [
+        "Ultraviolet rays",
+        "X - rays",
+        "Infrared rays",
+        "Gamma rays"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Physics",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T11:36:06.762864",
+    "filename": "q_1750000871_891.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 4.9631288051605225
+        }
+    ],
+    "explanation": "Johann Wilhelm Ritter discovered ultraviolet (UV) radiation in 1801.  He observed that invisible rays beyond the violet end of the visible spectrum caused chemical changes, similar to how visible light affects silver chloride.  This experiment extended the known spectrum of electromagnetic radiation.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

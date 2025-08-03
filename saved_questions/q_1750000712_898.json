@@ -1,0 +1,42 @@
+{
+    "question": "Which of the following statements best describes the Hardy Schulze rule?",
+    "options": [
+        "This is applied to obtain a colloidal solution of metals such as gold, silver or platinum.",
+        "The ions are removed from the solution by the phenomenon of diffusion through a permeable membrane.",
+        "The amount of electrolyte required for the coagulation of a definite amount of a colloidal solution is dependent on the valency of the coagulating ion.",
+        "The partial pressure of a component in a liquid mixture is proportional to its mole fraction in that mixture."
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T11:10:29.474573",
+    "filename": "q_1750000712_898.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 16.560940980911255
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 16.144638538360596
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 8.167309999465942
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 4.100008487701416
+        }
+    ],
+    "explanation": "The Hardy-Schulze rule explains coagulation (the clumping together) of colloids.  It states that the effectiveness of an ion in causing coagulation is directly proportional to the charge (valency) of the ion.  Higher charged ions are more effective at neutralizing the charge of the colloidal particles, leading to coagulation.  Option 3 accurately describes this.  The other options are incorrect; they describe different scientific phenomena.\n\n\nActive Recall Question:\n\nA sentence contains a grammatical error. Identify the error.\n\n\"The committee has decided to raise the fees, and to make several other significant changes.\"\n\nSolution:  The error lies in the parallel structure.  Since \"raise the fees\" is in the infinitive form, \"make several other significant changes\" should also be in the infinitive form (\"to make\").  Correct sentence: \"The committee has decided to raise the fees and to make several other significant changes.\"\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-06",
+        "last_reviewed": "2025-06-28"
+    }
+}

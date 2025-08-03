@@ -1,0 +1,13 @@
+{
+    "question": "Find the number that follows the same logic as the given number sets. (21, 225, 9)\n(12, 49, 2)",
+    "options": [
+        "(14, 64, 2)",
+        "(11, 18, 7)",
+        "(15, 54, 3)",
+        "(13, 81, 6)"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-16T21:56:55.384166"
+}

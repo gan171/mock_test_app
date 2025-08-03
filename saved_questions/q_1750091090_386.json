@@ -1,0 +1,13 @@
+{
+    "question": "(9, 16, 5)\n(7, 9, 4)\n1. (14, 64, 7)\n2. (14, 100, 5)\n3. (11, 36, 5)\n4. (12, 66, 4)",
+    "options": [
+        "(14, 64, 7)",
+        "(14, 100, 5)",
+        "(11, 36, 5)",
+        "(12, 66, 4)"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-16T21:54:50.683343"
+}

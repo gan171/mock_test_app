@@ -1,0 +1,13 @@
+{
+    "question": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word)\nPulp : Paper :: Hemp : ?",
+    "options": [
+        "Basket",
+        "Yarn",
+        "Rope",
+        "Cotton"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Analogy",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-16T21:57:16.130417"
+}

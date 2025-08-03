@@ -1,0 +1,27 @@
+{
+    "question": "From among the words given in bold, select the INCORRECTLY spelt word in the following sentence.\n\nShe poured a glass of rich red wine, savouring the flavours of the liqour.",
+    "options": [
+        "A. Poured",
+        "B. Wine",
+        "C. Flavours",
+        "D. Liqour"
+    ],
+    "correct_answer_index": 3,
+    "topic": "English",
+    "sub_topic": "Spelling",
+    "timestamp": "2025-06-26T22:53:54.657093",
+    "filename": "q_1750954400_908.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 23.98425269126892
+        }
+    ],
+    "explanation": "The correct answer is D. Liqour because it is misspelled. The correct spelling is \"liquor\".  The other words are spelled correctly.\n\nActive Recall Question:\n\nIdentify the incorrectly spelt word:  The children were exhilerated by the magician's tricks, and their parents were equally amused by the spectacle.\n\nSolution:  The incorrectly spelt word is \"exhilerated\". The correct spelling is \"exhilarated\".\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-07-03"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "question": "The Governor of an Indian state before entering upon his office takes an oath or affirmation before _______.",
+    "options": [
+        "the Chief Justice of the High Court exercising jurisdiction in relation to the State",
+        "the President of India",
+        "the Chief Minister of the concerned state",
+        "the Prime Minister of India"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Polity",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-22T00:50:48.616003",
+    "filename": "q_1750000461_830.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 5.854939222335815
+        }
+    ],
+    "explanation": "The correct answer is \"the Chief Justice of the High Court exercising jurisdiction in relation to the State\".  This is because the Governor of an Indian state, before assuming office, takes an oath or affirmation before the Chief Justice of the High Court of that particular state.  This is mandated by the Indian Constitution.\n\n\nActive Recall Question:\n\nA person appointed to a high office in India must take an oath before assuming their responsibilities.  Who administers the oath to the President of India?\n\nSolution: The Chief Justice of India.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30"
+    }
+}

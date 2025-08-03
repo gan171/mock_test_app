@@ -1,0 +1,32 @@
+{
+    "question": "Which of the following words is incorrectly spelt?",
+    "options": [
+        "Treachery",
+        "Refrendum",
+        "Suppression",
+        "Resemblance"
+    ],
+    "topic": "English",
+    "sub_topic": "Spelling",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-26T22:52:20.513204",
+    "filename": "q_1750002532_243.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 9.95321273803711
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 8.153946876525879
+        }
+    ],
+    "explanation": "The correctly spelled word is \"referendum\".  \"Refrendum\" is misspelled.  The correct spelling has an 'e' before the 'r'.\n\nActive Recall Question:\n\nChoose the correctly spelled word:  a) accomodate  b) accommodate  c) acomodate  d) acommodate\n\nSolution: b) accommodate\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-03",
+        "last_reviewed": "2025-06-26"
+    }
+}

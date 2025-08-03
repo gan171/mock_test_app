@@ -1,0 +1,27 @@
+{
+    "question": "I was taken with surprise (1)/ when I saw (2)/ the beautiful Taj Mahal. (3)/ No Error (4)",
+    "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+    ],
+    "topic": "English",
+    "sub_topic": "Grammar",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-27T20:33:55.108140",
+    "filename": "q_1750002554_830.json",
+    "performance_history": [
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 8.566368579864502
+        }
+    ],
+    "explanation": "The error lies in part 1.  The phrase \"taken with surprise\" is incorrect.  The correct phrasing is \"taken by surprise\".  \"Taken by surprise\" means unexpectedly surprised or caught off guard.  The other parts of the sentence are grammatically correct.\n\nActive Recall Question:\n\nIdentify the error in the following sentence:  She was filled with a great joy when she heard the good news.\nSolution: The error is \"filled with a great joy\".  The correct phrase is \"filled with joy\" or \"overjoyed\".  The adjective \"great\" is redundant with the noun \"joy\".\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

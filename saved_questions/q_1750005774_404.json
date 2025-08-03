@@ -1,0 +1,31 @@
+{
+    "question": "If cot x - tan x = 3/2, then what will be the value of cot x + tan x?",
+    "options": [
+        "3",
+        "2",
+        "5/2",
+        "7/2"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-22T23:35:24.781796",
+    "filename": "q_1750005774_404.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 57.42610692977905
+        }
+    ],
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29",
+        "status": "learning"
+    },
+    "explanation": "We know that cot x = 1/tan x.  Let's substitute this into the given equation:\n\n1/tan x - tan x = 3/2\n\nTo solve this, let's use a common denominator and  let y = tan x:\n\n(1 - y\u00b2) / y = 3/2\n\nCross-multiplying:\n\n2(1 - y\u00b2) = 3y\n\n2 - 2y\u00b2 = 3y\n\nRearranging into a quadratic equation:\n\n2y\u00b2 + 3y - 2 = 0\n\nFactoring this quadratic equation:\n\n(2y - 1)(y + 2) = 0\n\nThis gives us two possible solutions for y (tan x):  y = 1/2 or y = -2.\n\nNow, we need to find cot x + tan x.  Since cot x = 1/tan x,  cot x + tan x can be written as:\n\n1/tan x + tan x\n\nIf tan x = 1/2, then cot x + tan x = 2 + 1/2 = 5/2\n\nIf tan x = -2, then cot x + tan x = -1/2 + (-2) = -5/2\n\nHowever, since the question asks for the value of cot x + tan x, and we are given only positive options, we choose the positive result.\n\n\nTherefore, cot x + tan x = 5/2\n\n\nActive Recall Question:\n\nQuestion:  The sum of two numbers is 15 and their difference is 3. Find the product of these two numbers.\n\nSolution: Let the two numbers be x and y.  We have x + y = 15 and x - y = 3.  Adding the two equations, we get 2x = 18, so x = 9.  Substituting this into x + y = 15, we get y = 6. The product is 9 * 6 = 54.\n"
+}

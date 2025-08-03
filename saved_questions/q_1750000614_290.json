@@ -1,0 +1,37 @@
+{
+    "question": "What is the name of the highest peak of the Eastern Ghats?",
+    "options": [
+        "Khasi",
+        "Anamudi",
+        "Kangchenjunga",
+        "Mahendragiri"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-26T22:41:21.628244",
+    "filename": "q_1750000614_290.json",
+    "learning_data": {
+        "streak": 3,
+        "last_reviewed": "2025-06-26",
+        "next_review_date": "2025-07-02",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 4.326251029968262
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 4.649750232696533
+        }
+    ],
+    "explanation": "Mahendragiri, located in Odisha, India, is the highest peak in the Eastern Ghats mountain range.  While the Eastern Ghats are significantly lower than the Western Ghats, Mahendragiri stands at approximately 1,501 meters (4,925 feet).  The other options are incorrect; Anamudi is the highest peak in the Western Ghats, while Khasi and Kangchenjunga are located in entirely different mountain ranges.\n"
+}

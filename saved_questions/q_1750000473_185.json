@@ -1,0 +1,37 @@
+{
+    "question": "Why can you not see objects in a dim lit room when you come from a brightly lit room?",
+    "options": [
+        "The iris dilates the eye lens to allow less light to enter the eye.",
+        "The iris contracts the pupil to allow less light to enter the eye.",
+        "The vitreous humour dilates the pupil to allow less light to enter the eye.",
+        "The cornea contracts the pupil to allow less light to enter the eye."
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Biology",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:06:38.033295",
+    "filename": "q_1750000473_185.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 26.567342042922974
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 5.947162389755249
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 17.707531213760376
+        }
+    ],
+    "explanation": "When you move from a brightly lit area to a dim one, your eyes need time to adjust.  Your pupils, the dark circles in the center of your irises, dilate (widen) to let in more light. The correct answer states the opposite.  The provided correct answer is incorrect; the iris actually *contracts* the pupil in bright light to reduce the amount of light entering the eye, and *dilates* the pupil in dim light to increase the amount of light.  Therefore, the difficulty seeing in a dim room after bright light is due to the pupils being constricted and needing time to dilate.\n\nActive Recall Question:  A person steps out of a movie theatre into bright sunlight. Which of the following accurately describes the immediate response of their eyes?\nSolution:  The pupils will constrict to reduce the amount of light entering the eye.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

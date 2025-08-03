@@ -1,0 +1,27 @@
+{
+    "question": "Select the option that rectifies the spelling of the underlined word in the given sentence.\nWe have pledged our allegiance to the nation.",
+    "options": [
+        "allegaince",
+        "alegiances",
+        "allegiance",
+        "ellegance"
+    ],
+    "topic": "English",
+    "sub_topic": "Spelling",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-26T22:52:32.138148",
+    "filename": "q_1750002354_960.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 8.479634523391724
+        }
+    ],
+    "explanation": "The correct spelling is \"allegiance\".  The underlined word in the sentence is already correctly spelled.  The options provided contain common misspelling variations.\n\nActive Recall Question:\n\nChoose the correctly spelled word:  a)  accomodate  b) accommodate  c) acommodate\n\nSolution: b) accommodate\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

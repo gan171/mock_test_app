@@ -1,0 +1,37 @@
+{
+    "question": "Under which Gharana do the composition of blend of Khayal and Dhrupad-Dhamar styles come?",
+    "options": [
+        "Indore Gharana",
+        "Gwalior Gharana",
+        "Agra Gharana",
+        "Patiala Gharana"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Music",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T11:07:05.498971",
+    "filename": "q_1750000715_565.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 7.747186660766602
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 5.012206315994263
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 5.522321462631226
+        }
+    ],
+    "explanation": "The Agra Gharana is known for its unique blend of Khayal and Dhrupad-Dhamar styles in its compositions.  This style distinguishes it from other gharanas.\nActive Recall Question: Which gharana is known for its emphasis on gamaks and taans in its vocal style?\nSolution: Gwalior Gharana\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-06",
+        "last_reviewed": "2025-06-28"
+    }
+}

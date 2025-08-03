@@ -1,0 +1,33 @@
+{
+    "question": "Select the most appropriate meaning of the given idiom.\nTo throw down the gauntlet",
+    "options": [
+        "To accept a difficult challenge",
+        "To surrender without resistance",
+        "To issue a challenge or dare someone",
+        "To avoid confrontation at all costs"
+    ],
+    "topic": "English",
+    "sub_topic": "Idioms",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T20:42:45.804714",
+    "filename": "q_1750001983_841.json",
+    "learning_data": {
+        "streak": 3,
+        "last_reviewed": "2025-06-27",
+        "next_review_date": "2025-07-09",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 4.545350551605225
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 5.977801561355591
+        }
+    ],
+    "explanation": "The idiom \"to throw down the gauntlet\" originates from the medieval practice of literally throwing a glove (gauntlet) onto the ground as a challenge to a duel.  Therefore, \"to throw down the gauntlet\" means to issue a challenge or dare someone.  The other options are incorrect; it doesn't mean accepting a challenge, surrendering, or avoiding confrontation.\n\n\nActive recall question:\n\nChoose the sentence where the idiom \"to throw down the gauntlet\" is used correctly.\n\na) After the debate, the politician threw down the gauntlet and accepted his opponent's offer of a rematch.\n\nb)  The company threw down the gauntlet by announcing its new product line, directly challenging its competitors.\n\nc) Facing insurmountable odds, the army threw down the gauntlet and surrendered.\n\nd) To avoid conflict, the diplomat threw down the gauntlet and chose diplomacy.\n\n\nSolution: b) is correct.  The company is issuing a challenge by introducing a competing product line.\n"
+}

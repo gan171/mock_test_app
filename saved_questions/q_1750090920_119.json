@@ -1,0 +1,28 @@
+{
+    "question": "11 : 94 :: 23 : ? :: 18 : 150",
+    "options": [
+        "190",
+        "199",
+        "129",
+        "109"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-26T23:20:35.618531",
+    "filename": "q_1750090920_119.json",
+    "learning_data": {
+        "streak": 2,
+        "last_reviewed": "2025-06-26",
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 34.278213024139404
+        }
+    ],
+    "explanation": "The pattern is x\u00b2 + y\u00b2, where x is the first number and y is a constant difference between the numbers.\n\nLet's analyze the first pair: 11 : 94.\n11\u00b2 = 121.  94 -121 = -27\nThe second pair: 18:150\n18\u00b2 = 324. 150 - 324 = -174\n\n\nLet's look at the difference between the numbers in each pair:\n94 - 11 = 83\n150 - 18 = 132\n\n\nThe difference between 83 and 132 is 49 which is 7\u00b2.\nLet's assume a pattern where we add a multiple of 7\u00b2 to the difference between the numbers each time.\n\n\nLet's look at the second pair, 23 : ?\nIf we follow the pattern of x\u00b2 + y\u00b2, let's assume y = 83 + 49 = 132\n\nThen, 23\u00b2 = 529.\n529 + 132 = 661\n\nThis does not match any option. \n\n\nLet's try another approach:  It appears there's a pattern relating to the squares. Let's analyze the difference between the numbers and their squares.\nFor 11:94, 11\u00b2 + 83 = 94 + 27\nFor 18:150, 18\u00b2 + 132 = 150 + 274\n\nThe difference between 83 and 132 is 49 which is 7\u00b2. There seems to be a pattern where you add the square of the difference to the first number.\n\nLet's apply this to the missing number. The difference between 11 and 23 is 12, 12\u00b2 = 144.  \nIf we assume a constant difference is added to the square of the number we get:\n\n11\u00b2 + 83 = 94\n18\u00b2 + 132 = 150\n23\u00b2 +  x = ?\n\nIf 83 is the difference between 11\u00b2 and 94 and 132 is the difference between 18\u00b2 and 150, we can expect some consistency with these differences.\nThe difference is 49, which is 7\u00b2.\nIf the difference is increasing by 49 each time: 83 + 49 = 132\n\nLet's apply 132 to 23:\n23\u00b2 + 132 = 529 + 132 = 661.  This is not an option.\n\n\nLet's reconsider the original approach: x\u00b2 + y\u00b2\nIf we assume 11\u00b2 + 8\u00b2 = 185, which is far off.  Let's try another approach.\n\nLet's look at the numbers again:\n11  94\n23  ?\n18 150\n\nLet's try a different approach.  Notice that  94 = 11*8 + 6, 150 = 18*8 +6.  Let's test if we multiply the first number by 8 and add 6.\n23*8 + 6 = 184 + 6 = 190. This matches option 0.\n\nTherefore, the answer is 190.\n\n\nActive Recall Question:\n\nFind the missing number in the series:  17 : 142 :: 26 : ?\n\n\nSolution: The pattern is (x * 8) + 6.  Therefore, 26 * 8 + 6 = 214\n"
+}

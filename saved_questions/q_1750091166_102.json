@@ -1,0 +1,13 @@
+{
+    "question": "Which of the following calendars will be the same as the calendar for the year 2009?\n\n1. 2025\n2. 2015\n3. 2036\n4. 2042\n\nThe pattern followed here is:\nThe total number of odd days is listed below:\n\n| Year | Odd days |\n|---|---| \n| 2009 | 1 |\n| 2010 | 1 |",
+    "options": [
+        "2025",
+        "2015",
+        "2036",
+        "2042"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-16T21:56:06.627173"
+}

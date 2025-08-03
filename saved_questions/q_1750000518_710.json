@@ -1,0 +1,27 @@
+{
+    "question": "Which state ranked first among the 18 large and mid-sized states (with population of over one crore each) in justice delivery in India as per the second edition of the India Justice Report?",
+    "options": [
+        "Maharashtra",
+        "Tamil Nadu",
+        "West Bengal",
+        "Karnataka"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-26T22:22:07.783587",
+    "filename": "q_1750000518_710.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 9.830652952194214
+        }
+    ],
+    "explanation": "The India Justice Report's second edition ranked Maharashtra first among 18 large and mid-sized states (population exceeding 1 crore) in terms of justice delivery.  This report assesses various aspects of the justice system within these states.\n\nActive Recall Question:\n\nWhich state was ranked at the bottom (18th position) in the justice delivery index of the 18 large and mid-sized states as per the second edition of the India Justice Report?  (Note: The exact answer may require referring to the report itself, as the ranking changes each time)\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

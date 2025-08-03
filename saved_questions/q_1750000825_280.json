@@ -1,0 +1,41 @@
+{
+    "question": "What is the standard weight of hammer for women in the hammer throw event?",
+    "options": [
+        "4 kg",
+        "5 kg",
+        "6 kg",
+        "8 kg"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Sports",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-27T11:30:49.354896",
+    "filename": "q_1750000825_280.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 3.9164364337921143
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 4.262992858886719
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 2.6017634868621826
+        }
+    ],
+    "explanation": "The correct answer is 4 kg.  In the Olympic hammer throw event, women use a 4 kg hammer.  Men use an 8 kg hammer. This difference in weight reflects the differing physical capabilities between the sexes.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

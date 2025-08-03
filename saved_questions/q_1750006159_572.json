@@ -1,0 +1,13 @@
+{
+    "question": "The value of \\sqrt{\\frac{1 + cos A}{1 - cos A}} is:",
+    "options": [
+        "sec A - tan A",
+        "cosec A + cot A",
+        "sec A + tan A",
+        "cosec A - cot A"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-15T22:19:19.528996"
+}

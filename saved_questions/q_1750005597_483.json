@@ -1,0 +1,31 @@
+{
+    "question": "What will be the remainder when 27\u00b2\u2077 + 27 is divided by 28?",
+    "options": [
+        "28",
+        "27",
+        "25",
+        "26"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-26T23:34:12.142627",
+    "filename": "q_1750005597_483.json",
+    "explanation": "We can use the property of modular arithmetic to solve this.  We want to find the remainder when 27\u00b2\u2077 + 27 is divided by 28.\n\nNotice that 27 \u2261 -1 (mod 28).  This means 27 leaves a remainder of -1 when divided by 28.\n\nTherefore, 27\u00b2\u2077 \u2261 (-1)\u00b2\u2077 (mod 28).\n\nSince (-1) raised to an odd power is -1, we have:\n\n27\u00b2\u2077 \u2261 -1 (mod 28)\n\nAdding 27 to both sides:\n\n27\u00b2\u2077 + 27 \u2261 -1 + 27 (mod 28)\n\n27\u00b2\u2077 + 27 \u2261 26 (mod 28)\n\nTherefore, the remainder when 27\u00b2\u2077 + 27 is divided by 28 is 26.\n\n\nActive recall question:\n\nWhat is the remainder when 16\u00b9\u2075 is divided by 17?\n\nSolution:  16 \u2261 -1 (mod 17). Therefore, 16\u00b9\u2075 \u2261 (-1)\u00b9\u2075 \u2261 -1 \u2261 16 (mod 17).  The remainder is 16.\n",
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 17.62998056411743
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 15.600704193115234
+        }
+    ],
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-26"
+    }
+}

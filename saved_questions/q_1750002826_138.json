@@ -1,0 +1,33 @@
+{
+    "question": "In the following question, out of the four alternatives, select the alternative which best expresses the meaning of the idiom/phrase. All agog",
+    "options": [
+        "Avoid",
+        "Contentment",
+        "Amazed",
+        "Unsystematically"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T20:31:16.227101",
+    "filename": "q_1750002826_138.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 3,
+        "next_review_date": "2025-07-05",
+        "streak": 2,
+        "last_reviewed": "2025-06-27"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.228326797485352
+        }
+    ],
+    "explanation": "Could not generate explanation: AI Model not available."
+}

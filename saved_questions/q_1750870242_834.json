@@ -1,0 +1,27 @@
+{
+    "question": "In a test match, the captain of the fielding side may demand a new ball after _______.",
+    "options": [
+        "80 overs",
+        "70 overs",
+        "75 overs",
+        "85 overs"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Sports (Cricket)",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T11:43:35.439935",
+    "filename": "q_1750870242_834.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 6.162118434906006
+        }
+    ],
+    "explanation": "In a test match, a new ball can be taken after every 80 overs bowled.  This is a rule of cricket.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-05"
+    }
+}

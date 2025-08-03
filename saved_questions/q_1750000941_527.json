@@ -1,0 +1,47 @@
+{
+    "question": "As per the Census-2011, the total absolute increase in population during the decade is",
+    "options": [
+        "17.21 crore",
+        "15.23 crore",
+        "18.19 crore",
+        "16.41 crore"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "General Knowledge",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T11:08:38.796230",
+    "filename": "q_1750000941_527.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 5.595499277114868
+        },
+        {
+            "date": "2025-06-25",
+            "correct": false,
+            "time_taken": 7.205116033554077
+        },
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 7.143282413482666
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 5.7976813316345215
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 4.334961175918579
+        }
+    ],
+    "explanation": "The correct answer is 18.19 crore.  This is based on data from the 2011 Census of India. The census recorded a total population increase of 181.9 million, which is equivalent to 18.19 crore (1 crore = 10 million).\nActive Recall Question:\n\nWhich census revealed India's population crossed the one billion mark?\n\nSolution:  The 2011 Census.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-28"
+    }
+}

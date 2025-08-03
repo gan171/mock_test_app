@@ -1,0 +1,32 @@
+{
+    "question": "Which of the following airports is being built as India's first 'carbon-neutral airport'?",
+    "options": [
+        "Kangra airport",
+        "Srinagar airport",
+        "Leh airport",
+        "Jammu airport"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T11:31:21.286853",
+    "filename": "q_1750870189_576.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 7.838830947875977
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.156084299087524
+        }
+    ],
+    "explanation": "Leh airport in Ladakh, India, is being designed and constructed to be India's first carbon-neutral airport.  This means it aims to offset its carbon emissions through various sustainable practices, such as using renewable energy sources and implementing energy-efficient technologies.\n\nActive Recall Question:\n\nQuestion: Which airport in India is known for its high altitude location and challenging operational conditions?\n\nSolution: Leh airport.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-07-04"
+    }
+}

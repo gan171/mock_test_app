@@ -1,0 +1,27 @@
+{
+    "question": "Select the word-pair that best represents a similar relationship to the one expressed in the given pair of words. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Hen : Coop",
+    "options": [
+        "Horse : Field",
+        "Bee : Hive",
+        "Elephant : Leaves",
+        "Cow : Hay"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Analogy",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-25T23:21:27.064553",
+    "filename": "q_1750091055_379.json",
+    "performance_history": [
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 8.452686786651611
+        }
+    ],
+    "explanation": "Sorry, an error occurred while generating the explanation.",
+    "learning_data": {
+        "last_reviewed": "2025-06-25",
+        "streak": 1,
+        "next_review_date": "2025-06-28"
+    }
+}

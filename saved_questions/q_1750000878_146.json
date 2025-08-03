@@ -1,0 +1,30 @@
+{
+    "question": "In which of the following regions of India is the Mundari language spoken?",
+    "options": [
+        "Chota - Nagpur plateau",
+        "Malwa plateau",
+        "Thar desert",
+        "Baghelkhand"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-22T00:49:40.527086",
+    "filename": "q_1750000878_146.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 5.354894399642944
+        }
+    ],
+    "explanation": "The Mundari language is one of the Munda languages, belonging to the Austroasiatic language family.  These languages are primarily spoken by tribal groups in the eastern and central parts of India. The Chota Nagpur Plateau, located in Jharkhand, Odisha, Chhattisgarh, and West Bengal, is the heartland of the Munda languages, including Mundari.  Therefore, the correct answer is the Chota Nagpur Plateau.  The other options are geographically distinct and not associated with Mundari speakers.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

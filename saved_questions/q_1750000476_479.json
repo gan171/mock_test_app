@@ -1,0 +1,27 @@
+{
+    "question": "Which of the following groups of classical dancers is related to Kathak?",
+    "options": [
+        "Yamini Krishnamurthy, Shobha Naidu and Swapnasundari",
+        "Sitara Devi, Shaswati Sen and Urmila Nagar",
+        "Alarmel Valli, Malavika Sarukkai and Sucheta Chaphekar",
+        "Kumkum Mohanty, Sonal Mansingh and Kiran Sehgal"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Classical Dance",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:37:56.413069",
+    "filename": "q_1750000476_479.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 8.726871728897095
+        }
+    ],
+    "explanation": "Kathak is one of the eight major classical dance forms of India.  Sitara Devi, Shaswati Sen, and Urmila Nagar are all renowned exponents of Kathak.  The other options list dancers who are skilled in other classical dance styles (Bharatanatyam, Odissi etc.). Therefore, option 2 is correct because it lists only Kathak dancers.\nActive Recall Question: Which classical dance form is associated with the dancers  Gopinath and  Mrinalini Sarabhai?\n\nSolution:  Bharatanatyam\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-05"
+    }
+}

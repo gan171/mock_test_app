@@ -1,0 +1,31 @@
+{
+    "question": "Gross Domestic Product at factor cost differs from GDP at market prices by adjusting for:",
+    "options": [
+        "depreciation",
+        "net indirect taxes",
+        "subsidies",
+        "transfer payments"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Economics",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-24T10:35:52.221759",
+    "filename": "q_1750000776_919.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 36.17596244812012
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 11.674027919769287
+        }
+    ],
+    "explanation": "GDP at market prices includes indirect taxes (like sales tax) and excludes subsidies.  GDP at factor cost represents the income earned by factors of production (land, labor, capital). To move from market prices to factor cost, you subtract indirect taxes and add subsidies.  Therefore, the difference is accounted for by net indirect taxes (indirect taxes minus subsidies).\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

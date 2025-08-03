@@ -1,0 +1,13 @@
+{
+    "question": "If X + \\frac{1}{X} = 2 cos \\theta, then X^3 + \\frac{1}{X^3} = ?",
+    "options": [
+        "2 cos 2\\theta",
+        "cos 3\\theta",
+        "2 cos 3\\theta",
+        "cos 2\\theta"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-15T22:16:18.494723"
+}

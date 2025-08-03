@@ -1,0 +1,27 @@
+{
+    "question": "In which year did Wilhelm Johannsen coin the term 'gene' to describe the Mendelian units of heredity?",
+    "options": [
+        "1920",
+        "1910",
+        "1900",
+        "1909"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T11:43:58.958939",
+    "filename": "q_1750000821_335.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 7.3643958568573
+        }
+    ],
+    "explanation": "The correct answer is 1909.  Wilhelm Johannsen, a Danish botanist, coined the term \"gene\" in 1909 to describe the fundamental units of heredity initially discovered by Gregor Mendel.  He formalized Mendel's work by introducing this concise and now universally used term.\n\n\nActive Recall Question:\n\nThe term \"genotype\" was coined by which scientist?\n\nSolution:  Wilhelm Johannsen also coined the term \"genotype\".\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

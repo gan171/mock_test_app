@@ -1,0 +1,30 @@
+{
+    "question": "In the following question, the sentence is given with blank to be filled in with an appropriate word. Select the correct alternative out of the four and indicate it by selecting the appropriate option.\nJohn as well as his friends always ____ the permission of his mother before going for a rugby match.",
+    "options": [
+        "asks",
+        "recieves",
+        "seeks",
+        "soughts"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-22T01:05:29.410652",
+    "filename": "q_1750002131_848.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 9.563220024108887
+        }
+    ],
+    "explanation": "The correct answer is \"seeks\".  The subject of the sentence is \"John,\" but the phrase \"as well as his friends\" is a parenthetical addition.  The verb must agree with the main subject, John, which is singular.  Therefore, the singular verb \"seeks\" is appropriate.  \"Asks\" is grammatically correct, but \"seeks\" is more appropriate to express John's deliberate effort to obtain permission.  \"Receives\" implies permission is given, not sought, and \"soughts\" is not a word.\n\nActive Recall Question:\n\nQ: Choose the correct verb to complete the sentence:  The team, along with their coach, _______  a new strategy for the final game.\n\nOptions:\na)  devise\nb)  devises\nc)  are devising\nd) devising\n\n\nA: The correct answer is (b) devises.  The main subject is \"team,\" which is singular, so the singular verb \"devises\" is required, even though \"along with their coach\" is added.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

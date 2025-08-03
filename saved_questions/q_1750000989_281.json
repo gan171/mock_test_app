@@ -1,0 +1,31 @@
+{
+    "question": "Who among the following was the Maharana of Mewar and composed a book on music called 'Sangeet Raj'?",
+    "options": [
+        "Maharana Sanga",
+        "Maharana Pratap",
+        "Maharana Kumbha",
+        "Maharana Udai Singh"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-24T10:34:34.319667",
+    "filename": "q_1750000989_281.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 6.780153036117554
+        }
+    ],
+    "explanation": "Maharana Kumbha, a ruler of the Mewar kingdom in Rajasthan, India, is known for his patronage of arts and culture.  Among his many achievements, he composed *Sangeet Raj*, a significant treatise on Indian classical music.  This work is considered a valuable source for understanding the musical practices and theories of that era.  While other Maharana's are known for their military prowess and political achievements, only Maharana Kumbha is credited with authoring this musical text.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-02",
+        "status": "learning"
+    }
+}

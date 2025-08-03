@@ -1,0 +1,26 @@
+{
+    "question": "Which water-soluble pigment belonging to a phenolic group is present in pomegranate, eggplant, black carrots and red cabbage?",
+    "options": [
+        "Phycoerythrin",
+        "Phycobilins",
+        "Betalains",
+        "Anthocyanins"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Biology",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-22T01:16:57.880396",
+    "filename": "q_1750000513_172.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 8.543816804885864
+        }
+    ],
+    "explanation": "The correct answer is Betalains.  Anthocyanins are also water-soluble pigments, but they are found in many other plants like berries and grapes, not specifically in the list given.  Betalains are a group of pigments that are responsible for the red and yellow colors in beets,  and are also found in pomegranate, eggplant, black carrots, and red cabbage.  They belong to the phenolic group and are water-soluble.\n\n\nActive Recall Question:\n\nThe sentence \"The book is laying on the table\" contains an error. Identify and correct the error.\n\nSolution: The error is in the use of \"laying.\"  \"Lay\" is a transitive verb requiring a direct object (something being laid). \"Lie\" is an intransitive verb meaning to recline. The correct sentence is, \"The book is lying on the table.\"\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

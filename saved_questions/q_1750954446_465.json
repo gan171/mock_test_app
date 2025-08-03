@@ -1,0 +1,27 @@
+{
+    "question": "Select the correct spelling of the incorrectly spelt word in the given sentence.\n\nShe is an indepandent writer.",
+    "options": [
+        "Indipendent",
+        "Independent",
+        "Indipendant",
+        "Independant"
+    ],
+    "correct_answer_index": 1,
+    "topic": "English",
+    "sub_topic": "Spelling",
+    "timestamp": "2025-06-26T22:53:19.812508",
+    "filename": "q_1750954446_465.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 6.576521158218384
+        }
+    ],
+    "explanation": "The sentence contains a misspelling of \"independent\".  The correct spelling is \"Independent\". The other options present various incorrect spellings.\n\nActive Recall Question:\n\nChoose the correctly spelt word:\n\na)  accomodate\nb)  acommodate\nc)  accommodate\nd)  acomodate\n\nSolution: c) accommodate\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "question": "The question below consists of a set of labelled sentences. Out of the four options given, select the most logical order of the sentences to form a coherent paragraph.\nP- The starting point can be the experience of a minority within society generally or even the experience of a group of people within a progressive social movement which does not live up to its progressive agenda in every respect.\nQ- Within (or after) postmodernism a grand unifying theory no longer seems possible. This does not exclude the possibility or the necessity of dialogue.\nR- The starting points of social criticism can be very different and the different forms of socialism never have a monopoly on Social Criticism.\nS- Nevertheless most social critics still consider the Critique of capitalism to be central.",
+    "options": [
+        "PRQS",
+        "RPQS",
+        "RQPS",
+        "PSRO"
+    ],
+    "topic": "English",
+    "sub_topic": "Paragraph Completion",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-15T21:24:07.198457"
+}

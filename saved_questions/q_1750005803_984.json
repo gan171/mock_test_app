@@ -1,0 +1,15 @@
+{
+    "question": "Two candidates P and Q contested in an election. 70% of the registered voters are P supporters. If 60% of the P supporters and 30% of the Q supporters are expected to vote for candidate P, then what percentage of the registered voters are expected to vote for candidate P?",
+    "options": [
+        "30%",
+        "51%",
+        "26%",
+        "47%"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Percentage",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-23T00:30:47.672496",
+    "filename": "q_1750005803_984.json",
+    "explanation": "Let's break down this problem step by step.\n\n1.  Total registered voters: We'll assume 100 registered voters for simplicity.\n\n2.  P supporters: 70% of 100 voters = 70 voters.\n\n3.  Q supporters: Since there are only two candidates, Q supporters are 100 - 70 = 30 voters.\n\n4.  Votes for P from P supporters: 60% of 70 voters = 42 voters.\n\n5.  Votes for P from Q supporters: 30% of 30 voters = 9 voters.\n\n6.  Total votes for P: 42 + 9 = 51 voters.\n\n7.  Percentage of votes for P: (51/100) * 100% = 51%.\n\nTherefore, 51% of registered voters are expected to vote for candidate P.\n\n\nActive Recall Question:\n\nA school has 800 students. 60% of them are boys. If 75% of the boys and 80% of the girls participate in sports, what percentage of the total students participate in sports?\n\nSolution:\nNumber of boys = 60% of 800 = 480\nNumber of girls = 800 - 480 = 320\nBoys participating in sports = 75% of 480 = 360\nGirls participating in sports = 80% of 320 = 256\nTotal students participating in sports = 360 + 256 = 616\nPercentage of students participating in sports = (616/800) * 100% = 77%\n"
+}

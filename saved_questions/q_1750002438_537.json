@@ -1,0 +1,40 @@
+{
+    "question": "[8.] Chief or Commander of army",
+    "options": [
+        "lieutenant",
+        "major",
+        "general",
+        "colonel"
+    ],
+    "topic": "English",
+    "sub_topic": "Military Ranks",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-26T22:46:37.700333",
+    "filename": "q_1750002438_537.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 3.189656972885132
+        }
+    ],
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-04",
+        "status": "learning",
+        "last_reviewed": "2025-06-26"
+    },
+    "explanation": "Could not generate explanation: AI Model not available."
+}

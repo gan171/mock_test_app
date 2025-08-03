@@ -1,0 +1,36 @@
+{
+    "question": "Which of the following Articles was amended in the Constitution (Fifth Amendment Act), 1955?",
+    "options": [
+        "Article 3",
+        "Article 17",
+        "Article 34",
+        "Article 45"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Constitution",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T11:08:49.462182",
+    "filename": "q_1750000958_283.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-20",
+            "correct": true
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 7.508970022201538
+        }
+    ],
+    "explanation": "The Constitution (Fifth Amendment Act), 1955, amended Article 3 of the Indian Constitution.  This article deals with the Union Legislature and its composition, powers, and procedures.  The amendment primarily aimed at clarifying the composition of the Council of States (Rajya Sabha) and adjusting the representation of states therein.  It was a significant step in the evolution of India's parliamentary system.\n",
+    "learning_data": {
+        "streak": 3,
+        "next_review_date": "2025-07-04",
+        "status": "learning",
+        "last_reviewed": "2025-06-28"
+    }
+}

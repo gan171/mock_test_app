@@ -1,0 +1,31 @@
+{
+    "question": "In the following question, a sentence has been given in Direct/Indirect speech. Out of the four alternatives suggested, select the one which best expresses the same sentence in Indirect/Direct speech.\nRam said to Rohan, \"Don't run so fast.\"",
+    "options": [
+        "Ram advised Rohan don't run so fast.",
+        "Ram asked Rohan why is he running so fast.",
+        "Ram requested Rohan not to run so fast.",
+        "Ram told Rohan not to run so fast."
+    ],
+    "topic": "English",
+    "sub_topic": "Direct and Indirect Speech",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-26T22:47:46.884957",
+    "filename": "q_1750002839_843.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 10.11695146560669
+        }
+    ],
+    "explanation": "The sentence \"Ram said to Rohan, 'Don't run so fast'\" is in direct speech.  To convert it to indirect speech, we need to change the verb \"said\" to a reporting verb that reflects the tone of the original sentence.  \"Don't run so fast\" is a command or request, not a question.  Therefore, \"advised\" or \"asked\" are incorrect. \"Told\" is appropriate for a command but option 1 incorrectly retains the direct speech format.  \"Requested\" is also acceptable but \"told\" is more neutral and common. Option 3, \"Ram requested Rohan not to run so fast,\" accurately reflects the original meaning and grammatically correct indirect speech.\n\n\nActive Recall Question:\n\nThe teacher said to the students, \"Be quiet and listen carefully.\"  Convert this sentence into indirect speech.\n\nSolution: The teacher told the students to be quiet and listen carefully.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30",
+        "last_reviewed": "2025-06-26"
+    }
+}

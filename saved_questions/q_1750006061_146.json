@@ -1,0 +1,25 @@
+{
+    "question": "Find the remainder when 8\u2078 + 6 is divided by 7.",
+    "options": [
+        "0",
+        "2",
+        "3",
+        "1"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Remainder Theorem",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-15T22:17:41.236992",
+    "filename": "q_1750006061_146.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        }
+    ],
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-24",
+        "status": "learning"
+    }
+}

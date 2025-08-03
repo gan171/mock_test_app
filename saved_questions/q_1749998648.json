@@ -1,0 +1,27 @@
+{
+    "question": "Which of the following combinations of \"animal\" and \"area they found\" is INCORRECT?",
+    "options": [
+        "Kangaroo - Australia",
+        "Orangutan - Caribbean islands",
+        "Ostrich - Savanna and desert regions,",
+        "Lemurs - Madagascar"
+    ],
+    "correct_answer_index": 1,
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "timestamp": "2025-06-26T22:21:40.363886",
+    "filename": "q_1749998648.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 4.663177013397217
+        }
+    ],
+    "explanation": "Orangutans are found in the rainforests of Borneo and Sumatra, not the Caribbean islands.  The other animal-location pairings are correct.\nActive Recall Question: Which animal is exclusively found in the Galapagos Islands?\nSolution:  Giant tortoise\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

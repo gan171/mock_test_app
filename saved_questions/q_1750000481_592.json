@@ -1,0 +1,28 @@
+{
+    "question": "By which of the following acts was a bicameral legislature introduced in India at the centre level?",
+    "options": [
+        "Indian councils Act of 1861",
+        "Regulating Act of 1773",
+        "Government of India Act of 1919",
+        "Government of India Act of 1935"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian History",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-22T00:49:19.051657",
+    "filename": "q_1750000481_592.json",
+    "learning_data": {
+        "streak": 2,
+        "last_reviewed": "2025-06-16",
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 5.0725226402282715
+        }
+    ],
+    "explanation": "Could not generate explanation: AI Model not available."
+}

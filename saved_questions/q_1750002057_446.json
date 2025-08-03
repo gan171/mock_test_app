@@ -1,0 +1,26 @@
+{
+    "question": "sentence may have errors. Find out which part of the sentence has an error and select the appropriate option. If a sentence is free from error, select 'No Error'.\nAre not your father (1)/ and your elder brother (2)/ out of town? (3)/ No Error (4)",
+    "options": [
+        "1",
+        "2",
+        "3",
+        "No Error"
+    ],
+    "topic": "English",
+    "sub_topic": "Grammar",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-24T10:26:53.069292",
+    "filename": "q_1750002057_446.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 38.07117962837219
+        }
+    ],
+    "explanation": "The sentence is grammatically correct.  The question word \"Are\" correctly introduces the question, and the inversion of subject and verb (\"Are not your father...\") is appropriate for a question.  There's no grammatical error in the structure or word usage.  Therefore, the correct answer is \"No Error\".\n\n\nHere's an active recall question:\n\nSentence:  The  book , along with its numerous illustrations, is/are quite interesting.\n\nWhat is the correct verb to use and why?\nSolution: The correct verb is \"is\".  The subject of the sentence is \"book\", which is singular. The phrase \"along with its numerous illustrations\" is a prepositional phrase modifying \"book\", not changing its singular number.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

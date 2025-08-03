@@ -1,0 +1,26 @@
+{
+    "question": "Who among the following Indian music directors, specially known as a leading drummer of India, was awarded the Padma Shri in 2019?",
+    "options": [
+        "Sivamani",
+        "Nucleya",
+        "Bappi Lahiri",
+        "Naushad"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Culture",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-22T00:49:56.601938",
+    "filename": "q_1750000547_837.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 9.796689748764038
+        }
+    ],
+    "explanation": "Could not generate explanation: AI Model not available.",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

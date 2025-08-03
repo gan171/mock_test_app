@@ -1,0 +1,27 @@
+{
+    "question": "Which is the largest container port in India?",
+    "options": [
+        "Kandla Port",
+        "Jawaharlal Nehru Port",
+        "Kolkata Port",
+        "Hazira Port"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:40:16.614050",
+    "filename": "q_1750000507_935.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 5.149755001068115
+        }
+    ],
+    "explanation": "The Jawaharlal Nehru Port (JNPT) located near Mumbai, is the largest container port in India.  It handles the highest volume of container traffic compared to other ports in the country.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

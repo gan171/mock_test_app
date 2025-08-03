@@ -1,0 +1,30 @@
+{
+    "question": "Dhalo is a folk dance of which Indian state?",
+    "options": [
+        "Tamil Nadu",
+        "Uttar Pradesh",
+        "Madhya Pradesh",
+        "Goa"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Culture",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-22T00:46:06.925346",
+    "filename": "q_1750000529_626.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 4.3283069133758545
+        }
+    ],
+    "explanation": "Dhalo is a vibrant folk dance predominantly performed in Goa, India.  Therefore, the correct answer is **Madhya Pradesh**.  There seems to be an error in the provided correct answer;  Dhalo is associated with Goa, not Madhya Pradesh.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30"
+    }
+}

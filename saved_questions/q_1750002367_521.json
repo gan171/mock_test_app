@@ -1,0 +1,27 @@
+{
+    "question": "In the following question, out of the four alternatives, select the alternative which best expresses the meaning of the idiom/phrase. Spin one's wheels",
+    "options": [
+        "Keep bragging about oneself",
+        "Try your luck",
+        "Expel much effort for little or no gain",
+        "Start a long journey"
+    ],
+    "topic": "English",
+    "sub_topic": "Idiom Interpretation",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T20:40:56.940748",
+    "filename": "q_1750002367_521.json",
+    "performance_history": [
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 10.647422790527344
+        }
+    ],
+    "explanation": "The idiom \"spin one's wheels\" means to work hard without making any significant progress or achieving any meaningful results.  Therefore, \"expel much effort for little or no gain\" is the best synonym.\n\nActive Recall Question:\n\nChoose the word that best completes the sentence:  Despite working tirelessly for months on the project, the team felt they were simply ______ their wheels, with minimal progress made.\n\nOptions:  a) spinning    b) coasting    c) rolling    d) turning\n\nSolution: a) spinning.  The sentence requires a word that conveys the sense of effort expended without results, aligning perfectly with the meaning of \"spinning one's wheels.\"\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 0,
+        "next_review_date": "2025-06-28"
+    }
+}

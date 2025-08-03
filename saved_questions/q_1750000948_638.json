@@ -1,0 +1,28 @@
+{
+    "question": "What was the Child Sex Ratio in the country as per the Census of India 2011?",
+    "options": [
+        "981",
+        "911",
+        "919",
+        "189"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "General Awareness",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-24T10:34:46.278490",
+    "filename": "q_1750000948_638.json",
+    "learning_data": {
+        "streak": 2,
+        "last_reviewed": "2025-06-16",
+        "next_review_date": "2025-07-02",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 5.18191123008728
+        }
+    ],
+    "explanation": "The correct answer is 919.  This is a general knowledge question related to the 2011 Census of India.  The census reported the child sex ratio (number of girls per 1000 boys in the 0-6 age group) as 919.\n\n\nActive Recall Question:\n\nWhat was the overall sex ratio (number of females per 1000 males) in India according to the 2011 Census?\n\nSolution: 940\n"
+}

@@ -1,0 +1,32 @@
+{
+    "question": "Which was the first programmable general purpose computer in the world?",
+    "options": [
+        "ENIAC",
+        "Napier's bones",
+        "Pascaline",
+        "Mark I"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Computer History",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-25T23:17:03.448420",
+    "filename": "q_1750000814_230.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 5.393675088882446
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 3.36920428276062
+        }
+    ],
+    "explanation": "The correct answer is ENIAC.  ENIAC (Electronic Numerical Integrator and Computer), completed in 1946, is widely considered the first general-purpose electronic digital computer. While other calculating devices existed before it (like Napier's bones and the Pascaline, which were mechanical calculators), ENIAC was the first that could be programmed to perform a wide variety of tasks, making it truly general-purpose. The Mark I was also programmable but came after ENIAC.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-03",
+        "last_reviewed": "2025-06-25"
+    }
+}

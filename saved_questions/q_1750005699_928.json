@@ -1,0 +1,13 @@
+{
+    "question": "Simplify x + 3(y + x - 2) - (x + y).",
+    "options": [
+        "x + 2y - 6",
+        "2x + y - 6",
+        "2x + 3y - 6",
+        "3x + 2y - 6"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Algebra",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-15T22:11:39.716881"
+}

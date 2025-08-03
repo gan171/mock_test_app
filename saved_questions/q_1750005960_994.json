@@ -1,0 +1,31 @@
+{
+    "question": "Three circles of radius 6 cm are kept touching each other. The string is tightly tied around these three circles. What is the length of the string?",
+    "options": [
+        "36 + 12\u03c0 cm",
+        "36 + 18\u03c0 cm",
+        "24 + 36\u03c0 cm",
+        "36 + 20\u03c0 cm"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Geometry",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-22T13:07:25.044339",
+    "filename": "q_1750005960_994.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 30.33857560157776
+        }
+    ],
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    },
+    "explanation": "The three circles form a triangle whose vertices are the centers of the circles.  Since the circles have equal radii (6 cm), the triangle is an equilateral triangle with side length 12 cm (2 * radius).  The perimeter of this triangle is 3 * 12 cm = 36 cm.\n\nThe string follows the perimeter of this triangle and also forms the circumference of arcs on each circle. Each arc subtends an angle of 60\u00b0 (interior angle of an equilateral triangle).  Since the circumference of a circle is 2\u03c0r, the length of each arc is (60/360) * 2\u03c0(6) = 2\u03c0 cm. There are three such arcs, so their total length is 3 * 2\u03c0 = 6\u03c0 cm.\n\nTherefore, the total length of the string is the perimeter of the triangle plus the total length of the arcs: 36 cm + 6\u03c0 cm = 36 + 6\u03c0 cm.\n\n\nThe provided answer of 36 + 12\u03c0 cm is incorrect. The correct answer is 36 + 6\u03c0 cm. There may be an error in the provided options or the stated correct answer.\n\nActive Recall Question:\n\nA square is inscribed within a circle. If the radius of the circle is 7 cm, find the perimeter of the square.\n\nSolution: The diagonal of the square is equal to the diameter of the circle (14 cm). Using the Pythagorean theorem (a\u00b2 + b\u00b2 = c\u00b2), where a and b are sides of the square and c is the diagonal, we have a\u00b2 + a\u00b2 = 14\u00b2.  This simplifies to 2a\u00b2 = 196, a\u00b2 = 98, and a = 7\u221a2 cm. The perimeter of the square is 4a = 4 * 7\u221a2 = 28\u221a2 cm.\n"
+}

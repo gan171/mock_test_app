@@ -1,0 +1,32 @@
+{
+    "question": "In the following question, out of the four alternatives, select the word similar in meaning to the word given. Articulate",
+    "options": [
+        "Dominate",
+        "Distinct",
+        "Helpers",
+        "Unsteady"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T20:35:07.392582",
+    "filename": "q_1750002644_175.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 13.808371782302856
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 8.150217533111572
+        }
+    ],
+    "explanation": "The word \"articulate\" means to express oneself clearly and effectively.  Of the options given, \"distinct\" is the closest synonym.  It implies clarity and separation from other things, mirroring the clear expression associated with articulation.  Dominate, helpers, and unsteady are not related to the meaning of articulate.\n\nActive recall question:\n\nChoose the word most similar in meaning to \"ambiguous\":\n\nOptions:  a) Clear b) Vague c) Precise d) Definite\n\nSolution: b) Vague.  Ambiguous and vague both mean unclear or uncertain in meaning.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "question": "What is the IUPAC name of the compound CH\u2083NH\u2082?",
+    "options": [
+        "Propan-1-amine",
+        "Methanamine",
+        "2-Methyl propan-1-amine",
+        "Ethanamine"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Chemistry",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-22T00:50:16.623413",
+    "filename": "q_1750000906_576.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 4.868867635726929
+        }
+    ],
+    "explanation": "The IUPAC name is determined by identifying the longest carbon chain attached to the amine group (-NH\u2082).  In CH\u2083NH\u2082, there's only one carbon atom in the chain, making it a derivative of methane.  Therefore, the name is methanamine.  The prefix \"meth-\" indicates one carbon, and \"-amine\" denotes the presence of the amino functional group.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29",
+        "status": "learning"
+    }
+}

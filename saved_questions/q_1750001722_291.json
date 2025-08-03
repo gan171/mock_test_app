@@ -1,0 +1,54 @@
+{
+    "question": "The habit of reading is highly advantageous to us intellectually, emotionally and spiritually. As one gets into the habit of reading, one gets mental (1)_____. It helps us acquire (2)_____ and attain intellectual (3)_____. Reading takes away our (4)_____. Reading can bring (5)_____ in our sorrowful times and guide us in our duties. \nSelect the most appropriate option to fill in blank number 3.",
+    "options": [
+        "compression",
+        "stagnation",
+        "creation",
+        "expansion"
+    ],
+    "topic": "English",
+    "sub_topic": "Fill in the Blanks",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T23:35:18.720102",
+    "filename": "q_1750001722_291.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 7,
+        "next_review_date": "2025-07-05",
+        "streak": 1,
+        "last_reviewed": "2025-06-28"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 15.458945035934448
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 12.015126705169678
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 11.340482473373413
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 4.337031364440918
+        },
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 18.10689353942871
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 7.644035577774048
+        }
+    ],
+    "explanation": "The sentence discusses the benefits of reading.  \"Intellectual expansion\" means growth and development of one's intellect. The other options don't fit the positive context: compression suggests shrinking, stagnation implies lack of progress, and creation isn't the primary focus here (though reading can inspire creative thinking). Therefore, \"expansion\" is the best fit.\n\n\nActive recall question:\n\nChoose the word that best completes the sentence:  Consistent effort leads to intellectual ________ and personal growth.\n\nOptions:  a) stagnation b) compression c) enrichment d) depletion\n\nSolution: c) enrichment.  Enrichment, like expansion, indicates growth and improvement.\n"
+}

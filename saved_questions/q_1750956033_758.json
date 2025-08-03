@@ -1,0 +1,13 @@
+{
+    "question": "Shashank walks a certain distance, say X m, towards the west, then turns left and walks 35 m, and then turns right and walks 18 m. From there, he turns left and walks 9 m, and then turns left again and walks 60 m. From there, he turns left and walks 9 m, and then turns left again and walks 12 m. He finally turns right and walks 35 m to reach a point that is exactly 10 m to the east of the starting point. What is the value of X?",
+    "options": [
+        "7",
+        "36",
+        "22",
+        "20"
+    ],
+    "correct_answer_index": 3,
+    "topic": "Reasoning",
+    "sub_topic": "Direction Sense",
+    "timestamp": "2025-06-26T22:10:33.550244"
+}

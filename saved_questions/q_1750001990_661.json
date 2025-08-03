@@ -1,0 +1,36 @@
+{
+    "question": "In the following question, out of the four alternatives, select the word similar in meaning to the word given.\nFallacy",
+    "options": [
+        "Conformity",
+        "Surety",
+        "Bias",
+        "Evidence"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T20:29:53.720345",
+    "filename": "q_1750001990_661.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 9.666524171829224
+        }
+    ],
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "status": "learning",
+        "last_reviewed": "2025-06-27"
+    },
+    "explanation": "The word \"fallacy\" refers to a mistaken belief, especially one based on unsound arguments.  Of the options provided, \"bias\" is the closest synonym.  Bias is a prejudice in favor of or against one thing, person, or group compared with another, often in a way considered to be unfair. Both fallacy and bias involve flawed thinking or reasoning.  The other options are not synonymous: conformity means agreement to a standard, surety means a guarantee, and evidence is proof.\nActive Recall Question: Choose the word that is most nearly opposite in meaning to the word \" veracity\".\nOptions:  a) truth b) falsehood c) honesty d) accuracy\nSolution:  The answer is b) falsehood. Veracity means truthfulness or accuracy; falsehood is its antonym.\n"
+}

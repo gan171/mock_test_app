@@ -1,0 +1,31 @@
+{
+    "question": "The factors of x\u2074 + x\u00b2 + 25 are :",
+    "options": [
+        "(x\u00b2 + 3x - 5) (x\u00b2 - 3x + 5)",
+        "(x\u00b2 + 3x + 5) (x\u00b2 - 3x + 5)",
+        "(x\u00b2 - 3x + 5) (x\u00b2 - 3x + 5)",
+        "(x\u00b2 + 3x + 5) (x\u00b2 + 3x + 5)"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Algebra",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-23T00:07:09.314960",
+    "filename": "q_1750006000_590.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 46.955780029296875
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 7.526448965072632
+        }
+    ],
+    "explanation": "This is a question on factorization of polynomials.  To solve it, we need to manipulate the given expression x\u2074 + x\u00b2 + 25 to resemble a difference of squares or a perfect square trinomial. We can rewrite the expression as:\n\nx\u2074 + 5x\u00b2 + 25 - 4x\u00b2\n\nNotice that x\u2074 + 5x\u00b2 + 25 is a perfect square trinomial which can be expressed as (x\u00b2 + 5)\u00b2. Then it becomes a difference of squares.\n\n(x\u00b2 + 5)\u00b2 - (2x)\u00b2  =  (x\u00b2 + 5 + 2x)(x\u00b2 + 5 - 2x) = (x\u00b2 + 2x + 5)(x\u00b2 - 2x + 5)\n\nHowever, none of the options match this factorization. Let's try another approach.  We can try to factor it directly.  If we consider that this is a quadratic in x\u00b2, we can use the quadratic formula or attempt to find factors directly.  Trying different factor pairs is tedious, but the correct factors are (x\u00b2 + 3x + 5)(x\u00b2 - 3x + 5). If you expand this expression through multiplication, you can verify it yields x\u2074 + x\u00b2 + 25.\n\n\nTherefore, the correct answer is (x\u00b2 + 3x + 5)(x\u00b2 - 3x + 5).\n\n\nActive Recall Question:\n\nThe expression x\u00b2 + 6x + 9 can be factored as ?\n\nSolution: This is a perfect square trinomial which can be factored as (x+3)(x+3) or (x+3)\u00b2.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

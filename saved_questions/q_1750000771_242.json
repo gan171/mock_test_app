@@ -1,0 +1,27 @@
+{
+    "question": "Who was dubbed \"Mallika-e-Ghazal\" in Hindustani classical music?",
+    "options": [
+        "Siddheshwari Devi",
+        "Begum Akhtar",
+        "M.S. Subbulakshmi",
+        "Gangubai Hangal"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Music",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:41:59.816146",
+    "filename": "q_1750000771_242.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 7.138726234436035
+        }
+    ],
+    "explanation": "Begum Akhtar was a renowned singer of ghazals, a form of Urdu poetry often set to music.  Her emotive voice and mastery of Urdu pronunciation earned her the title \"Mallika-e-Ghazal,\" meaning \"Queen of Ghazal.\"\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

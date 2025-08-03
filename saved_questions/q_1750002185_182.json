@@ -1,0 +1,14 @@
+{
+    "question": "In the following question, some part of the sentence may have errors. Find out which part of the sentence has an error and select the appropriate option. If a sentence is free from error, select 'No error'.\nI was shocked to hear (1)/ that her husband (2)/ died of an accident. (3)/ No Error (4)/",
+    "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+    ],
+    "topic": "English",
+    "sub_topic": "Error Detection",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-15T21:13:05.136579",
+    "filename": "q_1750002185_182.json"
+}

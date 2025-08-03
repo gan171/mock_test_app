@@ -1,0 +1,47 @@
+{
+    "question": "From the given alternatives, select the word opposite in meaning to the word given. Commiserate",
+    "options": [
+        "Debatable",
+        "Empathize",
+        "Indifferent",
+        "Legion"
+    ],
+    "topic": "English",
+    "sub_topic": "Antonyms",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T23:31:18.740858",
+    "filename": "q_1750002104_188.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 1,
+        "next_review_date": "2025-07-05",
+        "streak": 1,
+        "last_reviewed": "2025-06-28"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 9.770911693572998
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 5.252839088439941
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 4.399615049362183
+        }
+    ],
+    "explanation": "\"Commiserate\" means to express or feel sympathy or pity.  The opposite of showing sympathy is being indifferent, meaning showing no concern or interest.  The other options are not antonyms; \"empathize\" is a synonym, while \"debatable\" and \"legion\" are unrelated in meaning.\n"
+}

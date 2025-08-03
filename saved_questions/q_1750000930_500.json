@@ -1,0 +1,32 @@
+{
+    "question": "For the political education of the people at the local level, who brought the resolution on local self-government?",
+    "options": [
+        "Lord Ripon",
+        "Lord Mayo",
+        "Lord Canning",
+        "Lord Lytton"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-25T23:19:11.073872",
+    "filename": "q_1750000930_500.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 7.183805465698242
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 5.749270677566528
+        }
+    ],
+    "explanation": "Lord Ripon, during his tenure as Viceroy of India (1880-1884), introduced the resolution on local self-government.  This aimed to decentralize administrative power and involve Indians more directly in governance at the grassroots level.  It was a significant step towards empowering local communities and promoting their political participation.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-29",
+        "last_reviewed": "2025-06-25"
+    }
+}

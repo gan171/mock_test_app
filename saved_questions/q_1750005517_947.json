@@ -1,0 +1,15 @@
+{
+    "question": "In the given triangle, CD is the bisector of \u2220BCA. CD = DA. If \u2220BDC = 76\u00b0, What is the degree measure of \u2220CBD?",
+    "options": [
+        "32\u00b0",
+        "76\u00b0",
+        "80\u00b0",
+        "66\u00b0"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Geometry",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-23T00:30:47.295399",
+    "filename": "q_1750005517_947.json",
+    "explanation": "Here's how to solve this geometry problem:\n\n1. In triangle CDA, CD = DA. This means triangle CDA is an isosceles triangle.  Therefore, \u2220CAD = \u2220ACD = x (let's call this angle x).\n\n2. Since CD bisects \u2220BCA, \u2220ACD = \u2220BCD = x.\n\n3. The sum of angles in triangle BCD is 180\u00b0.  So, \u2220CBD + \u2220BCD + \u2220BDC = 180\u00b0.\n\n4. We know \u2220BDC = 76\u00b0 and \u2220BCD = x.  Substituting these values, we get: \u2220CBD + x + 76\u00b0 = 180\u00b0.\n\n5. In triangle CDA, \u2220CAD + \u2220ACD + \u2220CDA = 180\u00b0.  Substituting, we get x + x + 76\u00b0 = 180\u00b0 (\u2220CDA = \u2220BDC = 76\u00b0 because they are vertically opposite angles).\n\n6. Solving for x in the equation from step 5: 2x = 180\u00b0 - 76\u00b0 = 104\u00b0.  Therefore, x = 52\u00b0.\n\n7. Now substitute x = 52\u00b0 into the equation from step 4: \u2220CBD + 52\u00b0 + 76\u00b0 = 180\u00b0.\n\n8. Solving for \u2220CBD: \u2220CBD = 180\u00b0 - 52\u00b0 - 76\u00b0 = 52\u00b0.\n\nThere's a mistake in the provided answer. Following the steps, the correct answer is 52\u00b0, not 66\u00b0.  There may be an error in the question or the provided answer key.\n\n\nActive Recall Question:\n\nIn a triangle ABC, AB = AC and \u2220BAC = 50\u00b0.  Find the measure of \u2220ABC.\n\nSolution: Since AB = AC, triangle ABC is isosceles.  Therefore, \u2220ABC = \u2220ACB.  The sum of angles in a triangle is 180\u00b0. So, 50\u00b0 + \u2220ABC + \u2220ACB = 180\u00b0. Since \u2220ABC = \u2220ACB, we have 50\u00b0 + 2\u2220ABC = 180\u00b0.  Solving for \u2220ABC, we get \u2220ABC = (180\u00b0 - 50\u00b0)/2 = 65\u00b0.\n"
+}

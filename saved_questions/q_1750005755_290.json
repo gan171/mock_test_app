@@ -1,0 +1,31 @@
+{
+    "question": "A pen was sold for Rs. 166.44 with a profit of 14%. If it were sold for Rs. 154.76, then what would have been the percentage of profit or loss?",
+    "options": [
+        "5% loss",
+        "6% profit",
+        "5% profit",
+        "6% loss"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Profit and Loss",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-22T13:06:31.549054",
+    "filename": "q_1750005755_290.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 94.08408570289612
+        }
+    ],
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29",
+        "status": "learning"
+    },
+    "explanation": "First, find the cost price (CP) of the pen.  The selling price (SP) of Rs. 166.44 includes a 14% profit.  This means 114% of the CP is Rs. 166.44.\n\nSo, 114% of CP = 166.44\nCP = (166.44 / 114) * 100 = Rs. 146\n\nNow, if the pen was sold for Rs. 154.76, the profit or loss would be:\n\nProfit/Loss = SP - CP = 154.76 - 146 = Rs. 8.76\n\nSince the selling price is higher than the cost price, there's a profit. To calculate the percentage profit:\n\nPercentage profit = (Profit / CP) * 100 = (8.76 / 146) * 100 = 6%\n\nHowever, the question states that the pen was sold for Rs 154.76.  My previous calculation was wrong because I incorrectly assumed a profit.  Let's correct that.\n\nProfit/Loss = 154.76 - 146 = 8.76\n\nPercentage change = (8.76/146) * 100 = 6%\n\nThere seems to be a discrepancy between my calculation and the provided answer.  Let's re-examine. If the selling price is Rs. 154.76 and the cost price is Rs. 146, there is indeed a profit of Rs. 8.76. The percentage profit is (8.76/146)*100 = approximately 6%. The given answer, \"5% loss\", is incorrect based on the provided information.  There appears to be an error in either the question or the provided answer key.\n\n\nActive Recall Question:\n\nA shopkeeper sold an article at 15% profit. Had he sold it for Rs. 10 more, his profit would have been 20%. Find the cost price of the article.\n\nSolution:\nLet the cost price be x.\nSelling price at 15% profit = 1.15x\nSelling price at 20% profit = 1.20x\nAccording to the question: 1.20x - 1.15x = 10\n0.05x = 10\nx = 200\nThe cost price of the article is Rs. 200.\n"
+}

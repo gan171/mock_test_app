@@ -1,0 +1,37 @@
+{
+    "question": "According to traditional Indian seasons, which of the following seasons falls in the months of November - December?",
+    "options": [
+        "Autumn",
+        "Shishir",
+        "Hemant",
+        "spring"
+    ],
+    "correct_answer_index": 2,
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Culture",
+    "timestamp": "2025-06-28T11:06:58.666197",
+    "filename": "q_1749998714.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 10.710375547409058
+        },
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 4.536109685897827
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 4.306703329086304
+        }
+    ],
+    "explanation": "The traditional Indian calendar divides the year into six seasons.  Hemant is the season that falls during November and December.  Autumn is not a part of the traditional Indian system of seasons.\nActive Recall Question:  In the traditional Indian calendar, which season corresponds to the months of July-August?\n\nSolution:  Varsha (Rainy Season)\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-01",
+        "last_reviewed": "2025-06-28"
+    }
+}

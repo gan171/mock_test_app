@@ -1,0 +1,13 @@
+{
+    "question": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow (s) from the statements.\nStatements:\nSome mice are keyboards.\nAll keyboards are CPUs.\nAll mice are webcams.\nConclusions:\nI. Some CPUs are mice.\nII. Some webcams are keyboards.\nIII. Some webcams are CPUs.",
+    "options": [
+        "All conclusions follow",
+        "Only conclusions I and II follow",
+        "Only conclusions II and III follow",
+        "Only conclusions I and III follow"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Logical Reasoning",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-16T21:54:09.052206"
+}

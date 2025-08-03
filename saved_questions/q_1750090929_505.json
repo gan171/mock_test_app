@@ -1,0 +1,13 @@
+{
+    "question": "1/2, 3/4, ?, 5/4\n\nThe pattern followed here is:\nLogic: Addition of 1/4 in every number.",
+    "options": [
+        "1",
+        "1/4",
+        "3/4",
+        "2/3"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-16T21:52:09.223220"
+}

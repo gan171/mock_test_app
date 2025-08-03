@@ -1,0 +1,27 @@
+{
+    "question": "In which state is the Nanda Devi Biosphere Reserve located?",
+    "options": [
+        "Himachal Pradesh",
+        "Assam",
+        "Uttarakhand",
+        "Odisha"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-26T22:39:43.634298",
+    "filename": "q_1750000835_170.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 4.88955545425415
+        }
+    ],
+    "explanation": "The Nanda Devi Biosphere Reserve is located in Uttarakhand, India.  It's a UNESCO World Heritage Site known for its high-altitude ecosystems and biodiversity.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

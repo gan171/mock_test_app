@@ -1,0 +1,36 @@
+{
+    "question": "Which of the following subjects is NOT covered under the Concurrent List in the Seventh Schedule?",
+    "options": [
+        "Education",
+        "Forests",
+        "Public order",
+        "Family welfare"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Polity",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-29T01:04:19.341357",
+    "filename": "q_1750000778_716.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 6.741315841674805
+        },
+        {
+            "date": "2025-06-29",
+            "correct": false,
+            "time_taken": 5.934984445571899
+        }
+    ],
+    "explanation": "The Seventh Schedule of the Indian Constitution outlines three lists: Union List, State List, and Concurrent List.  Subjects in the Concurrent List can be legislated upon by both the central and state governments.  While education, forests, and family welfare fall under this Concurrent List, public order is exclusively a state subject (State List).  Therefore, \"Public order\" is not covered under the Concurrent List.\n",
+    "learning_data": {
+        "streak": 0,
+        "next_review_date": "2025-06-30",
+        "last_reviewed": "2025-06-29"
+    }
+}

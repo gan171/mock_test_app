@@ -1,0 +1,27 @@
+{
+    "question": "Which Clause of Article 20 incorporates the doctrine of double jeopardy?",
+    "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-26T22:22:55.632947",
+    "filename": "q_1750000650_878.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 5.131166458129883
+        }
+    ],
+    "explanation": "Article 20(2) of the Indian Constitution incorporates the doctrine of double jeopardy.  This clause states that no person shall be prosecuted and punished for the same offence more than once.\nActive Recall Question:  Which article of the Indian Constitution guarantees protection against self-incrimination?  Solution: Article 20(3)\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

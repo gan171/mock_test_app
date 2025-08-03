@@ -1,0 +1,30 @@
+{
+    "question": "Select the option that expresses the given sentence in passive voice.\nIndia expected to win the World Cup.",
+    "options": [
+        "The World Cup was expected to be won by India.",
+        "It was expected by India to win the World Cup",
+        "To win the World Cup has been expected by India.",
+        "India expected that the World Cup be won by it."
+    ],
+    "topic": "English",
+    "sub_topic": "Voice",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-22T00:42:47.691034",
+    "filename": "q_1750002030_333.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 6.23829460144043
+        }
+    ],
+    "explanation": "The correct answer is actually \"The World Cup was expected to be won by India.\"  Option 2, while grammatically correct, is less natural sounding.\n\n\nTo change an active sentence to passive voice, you need to follow these steps:\n\n1. Identify the subject (India) and the object (the World Cup) of the active sentence.\n2. Make the object of the active sentence the subject of the passive sentence.\n3. Change the verb to its passive form (using a form of \"to be\" + past participle).  The original verb \"expected\" is considered a passive construction already, so that changes to \"was expected\".\n4. The original subject becomes the object of the preposition \"by.\"\n\nTherefore, \"India expected to win the World Cup\" becomes \"The World Cup was expected to be won by India.\"\n\n\nHere's an active recall question:\n\nQuestion: Change the sentence \"The police arrested the thief\" into passive voice.\n\nAnswer: The thief was arrested by the police.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

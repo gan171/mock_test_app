@@ -1,0 +1,26 @@
+{
+    "question": "A field is 150 m long and 80 wide. How many times (rounded off to 1 decimal place) is its perimeter to the length of its diagonal?",
+    "options": [
+        "2.3",
+        "2.5",
+        "2.7",
+        "3.1"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Geometry",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-22T23:33:30.435157",
+    "filename": "q_1750005712_626.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 44.56914496421814
+        }
+    ],
+    "explanation": "Here's how to solve this geometry problem:\n\n1. Find the perimeter:  Perimeter = 2 * (length + width) = 2 * (150m + 80m) = 460m\n\n2. Find the length of the diagonal: We can use the Pythagorean theorem (a\u00b2 + b\u00b2 = c\u00b2) where a and b are the sides of the rectangle and c is the diagonal.  So, diagonal = \u221a(150\u00b2 + 80\u00b2) = \u221a(22500 + 6400) = \u221a28900 = 170m\n\n3. Find the ratio: Divide the perimeter by the diagonal length: 460m / 170m \u2248 2.7058\n\n4. Round to one decimal place:  The ratio is approximately 2.7\n\nTherefore, the closest option is 2.7.  The given correct answer of 2.3 is incorrect based on these calculations. There might be a calculation error in the provided key.  The correct answer using the steps above is 2.7\n.\n\nActive Recall Question:\n\nA rectangular park is 200 meters long and 150 meters wide.  What is the ratio of its area to the area of a square with sides equal to the park's diagonal? Round off to one decimal place.\n\nSolution:\n\n1.  Park area: 200m * 150m = 30000 sq m\n2.  Diagonal: \u221a(200\u00b2 + 150\u00b2) = \u221a62500 = 250m\n3.  Square area: 250m * 250m = 62500 sq m\n4.  Ratio: 30000/62500 = 0.48\n5. Rounded to one decimal place: 0.5\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

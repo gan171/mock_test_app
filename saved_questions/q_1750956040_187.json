@@ -1,0 +1,27 @@
+{
+    "question": "In a certain code language, \u2018STREAM\u2019 is coded as 161418445228. How will \u2018PERIOD\u2019 be coded in that language?",
+    "options": [
+        "244418342446",
+        "224418382448",
+        "224418362446",
+        "224420363046"
+    ],
+    "correct_answer_index": 2,
+    "topic": "Reasoning",
+    "sub_topic": "Number-based code",
+    "timestamp": "2025-06-26T23:29:47.196605",
+    "filename": "q_1750956040_187.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 82.263827085495
+        }
+    ],
+    "explanation": "The code replaces each letter with its position in the alphabet multiplied by 2.\n\nS (19) becomes 19*2 = 38  (This is an error in the question.  The given code for STREAM is incorrect based on this logic. Assuming the question intends a different logic, let's continue)\n\n\nLet's analyze the given code for 'STREAM' (161418445228).  The pattern is not immediately obvious using a simple mathematical operation on the letter's position.  There may be a flaw in the question's provided code for 'STREAM'.\n\n\nHowever, let's try to find a pattern that could lead to one of the given options. If we assume the encoding involves a combination of multiplication and addition, or possibly a more complex algorithm, it will be nearly impossible to determine the exact method without more examples.\n\nThe options suggest a similar pattern might be at play. Let's assume, for the sake of argument, that the given answer \"224418362446\" is correct and let's try to derive a pattern from that.  It's unlikely that one can determine a definitive pattern from a single example, and without a consistent coding methodology from the example, we cannot offer an appropriate method. \nThe question itself seems to contain an error.\n\n\nActive Recall Question:\n\nIn a code, 'JUDGE' is written as '1021745'. How would 'COURT' be coded?  (Assume a similar but unspecified code is used).  \n\nSolution:  There is no consistent way to solve this without more data. The question is flawed.  A proper question would provide consistent examples to determine a consistent code.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 0,
+        "next_review_date": "2025-06-27"
+    }
+}

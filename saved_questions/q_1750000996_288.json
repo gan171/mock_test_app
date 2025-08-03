@@ -1,0 +1,32 @@
+{
+    "question": "Which cells, also called neurilemma cells, are the main glial cells in the PNS and play an essential role in the survival and functions of neurons?",
+    "options": [
+        "Bipolar cells",
+        "Ganglion cells",
+        "Schwann cells",
+        "Photoreceptor cells"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Biology",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T11:30:40.226298",
+    "filename": "q_1750000996_288.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 7.3534932136535645
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 8.007867574691772
+        }
+    ],
+    "explanation": "Schwann cells are the main glial cells of the peripheral nervous system (PNS).  Glial cells support and protect neurons. Schwann cells are specifically known for forming the myelin sheath around axons in the PNS, crucial for nerve impulse transmission.  The other options are incorrect; bipolar and ganglion cells are types of neurons, while photoreceptor cells are specialized neurons in the retina.\n\nActive Recall Question: Which glial cells are primarily responsible for forming the blood-brain barrier?\n\nSolution: Astrocytes.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 2,
+        "next_review_date": "2025-07-05"
+    }
+}

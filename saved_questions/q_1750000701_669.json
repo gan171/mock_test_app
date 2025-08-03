@@ -1,0 +1,27 @@
+{
+    "question": "The 'East-West' corridor connects which of the following cities?",
+    "options": [
+        "Itanagar and Dwarka",
+        "Guwahati and Gandhinagar",
+        "Shillong and Kandla",
+        "Silchar and Porbandar"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T11:43:10.234048",
+    "filename": "q_1750000701_669.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 8.056989908218384
+        }
+    ],
+    "explanation": "The East-West corridor is a major national highway project in India.  It connects Silchar in Assam (east) to Porbandar in Gujarat (west).  Therefore, the correct answer is Silchar and Porbandar.\n\n\nActive Recall Question:\n\nWhich city in Karnataka is connected to the North-South Corridor?\n\nSolution:  The North-South Corridor connects Kanyakumari to Srinagar.  While the question doesn't directly name a Karnataka city, Bangalore is a major city along this route.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

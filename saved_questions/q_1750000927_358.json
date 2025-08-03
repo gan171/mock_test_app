@@ -1,0 +1,28 @@
+{
+    "question": "Which of the following dances is listed in the UNESCO List of Intangible Cultural Heritage of India since 2010?",
+    "options": [
+        "Kalbelia",
+        "Garba",
+        "Matki",
+        "Ghumar"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Culture",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-23T01:17:09.538324",
+    "filename": "q_1750000927_358.json",
+    "learning_data": {
+        "streak": 2,
+        "last_reviewed": "2025-06-16",
+        "next_review_date": "2025-07-01",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 6.5479416847229
+        }
+    ],
+    "explanation": "Kalbelia is a folk dance of Rajasthan, India, performed by the Kalbeliya community.  UNESCO recognized its cultural significance and added it to its Intangible Cultural Heritage list in 2010.  The other dances listed are also significant Indian folk dances but were not included in the 2010 UNESCO list.\n\n\nActive Recall Question:\n\nWhich Indian classical dance form, known for its intricate mudras and graceful movements, was inscribed on the UNESCO Intangible Cultural Heritage list?  \n\nSolution:  Kathak.\n"
+}

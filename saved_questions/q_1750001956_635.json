@@ -1,0 +1,32 @@
+{
+    "question": "Select the correct spelling to fill in the blank.\nWedding is an auspicious ______ for all.",
+    "options": [
+        "occation",
+        "occasion",
+        "ocassion",
+        "occassion"
+    ],
+    "topic": "English",
+    "sub_topic": "Spelling",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T20:40:35.012896",
+    "filename": "q_1750001956_635.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 4.959906339645386
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.9702959060668945
+        }
+    ],
+    "explanation": "The correct spelling is \"occasion\".  The other options are incorrect spellings of the word.  The word refers to a time or event.\n\nActive recall question:\n\nChoose the correctly spelled word to complete the sentence:  The festival was a joyous ______ for the entire community.\n\nOptions:  a) celebrashun  b) celebration  c) selebrashion  d) selebration\n\nSolution: b) celebration\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

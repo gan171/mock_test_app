@@ -1,0 +1,32 @@
+{
+    "question": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nSree did not go to work today, as she was feeling a bit under the weather.",
+    "options": [
+        "feeling nervous",
+        "feeling tired",
+        "feeling ill",
+        "feeling excited"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T20:30:45.662052",
+    "filename": "q_1750002289_360.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 9.444267988204956
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 9.607402801513672
+        }
+    ],
+    "explanation": "The idiom \"under the weather\" means feeling unwell or slightly ill.  Therefore, \"feeling ill\" is the most appropriate synonym.  The other options don't convey the same meaning.\n\nActive Recall Question:\n\nChoose the best word to replace the underlined phrase in the sentence:  He was feeling a bit under the weather, so he decided to stay home from school.\n\na)  excited\nb)  unwell\nc)  happy\nd)  energetic\n\nSolution: b) unwell.  The phrase \"under the weather\" indicates a mild illness.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

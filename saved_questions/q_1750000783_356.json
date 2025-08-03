@@ -1,0 +1,27 @@
+{
+    "question": "When did India first win the first World Cup title in Hockey?",
+    "options": [
+        "1975",
+        "1978",
+        "1971",
+        "1982"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T11:22:19.207174",
+    "filename": "q_1750000783_356.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 9.17751669883728
+        }
+    ],
+    "explanation": "India first won the Men's Hockey World Cup in 1975.  This tournament, held in Kuala Lumpur, Malaysia, marked India's first victory in the newly established World Cup competition.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

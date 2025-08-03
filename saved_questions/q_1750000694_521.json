@@ -1,0 +1,27 @@
+{
+    "question": "The Industrial Policy Resolution, 1948 mainly categorised the large-scale industries into _______ fragments.",
+    "options": [
+        "five",
+        "three",
+        "two",
+        "four"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T11:41:45.935107",
+    "filename": "q_1750000694_521.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 4.461370944976807
+        }
+    ],
+    "explanation": "The Industrial Policy Resolution of 1948 categorized large-scale industries into four fragments:  (1) those that would be the exclusive responsibility of the state; (2) those in which the state would have only a controlling interest; (3) those in which private enterprise would be encouraged in the initial stages; and (4) those that would be left to private enterprise without state interference.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

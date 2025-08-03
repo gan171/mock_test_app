@@ -1,0 +1,27 @@
+{
+    "question": "How does the CPU distinguish between each memory cell?",
+    "options": [
+        "By its byte size",
+        "By its capacity",
+        "By its data item",
+        "By its address"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Computer Architecture",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-28T11:38:05.231178",
+    "filename": "q_1750870221_186.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 4.79942512512207
+        }
+    ],
+    "explanation": "The CPU uses memory addresses to distinguish between individual memory cells.  Each cell has a unique address, like a house number, that the CPU uses to locate and access the data stored within.  The other options are incorrect because the size, capacity, and data held within are not unique identifiers for each memory cell.  Many cells can have the same size, capacity, or even data at different times. Only the address guarantees a unique identification.\n\n\nActive Recall Question:\n\nA computer's main memory is organized into a large number of small units, each having a unique identifier known as its __________.\n\nSolution: address\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-05"
+    }
+}

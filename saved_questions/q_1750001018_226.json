@@ -1,0 +1,27 @@
+{
+    "question": "Which is the oldest biosphere reserve designated under UNESCO's Man and the Biosphere Programme in India?",
+    "options": [
+        "Gulf of Mannar",
+        "Nokrek",
+        "Nilgiri",
+        "Sundarbans"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T11:38:18.423005",
+    "filename": "q_1750001018_226.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 4.939002990722656
+        }
+    ],
+    "explanation": "The Nilgiri Biosphere Reserve is the oldest biosphere reserve in India, designated under UNESCO's Man and the Biosphere Programme.  It predates the other options listed.\n\n\nActive Recall Question:\n\nWhich biosphere reserve in India is known for its unique high-altitude tropical evergreen forests and is also a UNESCO World Heritage Site?\n\nSolution:  The Nilgiri Biosphere Reserve.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

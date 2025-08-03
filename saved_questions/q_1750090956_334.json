@@ -1,0 +1,28 @@
+{
+    "question": "Three of the following letter-clusters are alike in some manner and hence form a group. Which letter-cluster does not belong to that group?\n1. CGB\n2. FYI\n3. RKU\n4. KDN",
+    "options": [
+        "CGB",
+        "FYI",
+        "RKU",
+        "KDN"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-26T23:23:01.838752",
+    "filename": "q_1750090956_334.json",
+    "learning_data": {
+        "streak": 2,
+        "last_reviewed": "2025-06-26",
+        "next_review_date": "2025-07-04",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 26.273895978927612
+        }
+    ],
+    "explanation": "The pattern is that in FYI and RKU and KDN, the letters are in sequence with a gap of 5. F(6) , Y(25), I(9) ; R(18), K(11), U(21);  K(11), D(4), N(14).  Only CGB does not follow this pattern.  Therefore, CGB is the odd one out.\n\n\nActive Recall Question:\n\nWhich word does not fit in the group:  BDF, HJL, NPV,  RTV?\n\nSolution:  The pattern is that letters are sequentially placed with a gap of 2. BDF, HJL, NPV follow this pattern. RTV does not.  Therefore, RTV is the odd one out.\n"
+}

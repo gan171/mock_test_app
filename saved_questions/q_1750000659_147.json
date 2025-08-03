@@ -1,0 +1,27 @@
+{
+    "question": "Who received the Nobel Prize 'for his research in the stereochemistry of organic molecules and reactions' in 1975?",
+    "options": [
+        "Vladimir Prelog",
+        "William N Lipscomb",
+        "Geoffrey Wilkinson",
+        "Paul J Flory"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Nobel Prize",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T11:41:17.368165",
+    "filename": "q_1750000659_147.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 9.793281555175781
+        }
+    ],
+    "explanation": "Vladimir Prelog received the 1975 Nobel Prize in Chemistry for his research on the stereochemistry of organic molecules and reactions.  Stereochemistry is a subfield of chemistry that studies the spatial arrangement of atoms within molecules and how this arrangement affects their chemical and physical properties.  Prelog's work was pivotal in understanding and predicting the behavior of chiral molecules\u2014molecules that exist in two mirror-image forms.\n\n\nActive Recall Question:\n\nIn what year did the Nobel Prize in Chemistry recognize work in the field of  \"electron diffraction studies of gaseous molecules\"?  What scientist was awarded?\n\nSolution:  The Nobel Prize in Chemistry was awarded in 1981 to Kenichi Fukui and Roald Hoffmann  for their theories, developed independently, concerning the course of chemical reactions.  There's no Nobel prize explicitly for electron diffraction studies in a single year.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "question": "According to Census of India 2011, how many districts are there in India?",
+    "options": [
+        "630",
+        "640",
+        "620",
+        "610"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "General Knowledge",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-25T23:20:25.112027",
+    "filename": "q_1750000689_450.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 2.9486870765686035
+        }
+    ],
+    "explanation": "The correct answer is 640.  This is a General Knowledge (GK) question based on the 2011 Census of India.  The Census of India, conducted every 10 years, provides comprehensive data on the country's population, demographics, and other vital statistics.  One of the pieces of information it collects is the number of administrative districts within each state and union territory.  According to the 2011 Census, India had 640 districts.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-29",
+        "last_reviewed": "2025-06-25"
+    }
+}

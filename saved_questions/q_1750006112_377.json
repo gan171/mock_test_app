@@ -1,0 +1,13 @@
+{
+    "question": "Find the number of common tangents, if r\u2081 + r\u2082 = C\u2081C\u2082. (With usual notations, r\u2081 & r\u2082 and C\u2081 & C\u2082 are the radii and centres of the two circles.)",
+    "options": [
+        "1",
+        "0",
+        "3",
+        "4"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Geometry",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-15T22:18:32.442826"
+}

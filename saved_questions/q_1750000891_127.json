@@ -1,0 +1,26 @@
+{
+    "question": "According to the Census 2011 of India, which metropolitan has the second highest population?",
+    "options": [
+        "Kolkata",
+        "Chennai",
+        "Mumbai",
+        "Delhi"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-22T01:19:37.289641",
+    "filename": "q_1750000891_127.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 5.953435182571411
+        }
+    ],
+    "explanation": "The question pertains to general knowledge, specifically the population data from India's 2011 Census.  Delhi had the second highest population among the given options according to that census.  Mumbai had the highest.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

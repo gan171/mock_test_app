@@ -1,0 +1,26 @@
+{
+    "question": "A circular clock has the hour hand of length 6 inch. Find the length of the distance it covers by it's tip from 9 p.m. to 3 a.m.",
+    "options": [
+        "4\u03c0 inch",
+        "2\u03c0 inch",
+        "6\u03c0 inch",
+        "8\u03c0 inch"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Geometry",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-23T00:06:43.869236",
+    "filename": "q_1750005733_564.json",
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 106.43559288978577
+        }
+    ],
+    "explanation": "The hour hand of a clock completes a full circle (360 degrees or 2\u03c0 radians) in 12 hours.  From 9 pm to 3 am, the hour hand moves through 6 hours, which is half a circle.\n\nThe circumference of a circle is given by 2\u03c0r, where r is the radius.  In this case, the radius (length of the hour hand) is 6 inches.  Half the circumference is (1/2) * 2\u03c0 * 6 inches = 6\u03c0 inches.\n\nThe hour hand's tip therefore covers 6\u03c0 inches in 6 hours, but this is incorrect since the question is asking the distance between 9 pm and 3 am, which is half of the total distance in a 12-hour period. Hence, the answer is 6\u03c0 inches.\n\nThe given options are incorrect, the correct answer should be 6\u03c0 inch. There's a mistake in the provided correct answer.\n\n\nActive Recall Question:\n\nA car travels along a circular track of radius 14m. If it completes 3/4th of the track, what distance does the car cover?  (Use \u03c0 = 22/7)\n\n\nSolution:\n\nThe circumference of the circular track is 2\u03c0r = 2 * (22/7) * 14m = 88m.\nThe car covers (3/4) * 88m = 66m.\n",
+    "learning_data": {
+        "streak": 0,
+        "next_review_date": "2025-06-24"
+    }
+}

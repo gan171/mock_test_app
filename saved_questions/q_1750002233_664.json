@@ -1,0 +1,38 @@
+{
+    "question": "My neighbour said to me, \u201cHello! How are you?\u201d",
+    "options": [
+        "My neighbour said hello and asked how were I.",
+        "My neighbour said hello and asked how are you.",
+        "My neighbour said hello and asked how I was.",
+        "My neighbour said hello and asked how was I."
+    ],
+    "topic": "English",
+    "sub_topic": "Grammar",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T19:39:39.127494",
+    "filename": "q_1750002233_664.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 3,
+        "next_review_date": "2025-06-29",
+        "streak": 0,
+        "last_reviewed": "2025-06-28"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 8.928144454956055
+        },
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 8.248422384262085
+        }
+    ],
+    "explanation": "Could not generate explanation: AI Model not available."
+}

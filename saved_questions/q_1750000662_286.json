@@ -1,0 +1,31 @@
+{
+    "question": "PC Mahalanobis is remembered as a major contributor of India's developmental path because he _____.\n(A) set up Indian Institutes of Management located in different parts of India\n(B) formulated the Second Five-Year Plan\n(C) was the first Minister of Statistics and Programme Implementation",
+    "options": [
+        "Only (A) and (C) are true",
+        "Only (B) is true",
+        "Only (A) and (B) are true",
+        "Only (A) is true"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-25T23:20:20.121371",
+    "filename": "q_1750000662_286.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 24.934956789016724
+        }
+    ],
+    "explanation": "The question asks about P.C. Mahalanobis's contribution to India's development.  While he held important positions (making options A and C partially true), his most significant contribution was his involvement in formulating the Second Five-Year Plan (option B). This plan, heavily influenced by his ideas, emphasized industrialization and the development of a planned economy in India.  Therefore, only statement B accurately reflects his major contribution.  Options A and C are incorrect because, although he held those positions, they weren't his primary contribution to India's developmental trajectory as the Second Five-Year plan was.\n\n\n**Active Recall Question (SSC CGL Style):**\n\n**Question:**  Which renowned Indian statistician played a crucial role in shaping India's Second Five-Year Plan, focusing on industrial growth?\n\n**Answer:**  P.C. Mahalanobis\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-29",
+        "last_reviewed": "2025-06-25"
+    }
+}

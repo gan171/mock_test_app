@@ -1,0 +1,27 @@
+{
+    "question": "In which year did Johannes Nicolaus Bronsted and Thomas Martin Lowry propose the fundamental concept of acids and bases?",
+    "options": [
+        "1925",
+        "1921",
+        "1923",
+        "1928"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T11:35:50.667006",
+    "filename": "q_1750000636_579.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 8.710553884506226
+        }
+    ],
+    "explanation": "The correct answer is 1923.  In that year, Johannes Nicolaus Br\u00f8nsted and Thomas Martin Lowry independently proposed the Br\u00f8nsted-Lowry theory of acids and bases, defining acids as proton donors and bases as proton acceptors. This theory expanded upon previous definitions, providing a more comprehensive understanding of acid-base reactions.\n\n\nActive Recall Question:\n\nThe Arrhenius theory of acids and bases was proposed in which year?\n\nSolution: 1884\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "question": "Which two signs and two numbers should be interchanged in the following equation to make it correct?\n60 \u00d7 3 + 660 \u00f7 6 \u2212 20 = 290",
+    "options": [
+        "6 and 660, \u00d7 and \u00f7",
+        "20 and 6, + and \u2212",
+        "20 and 60, + and \u00d7",
+        "20 and 660, + and \u00f7"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-16T21:57:02.291906"
+}

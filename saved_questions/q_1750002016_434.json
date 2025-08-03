@@ -1,0 +1,37 @@
+{
+    "question": "Identify the segment in the sentence that contains a grammatical error.\nNot only the famous monument was destroyed by the ruler but also city after city were raided by him.",
+    "options": [
+        "but also city after city were",
+        "Not only the famous monument was",
+        "raided by him.",
+        "destroyed by the ruler"
+    ],
+    "topic": "English",
+    "sub_topic": "Grammar",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T23:31:37.121190",
+    "filename": "q_1750002016_434.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 1,
+        "next_review_date": "2025-07-10",
+        "streak": 3,
+        "last_reviewed": "2025-06-28"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-20",
+            "correct": true
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 8.038297414779663
+        }
+    ],
+    "explanation": "The correct answer is indeed \"but also city after city were\".  This segment contains a grammatical error related to **subject-verb agreement** and the use of correlative conjunctions (\"not only... but also\").\n\n**Explanation:**\n\nThe phrase \"not only... but also\" connects two parallel clauses.  The grammatical structure requires that the verb in each clause agrees in number with its subject.\n\nLet's break down the sentence:\n\n* **\"Not only the famous monument was destroyed by the ruler\"**: This part is grammatically incorrect because it is a singular subject (\"monument\") with a singular verb (\"was\"). However, this singular structure is corrected by the correlative conjunction.\n\n* **\"but also city after city were raided by him.\"**: This is the incorrect part.  While \"city after city\" implies plurality, the verb \"were\" is incorrectly used. The subject is \"city,\" which should take a singular verb since each city is sequentially mentioned.  The phrase essentially means \"one city after another was raided\".\n\n**The corrected sentence would be:**\n\n\"Not only was the famous monument destroyed by the ruler but also city after city was raided by him.\"  Or, for a slightly more natural flow: \"The ruler not only destroyed the famous monument but also raided city after city.\"\n\n\n**Active Recall Questions (SSC CGL level):**\n\n1.  Correct the following sentence: \"Not only the students were late, but also the teacher was absent.\"  (This tests understanding of subject-verb agreement with correlative conjunctions).\n\n2.  Which of the following sentences uses the correct subject-verb agreement with a collective noun acting as a singular unit?\n    a) The team were celebrating their victory.\n    b) The team was celebrating their victory.\n    c) The teams were celebrating their victories.\n    d) The teams was celebrating their victories. (This tests understanding of subject-verb agreement with collective nouns).\n\n3.  Identify the error in the following sentence and rewrite it correctly: \"Not only he completed the project on time but also received an award for it.\" (Tests understanding of correlative conjunctions and pronoun usage).\n"
+}

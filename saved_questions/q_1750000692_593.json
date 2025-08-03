@@ -1,0 +1,31 @@
+{
+    "question": "When was the Bharat Nirman Programme launched by the Government of India?",
+    "options": [
+        "2014",
+        "2000",
+        "2005",
+        "2010"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Polity",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-22T00:26:12.331444",
+    "filename": "q_1750000692_593.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": null
+        }
+    ],
+    "explanation": "The Bharat Nirman Programme was launched by the Government of India in **2005**.  This rural infrastructure development programme aimed to provide basic amenities like rural roads, irrigation, housing, and drinking water to rural areas across the country.  It was a significant initiative under the United Progressive Alliance (UPA) government.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    }
+}

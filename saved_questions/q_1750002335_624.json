@@ -1,0 +1,33 @@
+{
+    "question": "Select the option that expresses the given sentence in indirect speech.\nNelson said, \"I was playing cricket.\"",
+    "options": [
+        "Nelson said that he was playing cricket.",
+        "Nelson said that he had been playing cricket.",
+        "Nelson said I was playing cricket.",
+        "Nelson said that I was playing cricket."
+    ],
+    "topic": "English",
+    "sub_topic": "Indirect Speech",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-24T10:14:33.397321",
+    "filename": "q_1750002335_624.json",
+    "learning_data": {
+        "streak": 1,
+        "last_reviewed": "2025-06-16",
+        "next_review_date": "2025-07-01",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 5.708966255187988
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 10.92366099357605
+        }
+    ],
+    "explanation": "The correct answer should be 'Nelson said that he was playing cricket.', not 'Nelson said that he had been playing cricket.'\n\nWhen converting direct speech to indirect speech, the tense of the verb usually changes.  Since the original sentence \"I was playing cricket\" is in the past continuous tense, it shifts to the past perfect continuous in indirect speech only if there is a clear indication of a prior action completed before another action in the past.  There's no such context here. A simple past tense shift is sufficient, changing \"I\" to \"he\" to maintain subject-verb agreement. Therefore, option 1 accurately reflects the indirect speech.  The use of past perfect continuous (\"had been playing\") implies a duration of action completed before another past action, which isn't present in the original sentence.\n\nActive Recall Question:\n\nConvert the following sentence into indirect speech:  The teacher announced, \"The examination will commence tomorrow\".\n\nSolution: The teacher announced that the examination would commence the next day.\n"
+}

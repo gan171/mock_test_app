@@ -1,0 +1,42 @@
+{
+    "question": "Which of the following types of crops are sown at the beginning of the monsoon season?",
+    "options": [
+        "Zaid crops",
+        "Rabi crops",
+        "Kharif crops",
+        "Vital crops"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Agriculture",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T11:31:08.077961",
+    "filename": "q_1750000869_382.json",
+    "learning_data": {
+        "streak": 2,
+        "last_reviewed": "2025-06-27",
+        "next_review_date": "2025-07-05",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 10.02371597290039
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 6.252270936965942
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 3.3171310424804688
+        }
+    ],
+    "explanation": "Kharif crops are sown at the beginning of the monsoon season (June-July) and harvested at the end of the monsoon season (September-October).  They depend heavily on monsoon rains for their growth.  Examples include rice, maize, soybean, and cotton.  In contrast, Rabi crops are sown in winter and harvested in spring, while Zaid crops are short-duration crops grown between Rabi and Kharif seasons.  \"Vital crops\" isn't a standard agricultural term.\n"
+}

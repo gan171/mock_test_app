@@ -1,0 +1,15 @@
+{
+    "question": "The value of \\(\\frac{428 \\times 428 \\times 428 - 348 \\times 348 \\times 348}{428 \\times 428 - 428 \\times 348 + 348 \\times 348}\\)",
+    "options": [
+        "776",
+        "62080",
+        "80",
+        "40"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Algebra",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-23T00:30:24.875595",
+    "filename": "q_1750005557_434.json",
+    "explanation": "This is a math problem that uses the difference of cubes factorization.  The numerator is in the form a\u00b3 - b\u00b3, where a = 428 and b = 348.  The denominator is in the form a\u00b2 - ab + b\u00b2.\n\nThe difference of cubes factorization states: a\u00b3 - b\u00b3 = (a - b)(a\u00b2 + ab + b\u00b2)\n\nNotice that the denominator is a\u00b2 - ab + b\u00b2.  Therefore, we can rewrite the expression as:\n\n[(a - b)(a\u00b2 + ab + b\u00b2)] / (a\u00b2 - ab + b\u00b2)\n\nThe (a\u00b2 + ab + b\u00b2) terms cancel out, leaving:\n\na - b = 428 - 348 = 80\n\nTherefore, the correct answer is 80.\n\n\nActive Recall Question:\n\nA number is increased by 20% and then decreased by 20%.  What is the net percentage change?\n\nSolution: Let the number be 100.  Increasing by 20% gives 120. Decreasing 120 by 20% gives 120 * 0.8 = 96.  The net change is 100 - 96 = 4, which represents a 4% decrease.\n"
+}

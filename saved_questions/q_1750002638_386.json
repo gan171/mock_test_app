@@ -1,0 +1,36 @@
+{
+    "question": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nWe have perhaps never seen an ablest series of advocates than these ten standing in a row.",
+    "options": [
+        "abler",
+        "the ablest",
+        "most ablest",
+        "more able"
+    ],
+    "topic": "English",
+    "sub_topic": "Grammar",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T19:40:49.793457",
+    "filename": "q_1750002638_386.json",
+    "learning_data": {
+        "streak": 3,
+        "last_reviewed": "2025-06-28",
+        "next_review_date": "2025-07-10",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-20",
+            "correct": true
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 12.873555183410645
+        }
+    ],
+    "explanation": "Could not generate explanation: AI Model not available."
+}

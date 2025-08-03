@@ -1,0 +1,13 @@
+{
+    "question": "Which of the following triplets follows the same pattern as (56, 6, 34) and (102, 27, 78)?\nThe logic followed here is:\n6\n\u00d72\n56 + 12 = 68 \u00f7 2 = 34\n27\n\u00d72\n102 + 54 = 156 \u00f7 2 = 78\nApply the logic on each options,",
+    "options": [
+        "(79, 51, 103)",
+        "(76, 34, 72)",
+        "(63, 23, 55)",
+        "(52, 22, 38)"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-16T21:56:34.272485"
+}

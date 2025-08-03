@@ -1,0 +1,37 @@
+{
+    "question": "In the following question, the sentence given with blank to be filled in with an appropriate word. Select the correct alternative out of the four and indicate it by selecting the appropriate option.\nAfter missing four days of school due to a ____ of flu, Babita struggled to make up for her missing work.",
+    "options": [
+        "Bout",
+        "About",
+        "Array",
+        "Amount"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-29T00:27:41.381105",
+    "filename": "q_1750001950_563.json",
+    "learning_data": {
+        "streak": 1,
+        "last_reviewed": "2025-06-29",
+        "next_review_date": "2025-07-02",
+        "status": "learning"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-20",
+            "correct": true
+        },
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 4.427688837051392
+        },
+        {
+            "date": "2025-06-29",
+            "correct": true,
+            "time_taken": 8.414942741394043
+        }
+    ],
+    "explanation": "The correct answer is \"bout\" because it means a short period of illness.  \"A bout of flu\" is a common idiom. The other options don't fit the context.  \"About\" is a preposition, \"array\" means an ordered series, and \"amount\" refers to quantity.\n\nActive Recall Question:\n\nFill in the blank with the most appropriate word:  The boxer was knocked out in the third ____ of the fight.\n\nOptions:  a) bout b) about c) array d) amount\n\nSolution: a) bout.  \"Bout\" here, like in the original question, refers to a short period of intense activity.\n"
+}

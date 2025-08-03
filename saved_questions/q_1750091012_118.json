@@ -1,0 +1,13 @@
+{
+    "question": "By interchanging the given two signs and numbers \u00d7 and \u00f7, 2 and 6 which of the following equation will be not correct?\nI. 7 - 4 \u00d7 3 \u00f7 6 + 2 = 8\nII. 6 - 8 \u00d7 2 + 9 \u00f7 3 = 5",
+    "options": [
+        "Only II",
+        "Neither I nor II",
+        "Only I",
+        "Both I and II"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-16T21:53:32.195296"
+}

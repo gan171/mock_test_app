@@ -1,0 +1,27 @@
+{
+    "question": "Identify the ODD one out.",
+    "options": [
+        "Modern agricultural technology",
+        "White revolution",
+        "Green revolution",
+        "Seed-fertiliser-water technology"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:42:12.978404",
+    "filename": "q_1750000534_924.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 7.494166374206543
+        }
+    ],
+    "explanation": "The other three options relate to advancements in food production specifically focusing on crops (green revolution) and the technology used (seed-fertiliser-water technology).  The \"white revolution\" refers to the increase in milk production, making it the odd one out.\n\n\nActive Recall Question:\n\nWhich revolution is associated with increased fish production?\n\nSolution: Blue Revolution\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

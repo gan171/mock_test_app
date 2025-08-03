@@ -1,0 +1,32 @@
+{
+    "question": "How many censuses had been completed in India as of year 2011?",
+    "options": [
+        "12",
+        "15",
+        "16",
+        "7"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": null,
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T11:33:18.347616",
+    "filename": "q_1750000722_168.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 9.223112344741821
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 2.767899990081787
+        }
+    ],
+    "explanation": "The first census in India was conducted in 1872.  However,  it wasn't until 1881 that a comprehensive and more reliable census was undertaken. Since then, censuses have been conducted regularly, almost every ten years. By 2011, fifteen censuses had been completed in India, starting from 1881.  Therefore, the correct answer is 15.\n\n\nActive Recall Question:\n\nIn which year was the first decennial census of India conducted?\n\nSolution: 1881\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-07-04"
+    }
+}

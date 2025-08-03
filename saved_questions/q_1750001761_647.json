@@ -1,0 +1,29 @@
+{
+    "question": "In the following question, out of the four alternatives, select the alternative which is the best substitute of the words/sentence. Protection of or authority over someone",
+    "options": [
+        "Autonomous",
+        "Tutelage",
+        "Nonaligned",
+        "Unaided"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T20:27:38.033124",
+    "filename": "q_1750001761_647.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 12,
+        "next_review_date": "2025-07-04",
+        "last_reviewed": "2025-06-27",
+        "streak": 1
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 7.438421010971069
+        }
+    ],
+    "explanation": "The word \"tutelage\" means the protection or guardianship of someone, especially a child.  It implies guidance and instruction, fitting the description \"protection of or authority over someone\".  The other options are not suitable. Autonomous means self-governing, nonaligned means not belonging to any particular side, and unaided means without help.\n\nActive Recall Question:\n\nChoose the word that best replaces \"supervision\":\n\na) autonomy\nb) oversight\nc) independence\nd) freedom\n\n\nSolution: b) oversight\n"
+}

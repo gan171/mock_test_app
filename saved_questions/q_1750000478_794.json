@@ -1,0 +1,26 @@
+{
+    "question": "The National Highway Authority of India (NHAI) was operationalised in which year?",
+    "options": [
+        "2005",
+        "2000",
+        "1993",
+        "1995"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "General Knowledge",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-22T01:11:20.259161",
+    "filename": "q_1750000478_794.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 7.390861749649048
+        }
+    ],
+    "explanation": "The National Highways Authority of India (NHAI) was operationalised in 1995.  This is a general knowledge question about Indian infrastructure.\nActive Recall Question:  Which government body is responsible for the development and maintenance of national highways in India?\nSolution: The National Highways Authority of India (NHAI).\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

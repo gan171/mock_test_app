@@ -1,0 +1,13 @@
+{
+    "question": "If tan\u00b2\u03b8 = 1 - a\u00b2, then the value of sec \u03b8 + tan\u00b3 \u03b8 cosec \u03b8 is:",
+    "options": [
+        "(2 - a)<sup>3/2</sup>",
+        "(a\u00b2 - 1)<sup>3/2</sup>",
+        "(2 - a\u00b2)<sup>3/2</sup>",
+        "a<sup>3/2</sup>"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-15T22:08:24.849956"
+}

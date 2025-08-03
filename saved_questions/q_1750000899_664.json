@@ -1,0 +1,31 @@
+{
+    "question": "Which of the following is an example of system software?",
+    "options": [
+        "Adobe Photoshop",
+        "Windows operating system",
+        "Google Chrome",
+        "Microsoft Word"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Computer Software",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-26T22:36:12.771697",
+    "filename": "q_1750000899_664.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 6.139368295669556
+        }
+    ],
+    "explanation": "The correct answer is \"Windows operating system\" because system software is a type of computer software designed to operate and control computer hardware and to provide a platform for running application software.  The Windows operating system manages all the hardware and software resources of a computer.  In contrast, Adobe Photoshop, Google Chrome, and Microsoft Word are all *application* software\u2014programs designed to perform specific tasks for users.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30",
+        "last_reviewed": "2025-06-26"
+    }
+}

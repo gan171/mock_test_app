@@ -1,0 +1,26 @@
+{
+    "question": "India is home to the second oldest cricket club in the world. Where is it situated?",
+    "options": [
+        "Mumbai",
+        "Kolkata",
+        "Hyderabad",
+        "Chennai"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Geography",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-22T01:01:49.364370",
+    "filename": "q_1750000874_514.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 5.043821811676025
+        }
+    ],
+    "explanation": "The correct answer is Kolkata.  The second oldest cricket club in the world is the Calcutta Cricket Club, established in 1792.  Therefore, the city where it's situated is Kolkata.\n\n\nActive Recall Question:\n\nWhich city houses the oldest cricket club in England?  \n\nSolution:  London (Marylebone Cricket Club - MCC)\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

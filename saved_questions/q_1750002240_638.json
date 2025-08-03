@@ -1,0 +1,27 @@
+{
+    "question": "She enquired if all those potatoes were to be peeled for dinner.",
+    "options": [
+        "She said, \u201cShould I peel all these potatoes for dinner?\u201d",
+        "She said, \u201cAll those potatoes were to be peeled for dinner?\u201d",
+        "She said, \u201cAre all these potatoes to be peeled for dinner?\u201d",
+        "She said, \u201cAre all those potatoes peeling for dinner?\u201d"
+    ],
+    "topic": "English",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T20:36:00.598809",
+    "filename": "q_1750002240_638.json",
+    "explanation": "The original sentence is an indirect question.  To convert it to direct speech, we need to maintain the original meaning and tense. Option 1 accurately reflects this. The indirect question \"She enquired if...\" becomes the direct question \"Should I...?\"  The other options change the meaning or the tense incorrectly.\n\nActive Recall Question:\n\nChange the following indirect speech into direct speech: He asked me whether I had completed my assignment.\n\nSolution: He asked me, \"Have you completed your assignment?\"\n",
+    "performance_history": [
+        {
+            "date": "2025-06-27",
+            "correct": false,
+            "time_taken": 10.57959794998169
+        }
+    ],
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 0,
+        "next_review_date": "2025-06-28"
+    }
+}

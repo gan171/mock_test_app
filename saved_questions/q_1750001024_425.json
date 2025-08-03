@@ -1,0 +1,37 @@
+{
+    "question": "Which Gupta ruler issued the famous gold coins depicting a tiger-slayer?",
+    "options": [
+        "Chandragupta I",
+        "Samudragupta",
+        "Chandragupta II",
+        "Kumaragupta I"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:08:06.873601",
+    "filename": "q_1750001024_425.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 4.567514181137085
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 4.04630970954895
+        }
+    ],
+    "explanation": "Samudragupta, the second ruler of the Gupta Empire, is known for issuing gold coins depicting a variety of subjects, including a tiger-slayer.  These coins showcase his military prowess and are significant examples of Gupta art and numismatics.  His reign is considered a golden age for the Gupta Empire, marked by significant expansion and cultural flourishing.  While other Gupta rulers also issued coins, the tiger-slayer imagery is strongly associated with Samudragupta's conquests and his depiction as a powerful warrior king.\n",
+    "learning_data": {
+        "streak": 3,
+        "next_review_date": "2025-07-10",
+        "status": "learning",
+        "last_reviewed": "2025-06-28"
+    }
+}

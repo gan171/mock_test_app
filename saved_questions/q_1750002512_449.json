@@ -1,0 +1,32 @@
+{
+    "question": "In the following question, out of the four alternatives, select the word opposite in meaning to the word given.\nTurgid",
+    "options": [
+        "Bloated",
+        "Humble",
+        "Puffy",
+        "Tumescent"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-27T20:27:52.064991",
+    "filename": "q_1750002512_449.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.8169450759887695
+        }
+    ],
+    "explanation": "Could not generate explanation: AI Model not available.",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    },
+    "personal_note": "Bloated"
+}

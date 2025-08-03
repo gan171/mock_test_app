@@ -1,0 +1,13 @@
+{
+    "question": "Identify the sentence that correctly uses the indefinite article.",
+    "options": [
+        "She is a Indian artist married to an European engineer.",
+        "She is an Indian artist married to an European engineer.",
+        "She is an Indian artist married to a European engineer.",
+        "She is a Indian artist married to a European engineer."
+    ],
+    "correct_answer_index": 2,
+    "topic": "English",
+    "sub_topic": "Articles",
+    "timestamp": "2025-06-26T21:43:39.107390"
+}

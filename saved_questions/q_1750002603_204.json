@@ -1,0 +1,13 @@
+{
+    "question": "P: The recent reduction in interest rates in the US and the injection of liquidity have resulted in investors seeking new avenues such as commodity markets, in view of the turbulence in financial markets and the low returns in treasuries.\nQ: The relatively easy liquidity and low interest rates, by themselves, make the holding of inventories attractive and thus induce volatility in commodity markets.\nR: The financialisation of commodity trade and current extraordinary conditions in global financial markets could have influenced the spurt in prices.\nS: The weakening of the US dollar is also advanced as a reason for the recent volatility in commodity markets, including food items.",
+    "options": [
+        "PRQS",
+        "SPQR",
+        "QSPR",
+        "RPQS"
+    ],
+    "topic": "English",
+    "sub_topic": "Paragraph Jumbling",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-15T21:20:03.141313"
+}

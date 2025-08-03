@@ -1,0 +1,31 @@
+{
+    "question": "Ishwari Prasad is associated with which of the following Indian classical dances?",
+    "options": [
+        "Manipuri",
+        "Kathak",
+        "Kathakali",
+        "Bharatanatyam"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Classical Dance",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-22T00:46:11.930501",
+    "filename": "q_1750000631_278.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 3.1326310634613037
+        }
+    ],
+    "explanation": "Ishwari Prasad was a renowned Kathak dancer and exponent of the Lucknow gharana (school) of Kathak.  He significantly contributed to the development and popularization of this style of Indian classical dance.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30",
+        "status": "learning"
+    }
+}

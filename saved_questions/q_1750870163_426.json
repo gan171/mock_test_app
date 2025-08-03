@@ -1,0 +1,27 @@
+{
+    "question": "Which key can be pressed to initiate a slide show in MS PowerPoint?",
+    "options": [
+        "Function key F4",
+        "Function key F2",
+        "Function key F5",
+        "Function key F8"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Computer Applications",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T11:08:31.924340",
+    "filename": "q_1750870163_426.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 4.860245227813721
+        }
+    ],
+    "explanation": "The correct answer is Function key F5.  In MS PowerPoint, pressing F5 starts a slide show from the beginning.  F2 is used for renaming files, F4 repeats the last command, and F8 activates the extended selection mode.\nActive Recall Question:  What function key is used to start a slideshow from the current slide in PowerPoint?  Solution: Shift + F5\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

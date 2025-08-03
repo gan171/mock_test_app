@@ -1,0 +1,27 @@
+{
+    "question": "In Microsoft PowerPoint, what is the shortcut key combination to insert a new slide in a presentation?",
+    "options": [
+        "Ctrl + N",
+        "Ctrl + D",
+        "Ctrl + M",
+        "Ctrl + I"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T11:10:05.757777",
+    "filename": "q_1750000739_908.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 5.4845967292785645
+        }
+    ],
+    "explanation": "The correct answer is Ctrl + M.  This is the shortcut key combination in Microsoft PowerPoint to insert a new slide.  The other options do not perform this function.\nActive Recall Question: What is the keyboard shortcut to create a new presentation in PowerPoint?\nSolution: Ctrl + N\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "question": "Which Pala ruler temporarily occupied Kanauj?",
+    "options": [
+        "Dharmapala",
+        "Gopala",
+        "Devapala",
+        "Harapala"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-26T22:43:14.100588",
+    "filename": "q_1750000699_123.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 7.587539196014404
+        },
+        {
+            "date": "2025-06-25",
+            "correct": false,
+            "time_taken": 6.150573253631592
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 6.312463760375977
+        }
+    ],
+    "explanation": "Dharmapala, a Pala dynasty ruler, temporarily occupied Kanauj in the 8th-9th century CE.  This was a significant event in the political landscape of ancient India, showcasing the Pala dynasty's expansion beyond Bengal.  The other options represent other Pala rulers, but historical records point to Dharmapala as the one who held Kanauj for a period.\n\n\nActive Recall Question:\n\nWhich Mughal emperor's reign saw the construction of the Jama Masjid in Delhi?\n\nSolution: Shah Jahan\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-29",
+        "last_reviewed": "2025-06-26"
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "question": "In the following question, out of the four alternatives, select the word similar in meaning to the word given.\nBelligerent",
+    "options": [
+        "Antagonistic",
+        "Co-operative",
+        "Dandy",
+        "Delightful"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-27T20:30:51.389731",
+    "filename": "q_1750002341_241.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 3,
+        "next_review_date": "2025-07-05",
+        "streak": 2,
+        "last_reviewed": "2025-06-27"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-20",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.116692066192627
+        }
+    ],
+    "explanation": "The word \"belligerent\" means inclined or eager to fight; hostile or aggressive.  Therefore, \"antagonistic,\" which means showing or feeling active opposition or hostility, is the closest synonym. The other options are incorrect: cooperative means working together, dandy means a stylish man, and delightful means pleasing.\n\nActive Recall Question:\n\nFind the synonym of \"amicable\" from the following options:  ['Hostile', 'Friendly', 'Aggressive', 'Bellicose']\n\nSolution: The correct answer is 'Friendly'.  Amicable means friendly and peaceful.\n"
+}

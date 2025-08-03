@@ -1,0 +1,27 @@
+{
+    "question": "Select the incorrectly spelt word.",
+    "options": [
+        "Preceed",
+        "Proceed",
+        "Recede",
+        "Succeed"
+    ],
+    "topic": "English",
+    "sub_topic": "Spelling",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-26T22:51:04.555097",
+    "filename": "q_1750002078_786.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 7.110926151275635
+        }
+    ],
+    "explanation": "The incorrectly spelt word is 'Preceed'.  The correct spelling is 'Proceed'.  The other options, 'Proceed', 'Recede', and 'Succeed', are all correctly spelt.\n\nActive Recall Question:\n\nChoose the correctly spelt word from the options given below:\na)  Sufficent\nb)  Sufficient\nc)  Suficient\nd)  Suffecient\n\nSolution: b) Sufficient\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

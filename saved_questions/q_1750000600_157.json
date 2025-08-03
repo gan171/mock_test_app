@@ -1,0 +1,27 @@
+{
+    "question": "In MS Word, which option allows you to align text in a way that it appears vertically at the bottom of a cell or text box?",
+    "options": [
+        "Center Alignment",
+        "Bottom Alignment",
+        "Justify Alignment",
+        "Distributed Alignment"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-26T22:36:01.934749",
+    "filename": "q_1750000600_157.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 24.38521933555603
+        }
+    ],
+    "explanation": "The correct answer is Bottom Alignment.  In MS Word, the Bottom Alignment option aligns text vertically to the bottom of a cell or textbox.  The other options control horizontal alignment.\nActive Recall Question:  A paragraph in a Word document needs to be aligned so that its text is evenly distributed between the left and right margins. Which alignment option should be used?\n\nSolution: Justify Alignment\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-07-03"
+    }
+}

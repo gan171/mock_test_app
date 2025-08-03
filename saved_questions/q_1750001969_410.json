@@ -1,0 +1,49 @@
+{
+    "question": "REVERE",
+    "options": [
+        "Respect",
+        "Condemn",
+        "Enjoy",
+        "Repeat"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-26T22:48:41.117791",
+    "filename": "q_1750001969_410.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 7,
+        "next_review_date": "2025-07-04",
+        "streak": 2,
+        "last_reviewed": "2025-06-26"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 7.340514183044434
+        },
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 8.542317628860474
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 10.557504177093506
+        },
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 8.106012105941772
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 6.112900257110596
+        }
+    ],
+    "explanation": "Could not generate explanation: AI Model not available."
+}

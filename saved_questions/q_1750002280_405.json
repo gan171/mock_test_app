@@ -1,0 +1,32 @@
+{
+    "question": "Select the most appropriate synonym of the underlined word in the given sentence.\nJames is just an old <u>eccentric</u>",
+    "options": [
+        "Ordinary",
+        "Humble",
+        "Follower",
+        "Cranky"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-27T20:43:32.161167",
+    "filename": "q_1750002280_405.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 22.20286464691162
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 12.120622634887695
+        }
+    ],
+    "explanation": "The word \"eccentric\" means unconventional and slightly strange.  While \"cranky\" might seem close, it implies irritability, which isn't necessarily implied by \"eccentric\". \"Ordinary\" is the best synonym because an eccentric person is, by definition, not ordinary.  The sentence implies James is unusual but not necessarily negative.\n\nActive recall question:\n\nChoose the most appropriate synonym for the underlined word:  The artist was known for his <u>unconventional</u> style.\n\nOptions: A) Traditional B) Orthodox C) Nonconformist D) Popular\n\nSolution: C) Nonconformist.  \"Unconventional\" means not following traditional methods or styles, mirroring the definition of \"nonconformist\".\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-30",
+        "last_reviewed": "2025-06-27"
+    }
+}

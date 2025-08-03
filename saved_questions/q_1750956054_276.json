@@ -1,0 +1,13 @@
+{
+    "question": "Select the option that is related to the first number (after solving) in the same way as the fourth number is related to the third number and the sixth number is related to the fifth number.\n\n58 : ? :: 67 : 210 :: 23 : 166",
+    "options": [
+        "?=(94+102)",
+        "?=(100 +16)",
+        "?=(140+61)",
+        "?=(200 +13)"
+    ],
+    "correct_answer_index": null,
+    "topic": "Reasoning",
+    "sub_topic": "Analogies and Relationships",
+    "timestamp": "2025-06-26T22:10:54.173941"
+}

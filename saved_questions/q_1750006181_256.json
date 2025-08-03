@@ -1,0 +1,13 @@
+{
+    "question": "Simplify the following. 25\u00b3 - 75\u00b3 + 50\u00b3",
+    "options": [
+        "-281250",
+        "281350",
+        "271250",
+        "-281450"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Algebra",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-15T22:19:41.679141"
+}

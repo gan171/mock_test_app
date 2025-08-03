@@ -1,0 +1,31 @@
+{
+    "question": "Which language is known as 'Italian of the East'?",
+    "options": [
+        "Kannada",
+        "Malayalam",
+        "Telugu",
+        "Marathi"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "General Knowledge",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-24T10:33:22.259542",
+    "filename": "q_1750000593_971.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 7.261981725692749
+        },
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 9.718919038772583
+        }
+    ],
+    "explanation": "Telugu is called the \"Italian of the East\" due to its highly melodious and expressive nature, similar to the Italian language.  There's no specific historical reason or linguistic connection, but the comparison is based on perceived similarities in sound and rhythm.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-01"
+    }
+}

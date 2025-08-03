@@ -1,0 +1,31 @@
+{
+    "question": "In the following question, some part of the sentence may have errors. Find out which part of the sentence has an error and select the appropriate option. If a sentence is free from error, select 'No Error'.\nThe Captain along with (1)/his team has been (2)/invited to the function. (3)/No Error (4)",
+    "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+    ],
+    "topic": "English",
+    "sub_topic": "Error Correction",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-27T20:28:49.277792",
+    "filename": "q_1750001887_336.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 17.291247367858887
+        }
+    ],
+    "explanation": "The correct answer is 4 (No Error).\n\nThe subject of the sentence is \"The Captain,\" which is singular.  Although \"along with his team\" adds more people, the verb still agrees with the main subject.  The verb \"has been invited\" correctly uses the singular form to agree with the singular subject \"The Captain\".  Therefore, there is no grammatical error in the sentence.\n\n\nActive Recall Question:\n\nIn the sentence \"Neither the students nor their teacher were present\", find the error and correct it.\n\nSolution: The error is in the verb.  \"Neither...nor\" takes a singular verb when the subject closest to it is singular. The corrected sentence is: \"Neither the students nor their teacher was present\".\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-05",
+        "last_reviewed": "2025-06-27"
+    }
+}

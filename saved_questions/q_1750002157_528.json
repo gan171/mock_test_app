@@ -1,0 +1,27 @@
+{
+    "question": "In the following question, four words are given out of which one word is incorrectly spelt. Find the incorrectly spelt word.",
+    "options": [
+        "Stupefaction",
+        "Preferential",
+        "Surveillence",
+        "Detrimental"
+    ],
+    "topic": "English",
+    "sub_topic": "Spelling",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-26T22:51:35.047647",
+    "filename": "q_1750002157_528.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 16.669529676437378
+        }
+    ],
+    "explanation": "The incorrectly spelt word is 'Surveillence'. The correct spelling is 'Surveillance'.  The error lies in the misspelling of the second 'l'.\n\nActive Recall Question:\n\nChoose the correctly spelt word:\n\na)  Accomodate\nb)  Accommodation\nc)  Acomodate\nd)  Acommodation\n\n\nSolution: b) Accommodation\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

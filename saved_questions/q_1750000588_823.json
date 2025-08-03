@@ -1,0 +1,27 @@
+{
+    "question": "Which committee recommended the formation of a new category of NBFC i.e., Non-Banking Financial Company-Micro Finance Institution?",
+    "options": [
+        "Shah Committee",
+        "Malegam Committee",
+        "Kamath Committee",
+        "Hussain Committee"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-26T22:40:48.001669",
+    "filename": "q_1750000588_823.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 19.697513818740845
+        }
+    ],
+    "explanation": "The Malegam Committee,  officially known as the Committee on Financial Sector Reforms, recommended the creation of a new category of Non-Banking Financial Company (NBFC) specifically designated as Non-Banking Financial Company \u2013 Micro Finance Institution (NBFC-MFI).  This recommendation aimed to better regulate and supervise microfinance institutions within the Indian financial system.\n\n\nActive Recall Question:\n\nWhich committee reviewed the working of the commercial banks and recommended measures for strengthening their financial health and stability in India ?\n\nSolution:  The Narasimham Committee (1991 and 1998) reviewed the working of commercial banks and recommended measures for their strengthening.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

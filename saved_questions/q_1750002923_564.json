@@ -1,0 +1,30 @@
+{
+    "question": "In the following question, out of the four alternatives, select the word opposite in meaning to the word given.\nVeneration",
+    "options": [
+        "Adoration",
+        "Contempt",
+        "Reverence",
+        "Admiration"
+    ],
+    "topic": "English",
+    "sub_topic": "Antonyms",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-22T00:43:52.627304",
+    "filename": "q_1750002923_564.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 4.93673849105835
+        }
+    ],
+    "explanation": "The question asks for the antonym of \"veneration.\"  Veneration means deep respect and reverence for someone or something.  The opposite of this is contempt, which is a feeling of disrespect and scorn.\n\nAdoration, reverence, and admiration are all synonyms of veneration, making \"contempt\" the only suitable antonym.\n\nHere's an active recall question related to antonyms, relevant to SSC CGL level:\n\nQuestion: What is the antonym of \"Gregarious\"?\n\nOptions:  a) Sociable  b) Outgoing  c) Solitary  d) Friendly\n\nSolution: The answer is (c) Solitary. Gregarious means fond of company; sociable.  Solitary means being or living alone; not sociable.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-06-30"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "question": "A swimmer swims from a point P against the current for 6 min and then swims back along the current for next 6 min and reaches at a point Q. If the distance between P and Q is 120 m then the speed of the current (in km/h) is:",
+    "options": [
+        "0.4",
+        "0.2",
+        "1",
+        "0.6"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Speed and Distance",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-23T00:24:52.953249",
+    "filename": "q_1750005582_317.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 137.18845963478088
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 5.340033769607544
+        }
+    ],
+    "explanation": "Let the speed of the swimmer in still water be 'x' m/min and the speed of the current be 'y' m/min.\n\nWhen swimming against the current, the effective speed is (x-y) m/min.  In 6 minutes, the distance covered is 6(x-y) meters.\n\nWhen swimming along the current, the effective speed is (x+y) m/min. In 6 minutes, the distance covered is 6(x+y) meters.\n\nThe difference between these distances is the distance between P and Q (120m):\n\n6(x+y) - 6(x-y) = 120\n6x + 6y - 6x + 6y = 120\n12y = 120\ny = 10 m/min\n\nTo convert this to km/h, multiply by 60 (minutes in an hour) and divide by 1000 (meters in a kilometer):\n\ny = (10 * 60) / 1000 = 600/1000 = 0.6 km/h\n\nTherefore, the speed of the current is 0.6 km/h.\n\n\nActive Recall Question:\n\nA boat travels 24 km upstream and 36 km downstream in 6 hours.  In the same time, it travels 36 km upstream and 24 km downstream. What is the speed of the boat in still water?\n\nSolution:\n\nLet the speed of the boat in still water be 'x' km/h and the speed of the stream be 'y' km/h.\n\nEquation 1 (Upstream and Downstream): 24/(x-y) + 36/(x+y) = 6\nEquation 2 (Upstream and Downstream): 36/(x-y) + 24/(x+y) = 6\n\nAdding the two equations and simplifying (solving simultaneously), you get: x = 6 km/h (speed of the boat in still water).\n",
+    "learning_data": {
+        "streak": 0,
+        "next_review_date": "2025-06-24"
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "question": "Select the sentence that has a grammatical error.",
+    "options": [
+        "The manager cuts the discussion to address an urgent matter.",
+        "She always cuts out unhealthy snacks.",
+        "Can you cut through the traffic to get here on time?",
+        "They need to cut down the old tree in the garden."
+    ],
+    "topic": "English",
+    "sub_topic": "Grammar",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-27T20:36:06.822777",
+    "filename": "q_1750002422_473.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 46.090327978134155
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.018419027328491
+        }
+    ],
+    "explanation": "The correct answer is \"The manager cuts the discussion to address an urgent matter\" because it uses the incorrect verb tense.  The sentence describes a habitual action, meaning it happens repeatedly.  The present simple tense (\"cuts\") implies a regular action, but the context suggests a single instance. The correct tense would be the simple past tense: \"The manager cut the discussion...\"  The other sentences correctly use the phrasal verb \"cut\" with its appropriate preposition and tense.\n\nActive Recall Question:\n\nChoose the grammatically correct sentence.\n\na) He is going to home.\nb) He goes to home.\nc) He is going home.\nd) He go to home.\n\nSolution: c) He is going home.  \"Home\" is an adverb, so it does not require a preposition.\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-01",
+        "last_reviewed": "2025-06-27"
+    }
+}

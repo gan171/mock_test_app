@@ -1,0 +1,28 @@
+{
+    "question": "[19.] Break down",
+    "options": [
+        "Produce",
+        "To rescue",
+        "To became free",
+        "To lose self control"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-23T01:03:03.156149",
+    "filename": "q_1750002432_715.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 7,
+        "next_review_date": "2025-06-30",
+        "streak": 1
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 10.319560289382935
+        }
+    ],
+    "explanation": "The idiom \"break down\" means to lose control of one's emotions, typically resulting in crying or showing other signs of distress.  Therefore, \"To become free\" is incorrect; the other options are also not consistent with the common usage of the idiom.\nActive Recall Question:\n\nQuestion:  What is the meaning of the phrasal verb \"break up\"?\n\nAnswer:  \"Break up\" can mean to end a relationship or to separate into pieces.\n"
+}

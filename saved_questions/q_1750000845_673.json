@@ -1,0 +1,32 @@
+{
+    "question": "Which among the following ecological pyramid/s is/are always in the upward direction?",
+    "options": [
+        "Pyramid of numbers",
+        "Pyramid of biomass",
+        "Pyramid of energy",
+        "All of the above"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Ecology",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-29T01:05:01.387071",
+    "filename": "q_1750000845_673.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 14.88271951675415
+        },
+        {
+            "date": "2025-06-29",
+            "correct": false,
+            "time_taken": 5.17391300201416
+        }
+    ],
+    "explanation": "Ecological pyramids represent the relationship between different trophic levels in an ecosystem.  A pyramid of energy always shows an upward direction because energy is lost as heat at each trophic level.  This follows the second law of thermodynamics.  Pyramids of numbers and biomass can be inverted in certain ecosystems, depending on the specific organisms involved. Therefore, only the pyramid of energy is always upright.\n\n\nActive recall question:\n\nA forest ecosystem has many insects feeding on a single large tree. Which type of ecological pyramid would show an inverted shape in this scenario?\n\nSolution: Pyramid of numbers.  Because one large tree supports numerous insects, the base of the pyramid (producers) would be smaller than the next trophic level (primary consumers).\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-29",
+        "streak": 0,
+        "next_review_date": "2025-06-30"
+    }
+}

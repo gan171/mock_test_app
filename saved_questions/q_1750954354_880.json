@@ -1,0 +1,13 @@
+{
+    "question": "Select the CORRECTLY spelt word.",
+    "options": [
+        "Discoteque",
+        "Discotheque",
+        "Discothaque",
+        "Discothequea"
+    ],
+    "correct_answer_index": 1,
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "timestamp": "2025-06-26T21:42:34.798015"
+}

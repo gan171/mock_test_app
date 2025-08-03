@@ -1,0 +1,13 @@
+{
+    "question": "If a : b = c : d, then which of the following ratio is equal to a : c?",
+    "options": [
+        "a : d",
+        "b : c",
+        "a + d : b + c",
+        "a + b : c + d"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Ratio and Proportion",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-15T22:16:49.122896"
+}

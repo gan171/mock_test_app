@@ -1,0 +1,27 @@
+{
+    "question": "Select the most appropriate synonym of the word\ngiven in brackets to fill in the blank.\nHe was offered a (moderate) price for his\nbungalow.",
+    "options": [
+        "reasonable",
+        "respectable",
+        "considerable",
+        "respectable"
+    ],
+    "correct_answer_index": 0,
+    "topic": "English",
+    "sub_topic": "",
+    "timestamp": "2025-06-27T20:39:26.214425",
+    "filename": "q_1751033214_399.json",
+    "performance_history": [
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 6.106916427612305
+        }
+    ],
+    "explanation": "The word \"moderate\" means something that is not extreme; it is within reasonable limits.  Of the given options, \"reasonable\" is the closest synonym.  A moderate price is a reasonable price.  \"Respectable\" refers to something worthy of respect, \"considerable\" means large or important, neither of which directly relates to the price being neither too high nor too low.\n\n\nActive Recall Question:\n\nChoose the word that best fits the blank:  The judge delivered a ______ verdict, considering all the evidence fairly.\n\nOptions:  a)  excessive b)  moderate c)  extreme d)  immoderate\n\nSolution: b) moderate.  A moderate verdict implies a balanced and fair judgment, aligning with the meaning of \"moderate\" as not extreme.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

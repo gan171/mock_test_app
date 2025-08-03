@@ -1,0 +1,32 @@
+{
+    "question": "Keep off",
+    "options": [
+        "To conceal",
+        "To accept eagerly",
+        "To postpone",
+        "To avoid"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-27T20:36:34.106797",
+    "filename": "q_1750001963_103.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 19.72037672996521
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 6.67512845993042
+        }
+    ],
+    "explanation": "The phrase \"keep off\" means to avoid or stay away from something.  The other options don't fit the meaning.\n\nActive Recall Question:\n\nWhich option best replaces \"The meeting has been put off until next week\"?\n\nOptions:\na) The meeting has been concealed until next week.\nb) The meeting has been accepted eagerly next week.\nc) The meeting has been postponed until next week.\nd) The meeting has been avoided until next week.\n\nSolution: c) The meeting has been postponed until next week.  \"Postponed\" is a synonym for \"put off,\"  meaning delayed or rescheduled.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 2,
+        "next_review_date": "2025-07-01"
+    }
+}

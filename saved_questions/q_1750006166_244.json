@@ -1,0 +1,15 @@
+{
+    "question": "A shopkeeper bought certain number of apples for Rs. 3,600. He sold one-fifth of them at a loss of 10%, one-fourth of the remaining apples at a loss of 5%, and two-third of the rest at a profit of 15%. At what price (in Rs.) should he sell the remaining apples to earn a profit of 27% overall?",
+    "options": [
+        "1,548",
+        "1,584",
+        "1,845",
+        "1,864"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Profit and Loss",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-23T00:30:42.931222",
+    "filename": "q_1750006166_244.json",
+    "explanation": "This is a problem involving profit and loss calculations. Let's break it down step-by-step:\n\n1. Find the number of apples:  The question doesn't give the number of apples, but this isn't needed. We can work with fractions of the total cost.\n\n2. First sale: (1/5) of the apples were sold at a 10% loss.  This means he received 90% of the cost of (1/5) of the apples.  Cost of (1/5) apples = (1/5) * 3600 = 720. Selling price = 720 * 0.9 = 648.\n\n3. Remaining apples after first sale: (4/5) of the apples remain.\n\n4. Second sale: (1/4) of the remaining apples were sold at a 5% loss. Remaining apples after first sale = (4/5)*3600 = 2880. Cost of (1/4) of remaining apples = (1/4) * 2880 =720. Selling price = 720 * 0.95 = 684.\n\n5. Remaining apples after second sale: (3/4) of the remaining apples are left = (3/4)*(4/5)*3600=2160\n\n6. Third sale: (2/3) of the rest were sold at a 15% profit. Remaining after second sale = (3/4)*(4/5)*3600 = 2160. Cost of (2/3) of this = (2/3)*2160 = 1440. Selling price = 1440 * 1.15 = 1656\n\n7. Apples remaining for the final sale: (1/3) of the apples after the second sale remain.  This is (1/3) * 2160 = 720.\n\n8. Overall profit: He wants a 27% overall profit.  This means he needs to make a total of 3600 * 1.27 = 4572.\n\n9. Total sales so far: 648 + 684 + 1656 = 2988\n\n10. Required final sale price: He needs to make 4572 - 2988 = 1584 from the remaining apples.\n\nTherefore, the answer is 1584.\n\n\nActive Recall Question:\n\nA man buys oranges at 5 for Rs. 10 and sells them at 6 for Rs. 15. Find his gain percent.\n\nSolution:\nCost price of 1 orange = 10/5 = Rs.2\nSelling price of 1 orange = 15/6 = Rs.2.5\nGain = 2.5 - 2 = Rs.0.5\nGain% = (0.5/2)*100 = 25%\n"
+}

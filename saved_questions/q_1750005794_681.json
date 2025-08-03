@@ -1,0 +1,22 @@
+{
+    "question": "If the length of certain rectangle is decreased by 4 cm and breadth is increased by 2 cm, it would result in a square of the same area. What is the perimeter of the original rectangle?",
+    "options": [
+        "15 cm",
+        "24 cm",
+        "20 cm",
+        "10 cm"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Mensuration",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-23T00:50:15.051943",
+    "filename": "q_1750005794_681.json",
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": false,
+            "time_taken": 109.95692682266235
+        }
+    ],
+    "explanation": "Let the length of the rectangle be l cm and the breadth be b cm.\nThe area of the rectangle is lb sq cm.\n\nIf the length is decreased by 4 cm and the breadth is increased by 2 cm, it forms a square.  This means the new length and breadth are equal:\nl - 4 = b + 2\n\nThe area of the square is (l - 4)\u00b2.  Since the area remains the same:\nlb = (l - 4)\u00b2\nlb = l\u00b2 - 8l + 16\n\nWe also know that l - 4 = b + 2, which simplifies to b = l - 6. Substitute this into the area equation:\nl(l - 6) = l\u00b2 - 8l + 16\nl\u00b2 - 6l = l\u00b2 - 8l + 16\n2l = 16\nl = 8 cm\n\nNow find the breadth:\nb = l - 6 = 8 - 6 = 2 cm\n\nThe perimeter of the original rectangle is 2(l + b) = 2(8 + 2) = 20 cm.  There must be a mistake in the provided options or question. The correct answer based on the calculation is 20 cm.  Option 1 (24 cm) is incorrect.\n\n\nActive Recall Question:\n\nA rectangular field is 4 times as long as it is wide. If its perimeter is 40 m, what is its area?\n\nSolution:\nLet the width be x meters. Length is 4x meters.\nPerimeter = 2(length + width) = 2(4x + x) = 10x = 40\nx = 4 meters (width)\nLength = 4x = 16 meters\nArea = length * width = 16 * 4 = 64 sq meters\n"
+}

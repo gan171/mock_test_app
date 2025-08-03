@@ -1,0 +1,13 @@
+{
+    "question": "According to the English alphabets & their positional values:\n\n[Table showing alphabets A-M and their positional values 1-13 and Z-N and their positional values 26-14]\n\nThe pattern followed in the given options is:\nOption 1) L -7\u2192 E -3\u2192 B\nOption 2) J -10\u2192 Z +6\u2192 F\nOption 3) T -10\u2192 J +6\u2192 P",
+    "options": [
+        "LEB",
+        "JZF",
+        "TJP",
+        "MCI"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Pattern Recognition",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-16T21:55:18.744721"
+}

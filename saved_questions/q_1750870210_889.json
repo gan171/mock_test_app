@@ -1,0 +1,27 @@
+{
+    "question": "What was the name of the person who has been elected as the Chair of the 62nd session of the United Nations Commission for Social Development?",
+    "options": [
+        "BM Vinod Kumar",
+        "Ruchira Kamboj",
+        "Satinder Kumar Lambah",
+        "Nirupama Menon Rao"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Current Affairs",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:40:38.644912",
+    "filename": "q_1750870210_889.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 9.491039991378784
+        }
+    ],
+    "explanation": "Ruchira Kamboj was elected as the Chair of the 62nd session of the United Nations Commission for Social Development.  This is a matter of current events and falls under general knowledge.\nActive Recall Question: Who is the current permanent representative of India to the United Nations?\nSolution: Ruchira Kamboj\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

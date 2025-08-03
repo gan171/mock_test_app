@@ -1,0 +1,32 @@
+{
+    "question": "In the following question, four words are given out of which one word is correctly spelt. Select the correctly spelt word.",
+    "options": [
+        "poseses",
+        "posesses",
+        "possesses",
+        "posseses"
+    ],
+    "topic": "English",
+    "sub_topic": "Spelling",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-26T22:49:45.406458",
+    "filename": "q_1750001873_439.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 17.201021194458008
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 9.965292930603027
+        }
+    ],
+    "explanation": "The correct spelling is \"possesses\".  The word \"possess\" means to have or own something. When adding the \"es\" ending to indicate the third-person singular simple present tense (he/she/it possesses), the correct spelling is \"possesses\".  The other options have incorrect doubling of the 's' or missing letters.\n\n\nActive Recall Question:\n\nChoose the correctly spelt word from the options given below:\n\nOptions: 'embaras', 'embarrass', 'embarasse', 'embarras'\n\nSolution: The correct spelling is 'embarrass'.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-03",
+        "last_reviewed": "2025-06-26"
+    }
+}

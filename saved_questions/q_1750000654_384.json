@@ -1,0 +1,36 @@
+{
+    "question": "The loss of water in the form of water droplets from leaves of plants is called ______.",
+    "options": [
+        "Pressure gradient",
+        "Plasmolysis",
+        "Guttation",
+        "Translocation"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Biology",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-26T22:39:50.362546",
+    "filename": "q_1750000654_384.json",
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 3.0337343215942383
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 5.0711987018585205
+        }
+    ],
+    "explanation": "The correct answer is **Guttation**.  Guttation is the process where water droplets are forced out of the leaf margins of some plants.  This is different from transpiration, which is the loss of water vapor from the plant's surface.  The other options are incorrect:\n\n* **Pressure gradient:** Relates to differences in pressure, not specifically water loss from leaves.\n* **Plasmolysis:** Refers to the shrinking of plant cells due to water loss.\n* **Translocation:** The movement of materials (like sugars) within a plant.\n\n\n**Active Recall Question:**\n\n**Question:** Identify the process where water is lost as vapor from the aerial parts of plants.\n\n**Solution:** Transpiration\n",
+    "learning_data": {
+        "streak": 3,
+        "next_review_date": "2025-07-08",
+        "last_reviewed": "2025-06-26"
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "question": "Fundamental duties are ________ and not enforceable by law but are taken into account by the courts while adjudicating any matter.",
+    "options": [
+        "regulatory",
+        "non-statutory",
+        "statutory",
+        "common"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-27T11:31:04.006166",
+    "filename": "q_1750000585_831.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 8.41291856765747
+        },
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 5.155632972717285
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 4.256870746612549
+        }
+    ],
+    "explanation": "The provided answer is incorrect.  Fundamental Duties in the Indian Constitution are **non-statutory**.\n\nWhile they are mentioned in the Constitution (Part IV-A, Article 51A), they are not legally enforceable like fundamental rights.  The courts consider them while making judgments, giving them moral weight, but they cannot be used to directly prosecute someone for their violation.  Therefore, \"non-statutory\" accurately reflects their legal standing.  \"Statutory\" implies that they are created and enforced by law, which is not the case.\n\n\n**Active Recall Question (SSC CGL Style):**\n\n**Question:**  Which part of the Indian Constitution outlines Fundamental Duties?\n\n**Answer:** Part IV-A\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-01",
+        "last_reviewed": "2025-06-27"
+    }
+}

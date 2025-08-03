@@ -1,0 +1,27 @@
+{
+    "question": "Three Statements are given followed by Three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements.\nStatements:\nAll spoons are forks.\nAll knives are forks.\nAll forks are plates.\nConclusions:\nI. All knives are plates.\nII. All plates are spoons.\nIII. Some plates are knives.",
+    "options": [
+        "All conclusions follow.",
+        "Both conclusions II and III follow.",
+        "Both conclusions I and II follow.",
+        "Both conclusions I and III follow."
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-26T23:30:39.775045",
+    "filename": "q_1750091035_151.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 49.70730757713318
+        }
+    ],
+    "explanation": "This is a logical reasoning question using syllogisms. Let's analyze the statements and conclusions:\n\nStatements:\n\n1. All spoons are forks.\n2. All knives are forks.\n3. All forks are plates.\n\nConclusions:\n\nI. All knives are plates.  This is true.  Since all knives are forks (statement 2) and all forks are plates (statement 3), then all knives must also be plates.  This follows the transitive property.\n\nII. All plates are spoons. This is false. While all spoons are plates (following the statements), the reverse is not necessarily true.  Plates could contain other items besides spoons.\n\nIII. Some plates are knives. This is true. Because all knives are plates, it naturally follows that at least some plates are knives.\n\nTherefore, only conclusions I and III logically follow from the given statements.  The correct answer is \"Both conclusions I and III follow.\"\n\n\nActive Recall Question:\n\nStatements:\nAll roses are flowers.\nAll flowers are plants.\nSome plants are trees.\n\nConclusions:\nI. Some trees are roses.\nII. All roses are plants.\nIII. Some plants are flowers.\n\nWhich conclusions follow logically?\n\nSolution: Only conclusions II and III follow.  II is true because of the transitive property (all roses are flowers, all flowers are plants). III is true because all flowers (a subset of plants) are plants. I is false; some plants may be trees, but that doesn't mean those trees are roses.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-07-03"
+    }
+}

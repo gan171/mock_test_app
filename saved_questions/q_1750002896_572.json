@@ -1,0 +1,32 @@
+{
+    "question": "Penalise",
+    "options": [
+        "Punish",
+        "Praise",
+        "Pretend",
+        "Protect"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-27T20:34:01.005573",
+    "filename": "q_1750002896_572.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": true,
+            "time_taken": 9.311249256134033
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 3.0684103965759277
+        }
+    ],
+    "explanation": "Penalise means to punish.  The word \"penalise\" is a synonym of \"punish\".  Therefore, \"punish\" is the correct answer.\n\nActive Recall Question:\n\nChoose the word that is most similar in meaning to \"Reward\":\n\na)  Reprimand\nb)  Compensate\nc)  Sanction\nd)  Reproach\n\nSolution: b) Compensate\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-27",
+        "streak": 2,
+        "next_review_date": "2025-07-05"
+    }
+}

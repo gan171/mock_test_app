@@ -1,0 +1,31 @@
+{
+    "question": "Lakshmibai National Institute of Physical Education (LNIPE) is located at _________.",
+    "options": [
+        "Madhya Pradesh",
+        "Punjab",
+        "Uttar Pradesh",
+        "Haryana"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "General Knowledge",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-23T01:17:15.318138",
+    "filename": "q_1750000752_278.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 6.145673036575317
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 4.339493989944458
+        }
+    ],
+    "explanation": "LNIPE is located in Madhya Pradesh.  This is a general knowledge question.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

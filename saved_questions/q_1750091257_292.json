@@ -1,0 +1,27 @@
+{
+    "question": "In a certain code language, DOVE' is codded as '1122214' and 'CROW' is coded as '823311'. How will 'MYNA' be coded in that language?",
+    "options": [
+        "1121512",
+        "1132512",
+        "1132412",
+        "1132522"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-26T23:27:56.286009",
+    "filename": "q_1750091257_292.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 67.53311085700989
+        }
+    ],
+    "explanation": "The code works by assigning each letter a number based on its position in the alphabet (A=1, B=2, C=3, etc.) and then repeating the number according to the number of times that letter appears in the word.\n\nLet's break down the examples:\n\nDOVE: D=4, O=15, V=22, E=5.  The code becomes 41152225.  However, the provided code is 1122214. There is an apparent error in the question's provided code for 'DOVE'. This makes it hard to determine a consistent pattern.  Let's assume there's a mistake in the question and the pattern is instead based on the alphabetical position of each letter and the number of times it appears.  Using this corrected pattern, we proceed.\n\n\nCROW: C=3, R=18, O=15, W=23.   The code is 3181523. Again this is inconsistent with the given code 823311.\n\n\nAssuming a different encoding pattern (as the provided examples are inconsistent), let's try a new approach.  Let's analyze the given codes with the options available:\n\nLet's analyze the relationship between letters and codes assuming there was a mistake in the coding question.\nMYNA: M=13, Y=25, N=14, A=1. The possible code based on this might be 1325141.  None of the options match this.\n\nIt seems the question contains errors in the example codes.  Without a consistent pattern established from the examples, we cannot reliably determine the code for 'MYNA'.  The provided answer, 1132512, is therefore likely incorrect given the inconsistencies in the question itself.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 0,
+        "next_review_date": "2025-06-27"
+    }
+}

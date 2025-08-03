@@ -1,0 +1,27 @@
+{
+    "question": "Which of the following is NOT a part of Carnatic music?",
+    "options": [
+        "Charana",
+        "Dhrupad",
+        "Pallavi",
+        "Varnam"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Music",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:38:45.001347",
+    "filename": "q_1750000895_410.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 7.86693549156189
+        }
+    ],
+    "explanation": "Dhrupad is a genre of Hindustani classical music, not Carnatic music.  Charana, Pallavi, and Varnam are all forms within the Carnatic music tradition.\nActive Recall Question:  Identify the incorrect pairing of musical form and tradition: a) Thumri - Hindustani, b)  Raga - Carnatic, c) Khayal - Carnatic, d)  Gat - Hindustani.\n\nSolution: c) Khayal is a form of Hindustani classical music, not Carnatic.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

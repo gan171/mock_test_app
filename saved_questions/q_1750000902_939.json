@@ -1,0 +1,32 @@
+{
+    "question": "In the self-help group, the loan and saving decisions are taken by the ______.",
+    "options": [
+        "group members",
+        "non-government organisation",
+        "bank",
+        "government"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-25T23:19:26.473059",
+    "filename": "q_1750000902_939.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 6.7210094928741455
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 3.8527019023895264
+        }
+    ],
+    "explanation": "Self-help groups (SHGs) are community-based organizations where members pool their savings and provide loans to each other.  The core principle is democratic decision-making; therefore, loan and saving decisions are made collectively by the group members themselves.  The other options are incorrect because NGOs, banks, and the government may facilitate or regulate SHGs, but they don't typically make the internal financial decisions.\n\n\nActive Recall Question:\n\nIdentify the grammatical error in the following sentence:  \"The committee, comprised of five members, was unanimous in their decision.\"\n\nSolution: The pronoun \"their\" is incorrect because it refers to the singular noun \"committee.\"  The correct sentence is \"The committee, comprised of five members, was unanimous in its decision.\"\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-03",
+        "last_reviewed": "2025-06-25"
+    }
+}

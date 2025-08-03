@@ -1,0 +1,27 @@
+{
+    "question": "Statements:\nI. All R are M.\nII. All L are M.\nConclusions:\nI. Some M are not R.\nII. Some L are R.\nIII. Some M are L.",
+    "options": [
+        "Both conclusions II and III follows",
+        "Only conclusion III follows",
+        "Both conclusions I and III follows",
+        "Neither conclusion follows"
+    ],
+    "topic": "Reasoning",
+    "sub_topic": "Rule Application",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-26T23:32:22.498386",
+    "filename": "q_1750091111_331.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 45.92404890060425
+        }
+    ],
+    "explanation": "The question tests understanding of syllogisms. Let's analyze each statement and conclusion:\n\nStatement I: All R are M.  This means the set of R is entirely contained within the set of M.\n\nStatement II: All L are M. This means the set of L is entirely contained within the set of M.\n\nConclusion I: Some M are not R. This is incorrect. While some M might not be R, it's possible all M are R (if R and M are the same set).  The statements don't allow us to definitively say this.\n\nConclusion II: Some L are R. This is incorrect.  L and R are both subsets of M, but they could be entirely separate within M. There's no guarantee they overlap.\n\nConclusion III: Some M are L. This is correct. Since all L are M, there must be at least some M that are L.\n\nTherefore, only conclusion III follows.\n\n\nActive Recall Question:\n\nStatements:\nI. All P are Q.\nII. Some Q are R.\n\nConclusions:\nI. Some R are P.\nII. Some Q are not P.\nIII. Some P are R.\n\nWhich conclusion(s) follow?\nSolution: None of the conclusions follow.  While some Q are R, we don't know if those Q are also P.  Similarly, we don't know if any R are also P, or if any Q are not P.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 0,
+        "next_review_date": "2025-06-27"
+    }
+}

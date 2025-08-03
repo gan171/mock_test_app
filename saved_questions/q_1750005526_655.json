@@ -1,0 +1,13 @@
+{
+    "question": "If \\frac{a^2 + b^2 + c^2 - 1024}{ab - bc - ca} = -2 and a + b = 5c, where c > 0, then the value of c is _________.",
+    "options": [
+        "8",
+        "4",
+        "12",
+        "5"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Algebra",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-15T23:23:16.682454"
+}

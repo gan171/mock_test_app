@@ -1,0 +1,42 @@
+{
+    "question": "paragraph.\nA. At its height, around 1,200 years ago, the city of Calakmul had a population of about 50,000 people, but the kingdom as a whole numbered more than 1.5 million.\nB. Deep in the jungle of southern Mexico lie the ruins of a city that thrived for centuries before it was abandoned more than 1,000 years ago.\nC. Archaeologists have uncovered 6,750 structures here-the largest is this pyramid temple, called, simply, 'Structure 2'.\nD. Calakmul was once one of the two duelling superpowers-along with Tikal-of the Classical Mayan civilisation.",
+    "options": [
+        "DBCA",
+        "ACDB",
+        "BCDA",
+        "BDAC"
+    ],
+    "topic": "English",
+    "sub_topic": "Paragraph Ordering",
+    "correct_answer_index": 3,
+    "timestamp": "2025-06-27T20:44:48.068581",
+    "filename": "q_1750002316_798.json",
+    "learning_data": {
+        "status": "learning",
+        "interval_days": 1,
+        "next_review_date": "2025-07-05",
+        "streak": 2,
+        "last_reviewed": "2025-06-27"
+    },
+    "performance_history": [
+        {
+            "date": "2025-06-17",
+            "correct": true
+        },
+        {
+            "date": "2025-06-20",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 10.0231294631958
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 26.39703345298767
+        }
+    ],
+    "explanation": "The correct answer is BCDA because it presents the paragraph in a logical and coherent order. Let's break down why:\n\n* **B** sets the scene: It introduces the location and the general mystery of the abandoned city in the Mexican jungle, immediately grabbing the reader's attention.\n\n* **C** provides specific details: This sentence follows naturally from B, providing concrete evidence of the city's scale and significance through the discovery of numerous structures, including a major temple.\n\n* **D** offers historical context: This sentence places Calakmul within its wider historical context, explaining its importance as a major Mayan power, adding depth and significance to the description.\n\n* **A** gives specific population figures: Finally, this sentence provides specific details on the city's population and size, completing the picture.  It logically follows the contextualization provided by D.\n\nThe other options disrupt this logical flow.  For instance, starting with A would abruptly present population data without establishing what or where Calakmul is.\n\n\nTo further solidify your understanding and practice active recall for the SSC CGL, consider these questions:\n\n\n1.  **Besides Calakmul, name another significant Mayan city mentioned in the paragraph and briefly describe its relationship to Calakmul.** (This tests your understanding of the historical context and the details in the paragraph.)\n\n2.  **What type of structure is 'Structure 2' and what does its size suggest about the city of Calakmul?** (This probes your understanding of the archaeological findings and their implications.)\n\n3.  **Based on the paragraph, what can you infer about the reasons for the abandonment of Calakmul?** (This tests your ability to draw inferences based on the provided information\u2014note that the passage doesn't explicitly state the reason for the city's abandonment, but the context provides clues.)\n"
+}

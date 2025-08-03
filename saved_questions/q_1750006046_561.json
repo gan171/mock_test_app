@@ -1,0 +1,26 @@
+{
+    "question": "Simplify: \\frac{\\cos A}{1 + \\tan A} - \\frac{\\sin A}{1 + \\cot A}",
+    "options": [
+        "tan A",
+        "cos A - sin A",
+        "cos A \\cdot sin A",
+        "cos A + sin A"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-23T00:26:47.053843",
+    "filename": "q_1750006046_561.json",
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 91.30868601799011
+        }
+    ],
+    "explanation": "To simplify the expression, we need to rewrite the tangents and cotangents in terms of sine and cosine.  Recall that tan A = sin A / cos A and cot A = cos A / sin A.\n\nSubstituting these into the expression:\n\ncos A / (1 + sin A / cos A) - sin A / (1 + cos A / sin A)\n\nNow find a common denominator for each fraction:\n\n(cos\u00b2A / (cos A + sin A)) - (sin\u00b2A / (sin A + cos A))\n\nSince both fractions now have the same denominator (cos A + sin A), we can combine them:\n\n(cos\u00b2A - sin\u00b2A) / (cos A + sin A)\n\nRecall the difference of squares factorization:  a\u00b2 - b\u00b2 = (a + b)(a - b).  Applying this:\n\n((cos A + sin A)(cos A - sin A)) / (cos A + sin A)\n\nThe (cos A + sin A) terms cancel out, leaving:\n\ncos A - sin A\n\nTherefore, the simplified expression is cos A - sin A.\nActive Recall Question:\n\nChoose the correct option to fill the blank:\n\nThe bird _____ on the branch.\n\na) sits\nb) siting\nc) sitted\nd) sat\n\nSolution: a) sits.  The sentence requires the simple present tense to indicate a habitual action.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

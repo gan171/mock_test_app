@@ -1,0 +1,35 @@
+{
+    "question": "In the following question, out of the four alternatives, select the alternative which is the best substitute of the words/sentence. Conformity to facts",
+    "options": [
+        "Veracity",
+        "Deceit",
+        "Hypothesis",
+        "Theory"
+    ],
+    "topic": "English",
+    "sub_topic": "Vocabulary",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-23T21:32:37.304519",
+    "filename": "q_1750001910_669.json",
+    "performance_history": [
+        {
+            "date": "2025-06-18",
+            "correct": false
+        },
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 6.768165111541748
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 7.918146371841431
+        }
+    ],
+    "explanation": "The question asks for the best synonym of \"conformity to facts.\"  \"Veracity\" means truthfulness or accuracy.  Since conformity to facts implies something is true and accurate, veracity is the best fit.\n\nThe other options are incorrect:\n\n* **Deceit:** means dishonesty.\n* **Hypothesis:** is an educated guess or proposed explanation.\n* **Theory:** is a well-substantiated explanation.\n\nTherefore, \"veracity\" is the only option that directly reflects the meaning of \"conformity to facts.\"\n\n\n**Active Recall Question (SSC CGL style):**\n\n**Question:** Choose the word that best replaces \"untruthfulness\" in the following sentence:  \"His statement was marked by complete untruthfulness.\"\n\na)  Accuracy\nb)  Veracity\nc)  Falsity\nd)  Authenticity\n\n**Solution:**  The answer is (c) Falsity.  Falsity means the state of being untrue or false, which is a direct synonym for untruthfulness.\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "question": "Ustad Hassu Khan was one of the founders of which of the following Gharanas of music?",
+    "options": [
+        "Rampur",
+        "Agra",
+        "Gwalior",
+        "Patiala"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Music",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-28T11:22:03.793478",
+    "filename": "q_1750000531_955.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 15.958111763000488
+        }
+    ],
+    "explanation": "Ustad Hassu Khan was a renowned Hindustani classical vocalist and a prominent figure in the Gwalior Gharana.  The Gwalior Gharana is one of the oldest and most influential schools of Hindustani classical music.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "question": "Select the correctly spelt word.",
+    "options": [
+        "Ditheering",
+        "Dethering",
+        "Dithering",
+        "Detheering"
+    ],
+    "topic": "English",
+    "sub_topic": "Spelling",
+    "correct_answer_index": 2,
+    "timestamp": "2025-06-26T22:52:49.569501",
+    "filename": "q_1750002478_330.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 4.840109825134277
+        }
+    ],
+    "explanation": "The correct spelling is \"Dithering\".  The other options contain spelling errors.\n\nActive Recall Question:\n\nChoose the correctly spelt word:  'Embarrasment', 'Embarrassment', 'Embarasment', 'Embarrasmant'\n\nSolution: 'Embarrassment' is the correct spelling.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-26",
+        "streak": 1,
+        "next_review_date": "2025-06-29"
+    }
+}

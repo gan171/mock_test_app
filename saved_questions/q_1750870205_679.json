@@ -1,0 +1,37 @@
+{
+    "question": "Bilhan was a court poet in which of the following kingdoms?",
+    "options": [
+        "Vikramaditya VI",
+        "Kulottunga I",
+        "Rajaraja II",
+        "Vijayaditya VII"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "History",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-28T11:11:06.688244",
+    "filename": "q_1750870205_679.json",
+    "performance_history": [
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 7.716933012008667
+        },
+        {
+            "date": "2025-06-27",
+            "correct": true,
+            "time_taken": 3.6419177055358887
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 3.8094236850738525
+        }
+    ],
+    "explanation": "Bilhana was a famous Sanskrit poet who served in the court of Vikramaditya VI, the Chalukya king of Kalyana, during the 12th century.  His most renowned work is the *Vikramankadevacharita*, a biography of the king.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 1,
+        "next_review_date": "2025-07-05"
+    }
+}

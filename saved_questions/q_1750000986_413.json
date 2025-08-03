@@ -1,0 +1,37 @@
+{
+    "question": "In which year was the 'Pradhan Mantri Kaushal Vikas Yojana' launched?",
+    "options": [
+        "2019",
+        "2015",
+        "2014",
+        "2020"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "General Awareness",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-26T22:40:59.810215",
+    "filename": "q_1750000986_413.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": true,
+            "time_taken": 9.046080112457275
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 3.9097208976745605
+        },
+        {
+            "date": "2025-06-26",
+            "correct": true,
+            "time_taken": 4.402962684631348
+        }
+    ],
+    "explanation": "The Pradhan Mantri Kaushal Vikas Yojana (PMKVY) was launched in 2015.  This scheme aims to provide skill training to the Indian youth, making them employable.\n\nActive Recall Question:\n\nQuestion:  The 'Deendayal Antyodaya Yojana-National Rural Livelihoods Mission' (DAY-NRLM) is a flagship program focused on poverty reduction through women's empowerment. In which year was it launched?\n\nSolution: 2011\n",
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-07-03",
+        "last_reviewed": "2025-06-26"
+    }
+}

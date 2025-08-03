@@ -1,0 +1,37 @@
+{
+    "question": "Who among the following wrote the popular Telugu patriotic song 'Desamunu preminchumanna, manchi annadi penchumanna' meaning 'Love the nation, grow the goodness'?",
+    "options": [
+        "Bammera Potana",
+        "Gurajada Apparao",
+        "Sri Krishnadevaraya",
+        "Goparaju Ramachandra Rao"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian History",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:09:36.304779",
+    "filename": "q_1750000762_404.json",
+    "performance_history": [
+        {
+            "date": "2025-06-24",
+            "correct": false,
+            "time_taken": 11.247190952301025
+        },
+        {
+            "date": "2025-06-25",
+            "correct": true,
+            "time_taken": 8.81626296043396
+        },
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 4.978061199188232
+        }
+    ],
+    "explanation": "Gurajada Apparao wrote the Telugu patriotic song \"Desamunu preminchumanna, manchi annadi penchumanna\".  He was a prominent Telugu poet and playwright known for his contributions to Telugu literature and his nationalist sentiments.\nActive Recall Question: Which famous Telugu poet is known for his play \"Kanyasulkam\"?\nSolution: Gurajada Apparao\n",
+    "learning_data": {
+        "streak": 2,
+        "next_review_date": "2025-07-06",
+        "last_reviewed": "2025-06-28"
+    }
+}

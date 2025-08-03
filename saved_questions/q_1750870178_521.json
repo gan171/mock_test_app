@@ -1,0 +1,27 @@
+{
+    "question": "Manipur's _______ tribe celebrates the 'Gaan-Ngai' festival, which is a postharvest festival of the tribe living in the regions of Manipur.",
+    "options": [
+        "Gangte",
+        "Zeliangrong",
+        "Chothe",
+        "Inpui"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Indian Culture",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:35:31.298064",
+    "filename": "q_1750870178_521.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": true,
+            "time_taken": 5.687766075134277
+        }
+    ],
+    "explanation": "The correct answer is Zeliangrong.  The Gaan-Ngai festival is a significant post-harvest festival celebrated by the Zeliangrong tribe, primarily inhabiting parts of Manipur, Nagaland, and Assam in Northeast India.  The festival involves various rituals and ceremonies expressing gratitude for a bountiful harvest.\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

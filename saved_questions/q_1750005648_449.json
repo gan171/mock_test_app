@@ -1,0 +1,37 @@
+{
+    "question": "Find tan(5\u03c0/12) - cot(7\u03c0/12)",
+    "options": [
+        "4",
+        "2\u221a3",
+        "0",
+        "-4"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Trigonometry",
+    "correct_answer_index": 0,
+    "timestamp": "2025-06-26T23:39:34.418772",
+    "filename": "q_1750005648_449.json",
+    "performance_history": [
+        {
+            "date": "2025-06-22",
+            "correct": false,
+            "time_taken": 71.8943738937378
+        },
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 4.731554746627808
+        },
+        {
+            "date": "2025-06-26",
+            "correct": false,
+            "time_taken": 113.89094805717468
+        }
+    ],
+    "explanation": "The correct answer is 4, not 0.  There's a mistake in the provided correct answer. Here's how to solve it:\n\nWe can rewrite the angles using the property that tan(x) = cot(\u03c0/2 - x):\n\ncot(7\u03c0/12) = tan(\u03c0/2 - 7\u03c0/12) = tan(-\u03c0/12)\n\nSince tan(-x) = -tan(x), we have:\n\ncot(7\u03c0/12) = -tan(\u03c0/12)\n\nTherefore, the expression becomes:\n\ntan(5\u03c0/12) - cot(7\u03c0/12) = tan(5\u03c0/12) + tan(\u03c0/12)\n\nNow, we use the sum-to-product formula for tangent:\n\ntan(A + B) = (tan A + tan B) / (1 - tan A tan B)\n\nLet A = 5\u03c0/12 and B = \u03c0/12.  Then A + B = \u03c0/2.\n\ntan(A + B) = tan(\u03c0/2), which is undefined.  This approach won't directly yield the answer.\n\nInstead, let's use the known values of tan(\u03c0/3) = \u221a3 and tan(\u03c0/6) = 1/\u221a3:\n\nWe can express 5\u03c0/12 as (\u03c0/6 + \u03c0/4) and \u03c0/12 as (\u03c0/3 - \u03c0/4). Then using the tan(A+B) formula:\n\ntan(5\u03c0/12) = tan(\u03c0/4 + \u03c0/6) = (tan(\u03c0/4) + tan(\u03c0/6)) / (1 - tan(\u03c0/4)tan(\u03c0/6)) = (1 + 1/\u221a3) / (1 - 1/\u221a3) = (\u221a3 + 1) / (\u221a3 - 1)\n\ntan(\u03c0/12) = tan(\u03c0/3 - \u03c0/4) = (tan(\u03c0/3) - tan(\u03c0/4)) / (1 + tan(\u03c0/3)tan(\u03c0/4)) = (\u221a3 - 1) / (1 + \u221a3)\n\nRationalizing the denominators:\n\ntan(5\u03c0/12) = 2 + \u221a3\ntan(\u03c0/12) = 2 - \u221a3\n\nTherefore, tan(5\u03c0/12) + tan(\u03c0/12) = (2 + \u221a3) + (2 - \u221a3) = 4\n\nSo the correct answer is 4.\n\n\nActive Recall Question:\n\nSimplify:  cos\u00b2(\u03c0/4) - sin\u00b2(\u03c0/4)\n\nSolution: This simplifies to cos(\u03c0/2) = 0 using the double angle formula cos(2A) = cos\u00b2(A) - sin\u00b2(A).\n",
+    "learning_data": {
+        "streak": 0,
+        "next_review_date": "2025-06-27",
+        "last_reviewed": "2025-06-26"
+    }
+}

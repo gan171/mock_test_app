@@ -1,0 +1,27 @@
+{
+    "question": "According to rules laid down by the International Football Association Board (IFAB), what can be the maximum length of a goal line in football?",
+    "options": [
+        "100 m",
+        "90 m",
+        "40 m",
+        "50 m"
+    ],
+    "topic": "General Knowledge",
+    "sub_topic": "Sports",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-28T11:07:24.819430",
+    "filename": "q_1750870237_732.json",
+    "performance_history": [
+        {
+            "date": "2025-06-28",
+            "correct": false,
+            "time_taken": 5.140490531921387
+        }
+    ],
+    "explanation": "The International Football Association Board (IFAB) sets the Laws of the Game for football (soccer).  These laws specify that the maximum length of a goal line is 90 meters.  The other options are incorrect as they do not reflect the official regulations.\n\nActive Recall Question:\n\nWhat is the maximum width of a football field according to IFAB regulations?\n\nSolution:  90 meters (The maximum width is also 90 meters).\n",
+    "learning_data": {
+        "last_reviewed": "2025-06-28",
+        "streak": 0,
+        "next_review_date": "2025-06-29"
+    }
+}

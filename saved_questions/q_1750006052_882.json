@@ -1,0 +1,26 @@
+{
+    "question": "The nearest number which is greater to 87501, and is completely divisible by 765 is:",
+    "options": [
+        "88975",
+        "87975",
+        "87966",
+        "87775"
+    ],
+    "topic": "Mathematics",
+    "sub_topic": "Divisibility",
+    "correct_answer_index": 1,
+    "timestamp": "2025-06-23T00:48:25.000100",
+    "filename": "q_1750006052_882.json",
+    "performance_history": [
+        {
+            "date": "2025-06-23",
+            "correct": true,
+            "time_taken": 66.16356229782104
+        }
+    ],
+    "learning_data": {
+        "streak": 1,
+        "next_review_date": "2025-06-30"
+    },
+    "explanation": "To find the nearest number greater than 87501 that's divisible by 765, we need to perform division.\n\n1. Divide 87501 by 765:  87501 \u00f7 765 \u2248 114.34\n\n2. Since we need a whole number, we round up to the nearest whole number: 115.\n\n3. Multiply 115 by 765: 115 \u00d7 765 = 87975\n\nTherefore, 87975 is the nearest number greater than 87501 that is completely divisible by 765.\n\n\nActive Recall Question:\n\nA number when divided by 12 leaves a remainder of 7. When the same number is divided by 18, it leaves a remainder of 13. What is the number?\n\nSolution:\n\nLet the number be x.\nAccording to the problem:\nx \u2261 7 (mod 12)  => x = 12a + 7 for some integer a\nx \u2261 13 (mod 18) => x = 18b + 13 for some integer b\n\nEquating both expressions for x:\n12a + 7 = 18b + 13\n12a = 18b + 6\n2a = 3b + 1\n\nIf b = 1, 2a = 4, a = 2. Then x = 12(2) + 7 = 31.\nLet's check if 31 satisfies both conditions:\n31 \u00f7 12 = 2 remainder 7\n31 \u00f7 18 = 1 remainder 13.  This is incorrect.\n\n\nIf b=3, 2a=10, a=5.  Then x = 12(5)+7=67.\n67 \u00f7 12 = 5 remainder 7\n67 \u00f7 18 = 3 remainder 13. This is incorrect.\n\n\nIf b=5, 2a = 16, a=8. Then x = 12(8)+7 = 103.\n103 \u00f7 12 = 8 remainder 7\n103 \u00f7 18 = 5 remainder 13. This is incorrect\n\n\nWe observe that the difference between the divisors (18-12=6) is the same as the difference between the remainders (13-7=6). The smallest number is obtained by adding the larger divisor to the larger remainder: 18+13=31. But 31 doesn't fit both equations.  We must find the least common multiple of 12 and 18, which is 36. Then we can write the number as 36k + n where k is any integer and n is the common solution of both congruences.  By inspection,  the number will be of the form 36k+31.  If k=0 then the number is 31. if k=1 then the number is 67. 103 doesn't work for the second division. If k=2, the number is 103.   Let's try 31. 31/12 has a remainder of 7. 31/18 has a remainder of 13.\nTherefore, the number is 31 (or any number of the form 36k+31).\n"
+}
